@@ -64,15 +64,37 @@ def list_files():
     return files
 
 
+BIG = 12 * 1024 * 1024  # 超过 12MB 的走 Contents API
+
+
 def make_blob(s, path):
     p = ROOT / path
     raw = p.read_bytes()
+    if len(raw) > BIG:
+        return path, None, "BIG"
     b64 = base64.b64encode(raw).decode("ascii")
     r = req(s, "POST", f"/repos/{OWNER}/{REPO}/git/blobs",
             json={"content": b64, "encoding": "base64"})
     if not r or r.status_code not in (200, 201):
         return path, None, (r.status_code if r else "no-resp")
     return path, r.json()["sha"], None
+
+
+def put_big(s, path):
+    """大文件用 Contents API 单独提交（blob 接口有体积上限）"""
+    p = ROOT / path
+    raw = p.read_bytes()
+    url = f"/repos/{OWNER}/{REPO}/contents/" + path.replace("#", "%23")
+    r = req(s, "GET", url)
+    sha = r.json().get("sha") if r and r.status_code == 200 else None
+    body = {"message": f"upload {path}",
+            "content": base64.b64encode(raw).decode()}
+    if sha:
+        body["sha"] = sha
+    r = req(s, "PUT", url, json=body)
+    if r and r.status_code in (200, 201):
+        return True, None
+    return False, (r.status_code if r else "no-resp")
 
 
 def main():
@@ -100,11 +122,22 @@ def main():
               r0.text[:200] if r0 else "")
         parent_sha = None
 
-    # 并发创建 blob
+    # 先把大文件用 Contents API 传上去（blob 接口有体积上限）
+    big = [f for f in files if (ROOT / f).stat().st_size > BIG]
+    if big:
+        print(f"\n大文件 {len(big)} 个，走 Contents API：")
+        for f in big:
+            ok, err = put_big(s, f)
+            print(f"  {'✓' if ok else '✗'} {f}  "
+                  f"{(ROOT / f).stat().st_size/1048576:.1f}MB"
+                  f"{'' if ok else '  ' + str(err)}", flush=True)
+
+    # 并发创建 blob（跳过已由 Contents API 处理的大文件）
+    small = [f for f in files if f not in big]
     blobs = {}
     errors = []
     with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(make_blob, s, f): f for f in files}
+        futs = {ex.submit(make_blob, s, f): f for f in small}
         done = 0
         for fu in as_completed(futs):
             done += 1
@@ -113,8 +146,8 @@ def main():
                 blobs[path] = sha
             else:
                 errors.append((path, err))
-            if done % 25 == 0 or done == len(files):
-                print(f"  blob {done}/{len(files)}  成功 {len(blobs)}", flush=True)
+            if done % 25 == 0 or done == len(small):
+                print(f"  blob {done}/{len(small)}  成功 {len(blobs)}", flush=True)
 
     if errors:
         print(f"\n{len(errors)} 个失败：")
@@ -123,12 +156,20 @@ def main():
         if len(blobs) == 0:
             sys.exit("全部失败，中止")
 
+    # 取当前 HEAD 的 tree 作为 base，避免把大文件从仓库里抹掉
+    r = req(s, "GET", f"/repos/{OWNER}/{REPO}/git/refs/heads/main")
+    head_sha = r.json()["object"]["sha"] if r and r.status_code == 200 else parent_sha
+    r = req(s, "GET", f"/repos/{OWNER}/{REPO}/git/commits/{head_sha}")
+    base_tree = r.json()["tree"]["sha"] if r and r.status_code == 200 else None
+
     # 建 tree
     tree = [{"path": p, "mode": "100644", "type": "blob", "sha": sh}
             for p, sh in blobs.items()]
-    print(f"\n创建 tree（{len(tree)} 项）…")
-    r = req(s, "POST", f"/repos/{OWNER}/{REPO}/git/trees",
-            json={"tree": tree})
+    print(f"\n创建 tree（{len(tree)} 项，base 保留大文件）…")
+    payload = {"tree": tree}
+    if base_tree:
+        payload["base_tree"] = base_tree
+    r = req(s, "POST", f"/repos/{OWNER}/{REPO}/git/trees", json=payload)
     if not r or r.status_code not in (200, 201):
         sys.exit(f"tree 失败: {r.status_code if r else 'no-resp'} {r.text[:200] if r else ''}")
     tree_sha = r.json()["sha"]
@@ -138,7 +179,7 @@ def main():
     print("创建 commit…")
     r = req(s, "POST", f"/repos/{OWNER}/{REPO}/git/commits",
             json={"message": MESSAGE, "tree": tree_sha,
-                  "parents": [parent_sha] if parent_sha else []})
+                  "parents": [head_sha] if head_sha else []})
     if not r or r.status_code not in (200, 201):
         sys.exit(f"commit 失败: {r.status_code if r else 'no-resp'} {r.text[:200] if r else ''}")
     commit_sha = r.json()["sha"]
