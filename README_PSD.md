@@ -2,9 +2,35 @@
 
 > 仓库：`https://github.com/ByteDelve/PSD_TemplateLibrary`
 > 站点：**`https://bytedelve.github.io/PSD_TemplateLibrary/`**
+> 素材包：**`https://github.com/ByteDelve/PSD_TemplateLibrary/releases/tag/psd-v1`**
 > 归属组织 **ByteDelve**，`main` 分支，公开可读。
 
 这个仓库用 Git 管理 PSD 模板素材，并把它们接到一个可在浏览器里编辑、渲染、导出的本地工作台。
+
+---
+
+## 获取素材
+
+PSD 本体 8 GB，通过 **GitHub Releases** 分发（单附件上限 2 GB，且不计入仓库大小）：
+
+```bash
+python scripts/from_release.py
+```
+
+脚本会下载 10 个分卷、自动解压到 `PSD/`、还原目录结构，最后可用 `sync_psd.py` 校验 sha256。
+
+只想拿证件类：
+
+```bash
+python scripts/from_release.py --only certificates
+```
+
+| 分卷 | 内容 |
+|---|---|
+| `certificates-*.zip` | 护照 / 驾照 / 签证 / SSN / 军人 ID / 银行卡 |
+| `pet-passport-*.zip` | 90 国宠物护照（版式参考） |
+| `badges-01.zip` | 机构工牌 |
+| `other-01.zip` | banner / 合同 / 证书 / 账单 |
 
 ---
 
