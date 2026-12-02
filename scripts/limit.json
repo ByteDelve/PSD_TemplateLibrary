@@ -1,0 +1,5502 @@
+{
+ "tw-passport": {
+  "cnName": {
+   "maxWidth": 505
+  },
+  "surname": {
+   "maxWidth": 500
+  },
+  "givenName": {
+   "maxWidth": 500
+  },
+  "passportNo": {
+   "maxWidth": 294
+  },
+  "idNo": {
+   "maxWidth": 294
+  },
+  "dob": {
+   "maxWidth": 294
+  },
+  "sex": {
+   "maxWidth": 500
+  },
+  "issueDate": {
+   "maxWidth": 500
+  },
+  "birthplace": {
+   "maxWidth": 294
+  },
+  "expiryDate": {
+   "maxWidth": 500
+  },
+  "authority": {
+   "maxWidth": 503
+  },
+  "mrz1": {
+   "maxWidth": 711
+  },
+  "mrz2": {
+   "maxWidth": 711
+  }
+ },
+ "au-passport": {
+  "docType": {
+   "maxWidth": 502
+  },
+  "countryCode": {
+   "maxWidth": 369
+  },
+  "passportNo": {
+   "maxWidth": 176
+  },
+  "givenNameOnly": {
+   "maxWidth": 502
+  },
+  "surnameOnly": {
+   "maxWidth": 502
+  },
+  "nationality": {
+   "maxWidth": 502
+  },
+  "dob": {
+   "maxWidth": 502
+  },
+  "sex": {
+   "maxWidth": 502
+  },
+  "birthplace": {
+   "maxWidth": 244
+  },
+  "issueDate": {
+   "maxWidth": 502
+  },
+  "expiryDate": {
+   "maxWidth": 502
+  },
+  "authority": {
+   "maxWidth": 502
+  },
+  "mrz1": {
+   "maxWidth": 711
+  },
+  "mrz2": {
+   "maxWidth": 711
+  }
+ },
+ "sg-passport": {
+  "docType": {
+   "maxWidth": 520
+  },
+  "countryCode": {
+   "maxWidth": 476
+  },
+  "passportNo": {
+   "maxWidth": 375
+  },
+  "fullName": {
+   "maxWidth": 521
+  },
+  "sex": {
+   "maxWidth": 519
+  },
+  "nationality": {
+   "maxWidth": 478
+  },
+  "dob": {
+   "maxWidth": 521
+  },
+  "birthplace": {
+   "maxWidth": 376
+  },
+  "issueDate": {
+   "maxWidth": 521
+  },
+  "expiryDate": {
+   "maxWidth": 376
+  },
+  "authority": {
+   "maxWidth": 377
+  },
+  "idNo": {
+   "maxWidth": 522
+  },
+  "mrz1": {
+   "maxWidth": 686
+  },
+  "mrz2": {
+   "maxWidth": 686
+  }
+ },
+ "us-passport": {
+  "mrz1": {
+   "maxWidth": 709
+  },
+  "mrz2": {
+   "maxWidth": 709
+  },
+  "passportNo": {
+   "maxWidth": 199
+  },
+  "givenNameOnly": {
+   "maxWidth": 477
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "dob": {
+   "maxWidth": 478
+  },
+  "issueDate": {
+   "maxWidth": 478
+  },
+  "expiryDate": {
+   "maxWidth": 478
+  }
+ },
+ "uk-passport": {
+  "surnameOnly": {
+   "maxWidth": 455
+  },
+  "givenNameOnly": {
+   "maxWidth": 455
+  },
+  "sex": {
+   "maxWidth": 455
+  },
+  "passportNo": {
+   "maxWidth": 272
+  },
+  "mrz1": {
+   "maxWidth": 647
+  },
+  "mrz2": {
+   "maxWidth": 647
+  },
+  "nationality": {
+   "maxWidth": 456
+  },
+  "birthplace": {
+   "maxWidth": 389
+  }
+ },
+ "ca-passport": {
+  "docType": {
+   "maxWidth": 478
+  },
+  "countryCode": {
+   "maxWidth": 411
+  },
+  "passportNo": {
+   "maxWidth": 183
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "givenNameOnly": {
+   "maxWidth": 478
+  },
+  "nationality": {
+   "maxWidth": 479
+  },
+  "dob": {
+   "maxWidth": 479
+  },
+  "sex": {
+   "maxWidth": 479
+  },
+  "birthplace": {
+   "maxWidth": 382
+  },
+  "issueDate": {
+   "maxWidth": 478
+  },
+  "authority": {
+   "maxWidth": 242
+  },
+  "expiryDate": {
+   "maxWidth": 479
+  },
+  "mrz1": {
+   "maxWidth": 701
+  },
+  "mrz2": {
+   "maxWidth": 700
+  }
+ },
+ "hk-passport": {
+  "mrz1": {
+   "maxWidth": 670
+  },
+  "mrz2": {
+   "maxWidth": 670
+  },
+  "fullName": {
+   "maxWidth": 486
+  },
+  "sex": {
+   "maxWidth": 486
+  },
+  "issueDate": {
+   "maxWidth": 486
+  },
+  "dob": {
+   "maxWidth": 235
+  },
+  "expiryDate": {
+   "maxWidth": 236
+  },
+  "surnameOnly": {
+   "maxWidth": 486
+  },
+  "docType": {
+   "maxWidth": 521
+  },
+  "passportNo": {
+   "maxWidth": 197
+  },
+  "authority": {
+   "maxWidth": 357
+  }
+ },
+ "cn-passport": {
+  "passportNo": {
+   "maxWidth": 289
+  },
+  "mrz1": {
+   "maxWidth": 561
+  },
+  "mrz2": {
+   "maxWidth": 561
+  },
+  "idNo": {
+   "maxWidth": 162
+  },
+  "fullName": {
+   "maxWidth": 443
+  },
+  "birthplace": {
+   "maxWidth": 445
+  },
+  "issueDate": {
+   "maxWidth": 445
+  },
+  "authority": {
+   "maxWidth": 445
+  },
+  "dob": {
+   "maxWidth": 308
+  },
+  "expiryDate": {
+   "maxWidth": 308
+  },
+  "nationality": {
+   "maxWidth": 400
+  }
+ },
+ "jp-passport": {
+  "givenNameOnly": {
+   "maxWidth": 488
+  },
+  "nationality": {
+   "maxWidth": 491
+  },
+  "surnameOnly": {
+   "maxWidth": 488
+  },
+  "issueDate": {
+   "maxWidth": 490
+  },
+  "authority": {
+   "maxWidth": 412
+  },
+  "dob": {
+   "maxWidth": 368
+  },
+  "expiryDate": {
+   "maxWidth": 488
+  },
+  "sex": {
+   "maxWidth": 495
+  },
+  "passportNo": {
+   "maxWidth": 243
+  },
+  "mrz1": {
+   "maxWidth": 703
+  },
+  "mrz2": {
+   "maxWidth": 703
+  },
+  "birthplace": {
+   "maxWidth": 494
+  }
+ },
+ "kr-passport": {
+  "mrz1": {
+   "maxWidth": 563
+  },
+  "mrz2": {
+   "maxWidth": 563
+  },
+  "sex": {
+   "maxWidth": 428
+  },
+  "givenNameOnly": {
+   "maxWidth": 428
+  },
+  "surnameOnly": {
+   "maxWidth": 428
+  },
+  "passportNo": {
+   "maxWidth": 278
+  },
+  "dob": {
+   "maxWidth": 428
+  },
+  "issueDate": {
+   "maxWidth": 428
+  },
+  "expiryDate": {
+   "maxWidth": 428
+  }
+ },
+ "de-passport": {
+  "surnameOnly": {
+   "maxWidth": 485
+  },
+  "givenNameOnly": {
+   "maxWidth": 484
+  },
+  "dob": {
+   "maxWidth": 481
+  },
+  "sex": {
+   "maxWidth": 328
+  },
+  "nationality": {
+   "maxWidth": 208
+  },
+  "birthplace": {
+   "maxWidth": 485
+  },
+  "issueDate": {
+   "maxWidth": 482
+  },
+  "expiryDate": {
+   "maxWidth": 327
+  },
+  "authority": {
+   "maxWidth": 482
+  },
+  "mrz1": {
+   "maxWidth": 703
+  },
+  "mrz2": {
+   "maxWidth": 703
+  }
+ },
+ "fr-passport": {
+  "surnameOnly": {
+   "maxWidth": 496
+  },
+  "givenNameOnly": {
+   "maxWidth": 497
+  },
+  "nationality": {
+   "maxWidth": 495
+  },
+  "dob": {
+   "maxWidth": 496
+  },
+  "issueDate": {
+   "maxWidth": 495
+  },
+  "authority": {
+   "maxWidth": 496
+  },
+  "expiryDate": {
+   "maxWidth": 496
+  },
+  "sex": {
+   "maxWidth": 346
+  },
+  "mrz1": {
+   "maxWidth": 497
+  },
+  "mrz2": {
+   "maxWidth": 497
+  },
+  "birthplace": {
+   "maxWidth": 501
+  }
+ },
+ "it-passport": {
+  "docType": {
+   "maxWidth": 492
+  },
+  "countryCode": {
+   "maxWidth": 440
+  },
+  "passportNo": {
+   "maxWidth": 178
+  },
+  "surnameOnly": {
+   "maxWidth": 493
+  },
+  "givenNameOnly": {
+   "maxWidth": 495
+  },
+  "nationality": {
+   "maxWidth": 495
+  },
+  "dob": {
+   "maxWidth": 498
+  },
+  "sex": {
+   "maxWidth": 498
+  },
+  "birthplace": {
+   "maxWidth": 383
+  },
+  "issueDate": {
+   "maxWidth": 499
+  },
+  "authority": {
+   "maxWidth": 209
+  },
+  "expiryDate": {
+   "maxWidth": 499
+  },
+  "mrz1": {
+   "maxWidth": 709
+  },
+  "mrz2": {
+   "maxWidth": 709
+  }
+ },
+ "es-passport": {
+  "givenNameOnly": {
+   "maxWidth": 514
+  },
+  "surnameOnly": {
+   "maxWidth": 514
+  },
+  "passportNo": {
+   "maxWidth": 202
+  },
+  "mrz1": {
+   "maxWidth": 693
+  },
+  "mrz2": {
+   "maxWidth": 693
+  },
+  "issueDate": {
+   "maxWidth": 144
+  },
+  "dob": {
+   "maxWidth": 514
+  },
+  "expiryDate": {
+   "maxWidth": 144
+  }
+ },
+ "nl-passport": {
+  "givenNameOnly": {
+   "maxWidth": 466
+  },
+  "passportNo": {
+   "maxWidth": 30
+  },
+  "mrz1": {
+   "maxWidth": 691
+  },
+  "mrz2": {
+   "maxWidth": 691
+  },
+  "surnameOnly": {
+   "maxWidth": 492
+  },
+  "dob": {
+   "maxWidth": 493
+  },
+  "birthplace": {
+   "maxWidth": 267
+  },
+  "nationality": {
+   "maxWidth": 426
+  }
+ },
+ "ch-passport": {
+  "mrz1": {
+   "maxWidth": 604
+  },
+  "mrz2": {
+   "maxWidth": 604
+  },
+  "passportNo": {
+   "maxWidth": 298
+  },
+  "surnameOnly": {
+   "maxWidth": 469
+  },
+  "sex": {
+   "maxWidth": 296
+  },
+  "dob": {
+   "maxWidth": 469
+  },
+  "issueDate": {
+   "maxWidth": 470
+  },
+  "birthplace": {
+   "maxWidth": 469
+  }
+ },
+ "se-passport": {
+  "passportNo": {
+   "maxWidth": 330
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "givenNameOnly": {
+   "maxWidth": 478
+  },
+  "idNo": {
+   "maxWidth": 210
+  },
+  "dob": {
+   "maxWidth": 478
+  },
+  "sex": {
+   "maxWidth": 478
+  },
+  "issueDate": {
+   "maxWidth": 477
+  },
+  "expiryDate": {
+   "maxWidth": 478
+  },
+  "birthplace": {
+   "maxWidth": 478
+  },
+  "authority": {
+   "maxWidth": 478
+  },
+  "mrz1": {
+   "maxWidth": 618
+  },
+  "mrz2": {
+   "maxWidth": 618
+  }
+ },
+ "fi-passport": {
+  "passportNo": {
+   "maxWidth": 246
+  },
+  "surnameOnly": {
+   "maxWidth": 484
+  },
+  "givenNameOnly": {
+   "maxWidth": 482
+  },
+  "sex": {
+   "maxWidth": 334
+  },
+  "mrz1": {
+   "maxWidth": 480
+  },
+  "mrz2": {
+   "maxWidth": 480
+  },
+  "dob": {
+   "maxWidth": 482
+  },
+  "issueDate": {
+   "maxWidth": 482
+  }
+ },
+ "ie-passport": {
+  "docType": {
+   "maxWidth": 493
+  },
+  "sex": {
+   "maxWidth": 494
+  },
+  "surnameOnly": {
+   "maxWidth": 492
+  },
+  "nationality": {
+   "maxWidth": 493
+  },
+  "birthplace": {
+   "maxWidth": 401
+  },
+  "fullName": {
+   "maxWidth": 494
+  },
+  "dob": {
+   "maxWidth": 242
+  },
+  "issueDate": {
+   "maxWidth": 491
+  },
+  "expiryDate": {
+   "maxWidth": 241
+  },
+  "passportNo": {
+   "maxWidth": 242
+  },
+  "mrz1": {
+   "maxWidth": 678
+  },
+  "mrz2": {
+   "maxWidth": 678
+  }
+ },
+ "at-passport": {
+  "fullName": {
+   "maxWidth": 197
+  },
+  "mrz1": {
+   "maxWidth": 704
+  },
+  "mrz2": {
+   "maxWidth": 704
+  },
+  "surnameOnly": {
+   "maxWidth": 474
+  },
+  "givenNameOnly": {
+   "maxWidth": 474
+  },
+  "sex": {
+   "maxWidth": 474
+  },
+  "passportNo": {
+   "maxWidth": 251
+  },
+  "dob": {
+   "maxWidth": 194
+  },
+  "issueDate": {
+   "maxWidth": 194
+  },
+  "expiryDate": {
+   "maxWidth": 194
+  },
+  "birthplace": {
+   "maxWidth": 475
+  }
+ },
+ "pl-passport": {
+  "docType": {
+   "maxWidth": 413
+  },
+  "passportNo": {
+   "maxWidth": 207
+  },
+  "surnameOnly": {
+   "maxWidth": 413
+  },
+  "givenNameOnly": {
+   "maxWidth": 410
+  },
+  "dob": {
+   "maxWidth": 409
+  },
+  "idNo": {
+   "maxWidth": 212
+  },
+  "sex": {
+   "maxWidth": 409
+  },
+  "birthplace": {
+   "maxWidth": 341
+  },
+  "issueDate": {
+   "maxWidth": 408
+  },
+  "expiryDate": {
+   "maxWidth": 407
+  },
+  "authority": {
+   "maxWidth": 212
+  },
+  "mrz1": {
+   "maxWidth": 543
+  },
+  "mrz2": {
+   "maxWidth": 542
+  }
+ },
+ "gr-passport": {
+  "passportNo": {
+   "maxWidth": 176
+  },
+  "surnameOnly": {
+   "maxWidth": 475
+  },
+  "givenNameOnly": {
+   "maxWidth": 475
+  },
+  "nationality": {
+   "maxWidth": 333
+  },
+  "sex": {
+   "maxWidth": 404
+  },
+  "dob": {
+   "maxWidth": 264
+  },
+  "birthplace": {
+   "maxWidth": 272
+  },
+  "issueDate": {
+   "maxWidth": 261
+  },
+  "expiryDate": {
+   "maxWidth": 261
+  },
+  "authority": {
+   "maxWidth": 328
+  },
+  "mrz1": {
+   "maxWidth": 699
+  },
+  "mrz2": {
+   "maxWidth": 699
+  }
+ },
+ "pt-passport": {
+  "docType": {
+   "maxWidth": 520
+  },
+  "countryCode": {
+   "maxWidth": 418
+  },
+  "passportNo": {
+   "maxWidth": 138
+  },
+  "surnameOnly": {
+   "maxWidth": 520
+  },
+  "givenNameOnly": {
+   "maxWidth": 520
+  },
+  "nationality": {
+   "maxWidth": 517
+  },
+  "dob": {
+   "maxWidth": 518
+  },
+  "idNo": {
+   "maxWidth": 262
+  },
+  "sex": {
+   "maxWidth": 518
+  },
+  "birthplace": {
+   "maxWidth": 262
+  },
+  "issueDate": {
+   "maxWidth": 518
+  },
+  "authority": {
+   "maxWidth": 262
+  },
+  "expiryDate": {
+   "maxWidth": 518
+  },
+  "mrz1": {
+   "maxWidth": 691
+  },
+  "mrz2": {
+   "maxWidth": 692
+  }
+ },
+ "in-passport": {
+  "docType": {
+   "maxWidth": 473
+  },
+  "countryCode": {
+   "maxWidth": 375
+  },
+  "passportNo": {
+   "maxWidth": 229
+  },
+  "surnameOnly": {
+   "maxWidth": 473
+  },
+  "givenNameOnly": {
+   "maxWidth": 473
+  },
+  "sex": {
+   "maxWidth": 319
+  },
+  "dob": {
+   "maxWidth": 473
+  },
+  "birthplace": {
+   "maxWidth": 473
+  },
+  "authority": {
+   "maxWidth": 473
+  },
+  "issueDate": {
+   "maxWidth": 473
+  },
+  "expiryDate": {
+   "maxWidth": 351
+  },
+  "mrz1": {
+   "maxWidth": 701
+  },
+  "mrz2": {
+   "maxWidth": 701
+  }
+ },
+ "my-passport": {
+  "surnameOnly": {
+   "maxWidth": 442
+  },
+  "idNo": {
+   "maxWidth": 302
+  },
+  "passportNo": {
+   "maxWidth": 244
+  },
+  "mrz1": {
+   "maxWidth": 555
+  },
+  "mrz2": {
+   "maxWidth": 555
+  },
+  "dob": {
+   "maxWidth": 442
+  },
+  "issueDate": {
+   "maxWidth": 441
+  },
+  "expiryDate": {
+   "maxWidth": 301
+  },
+  "nationality": {
+   "maxWidth": 442
+  },
+  "birthplace": {
+   "maxWidth": 301
+  }
+ },
+ "th-passport": {
+  "passportNo": {
+   "maxWidth": 258
+  },
+  "fullName": {
+   "maxWidth": 513
+  },
+  "sex": {
+   "maxWidth": 513
+  },
+  "issueDate": {
+   "maxWidth": 513
+  },
+  "expiryDate": {
+   "maxWidth": 513
+  },
+  "dob": {
+   "maxWidth": 396
+  },
+  "idNo": {
+   "maxWidth": 276
+  },
+  "birthplace": {
+   "maxWidth": 277
+  },
+  "authority": {
+   "maxWidth": 277
+  },
+  "surnameOnly": {
+   "maxWidth": 513
+  },
+  "mrz1": {
+   "maxWidth": 694
+  },
+  "mrz2": {
+   "maxWidth": 694
+  },
+  "nationality": {
+   "maxWidth": 278
+  }
+ },
+ "vn-passport": {
+  "passportNo": {
+   "maxWidth": 231
+  },
+  "fullName": {
+   "maxWidth": 407
+  },
+  "dob": {
+   "maxWidth": 407
+  },
+  "birthplace": {
+   "maxWidth": 265
+  },
+  "sex": {
+   "maxWidth": 410
+  },
+  "idNo": {
+   "maxWidth": 266
+  },
+  "issueDate": {
+   "maxWidth": 409
+  },
+  "expiryDate": {
+   "maxWidth": 266
+  },
+  "mrz1": {
+   "maxWidth": 555
+  },
+  "mrz2": {
+   "maxWidth": 555
+  }
+ },
+ "id-passport": {
+  "passportNo": {
+   "maxWidth": 152
+  },
+  "fullName": {
+   "maxWidth": 486
+  },
+  "mrz1": {
+   "maxWidth": 693
+  },
+  "mrz2": {
+   "maxWidth": 693
+  },
+  "nationality": {
+   "maxWidth": 485
+  }
+ },
+ "ph-passport": {
+  "passportNo": {
+   "maxWidth": 225
+  },
+  "surnameOnly": {
+   "maxWidth": 481
+  },
+  "givenNameOnly": {
+   "maxWidth": 483
+  },
+  "dob": {
+   "maxWidth": 484
+  },
+  "nationality": {
+   "maxWidth": 283
+  },
+  "sex": {
+   "maxWidth": 483
+  },
+  "birthplace": {
+   "maxWidth": 396
+  },
+  "issueDate": {
+   "maxWidth": 483
+  },
+  "expiryDate": {
+   "maxWidth": 483
+  },
+  "authority": {
+   "maxWidth": 283
+  },
+  "mrz1": {
+   "maxWidth": 690
+  },
+  "mrz2": {
+   "maxWidth": 690
+  }
+ },
+ "mx-passport": {
+  "surnameOnly": {
+   "maxWidth": 490
+  },
+  "givenNameOnly": {
+   "maxWidth": 490
+  },
+  "sex": {
+   "maxWidth": 489
+  },
+  "passportNo": {
+   "maxWidth": 150
+  },
+  "mrz1": {
+   "maxWidth": 681
+  },
+  "mrz2": {
+   "maxWidth": 681
+  },
+  "dob": {
+   "maxWidth": 490
+  },
+  "issueDate": {
+   "maxWidth": 490
+  },
+  "expiryDate": {
+   "maxWidth": 258
+  },
+  "nationality": {
+   "maxWidth": 490
+  },
+  "birthplace": {
+   "maxWidth": 394
+  }
+ },
+ "br-passport": {
+  "surnameOnly": {
+   "maxWidth": 489
+  },
+  "givenNameOnly": {
+   "maxWidth": 489
+  },
+  "sex": {
+   "maxWidth": 493
+  },
+  "passportNo": {
+   "maxWidth": 229
+  },
+  "mrz1": {
+   "maxWidth": 683
+  },
+  "mrz2": {
+   "maxWidth": 683
+  },
+  "issueDate": {
+   "maxWidth": 493
+  },
+  "dob": {
+   "maxWidth": 493
+  },
+  "nationality": {
+   "maxWidth": 491
+  },
+  "birthplace": {
+   "maxWidth": 401
+  }
+ },
+ "ar-passport": {
+  "surnameOnly": {
+   "maxWidth": 490
+  },
+  "givenNameOnly": {
+   "maxWidth": 490
+  },
+  "mrz1": {
+   "maxWidth": 693
+  },
+  "mrz2": {
+   "maxWidth": 693
+  },
+  "passportNo": {
+   "maxWidth": 261
+  },
+  "sex": {
+   "maxWidth": 490
+  },
+  "nationality": {
+   "maxWidth": 490
+  },
+  "birthplace": {
+   "maxWidth": 256
+  }
+ },
+ "co-passport": {
+  "docType": {
+   "maxWidth": 506
+  },
+  "countryCode": {
+   "maxWidth": 418
+  },
+  "passportNo": {
+   "maxWidth": 247
+  },
+  "surnameOnly": {
+   "maxWidth": 506
+  },
+  "givenNameOnly": {
+   "maxWidth": 506
+  },
+  "nationality": {
+   "maxWidth": 506
+  },
+  "dob": {
+   "maxWidth": 506
+  },
+  "idNo": {
+   "maxWidth": 280
+  },
+  "sex": {
+   "maxWidth": 506
+  },
+  "birthplace": {
+   "maxWidth": 418
+  },
+  "issueDate": {
+   "maxWidth": 506
+  },
+  "authority": {
+   "maxWidth": 280
+  },
+  "expiryDate": {
+   "maxWidth": 506
+  },
+  "mrz1": {
+   "maxWidth": 721
+  },
+  "mrz2": {
+   "maxWidth": 721
+  }
+ },
+ "cl-passport": {
+  "surnameOnly": {
+   "maxWidth": 465
+  },
+  "passportNo": {
+   "maxWidth": 252
+  },
+  "fullName": {
+   "maxWidth": 465
+  },
+  "dob": {
+   "maxWidth": 463
+  },
+  "mrz1": {
+   "maxWidth": 646
+  },
+  "mrz2": {
+   "maxWidth": 646
+  },
+  "issueDate": {
+   "maxWidth": 464
+  },
+  "expiryDate": {
+   "maxWidth": 463
+  },
+  "birthplace": {
+   "maxWidth": 464
+  }
+ },
+ "ve-passport": {
+  "surnameOnly": {
+   "maxWidth": 502
+  },
+  "docType": {
+   "maxWidth": 502
+  },
+  "authority": {
+   "maxWidth": 420
+  },
+  "givenNameOnly": {
+   "maxWidth": 501
+  },
+  "nationality": {
+   "maxWidth": 502
+  },
+  "dob": {
+   "maxWidth": 502
+  },
+  "issueDate": {
+   "maxWidth": 502
+  },
+  "expiryDate": {
+   "maxWidth": 502
+  },
+  "passportNo": {
+   "maxWidth": 314
+  },
+  "birthplace": {
+   "maxWidth": 314
+  },
+  "sex": {
+   "maxWidth": 314
+  },
+  "fullName": {
+   "maxWidth": 500
+  },
+  "mrz1": {
+   "maxWidth": 704
+  },
+  "mrz2": {
+   "maxWidth": 704
+  }
+ },
+ "hn-passport": {
+  "surnameOnly": {
+   "maxWidth": 511
+  },
+  "nationality": {
+   "maxWidth": 266
+  },
+  "givenNameOnly": {
+   "maxWidth": 511
+  },
+  "dob": {
+   "maxWidth": 511
+  },
+  "idNo": {
+   "maxWidth": 313
+  },
+  "issueDate": {
+   "maxWidth": 511
+  },
+  "birthplace": {
+   "maxWidth": 313
+  },
+  "expiryDate": {
+   "maxWidth": 511
+  },
+  "sex": {
+   "maxWidth": 313
+  },
+  "mrz1": {
+   "maxWidth": 702
+  },
+  "mrz2": {
+   "maxWidth": 702
+  }
+ },
+ "dm-passport": {
+  "mrz1": {
+   "maxWidth": 703
+  },
+  "mrz2": {
+   "maxWidth": 703
+  },
+  "givenNameOnly": {
+   "maxWidth": 678
+  },
+  "expiryDate": {
+   "maxWidth": 513
+  },
+  "issueDate": {
+   "maxWidth": 513
+  },
+  "dob": {
+   "maxWidth": 513
+  },
+  "sex": {
+   "maxWidth": 266
+  },
+  "birthplace": {
+   "maxWidth": 264
+  },
+  "nationality": {
+   "maxWidth": 513
+  },
+  "surnameOnly": {
+   "maxWidth": 513
+  },
+  "docType": {
+   "maxWidth": 513
+  },
+  "countryCode": {
+   "maxWidth": 425
+  },
+  "passportNo": {
+   "maxWidth": 218
+  }
+ },
+ "ru-passport": {
+  "authority": {
+   "maxWidth": 475
+  },
+  "issueDate": {
+   "maxWidth": 567
+  },
+  "passportNo": {
+   "maxWidth": 303
+  },
+  "surnameOnly": {
+   "maxWidth": 356
+  },
+  "givenNameOnly": {
+   "maxWidth": 346
+  },
+  "sex": {
+   "maxWidth": 454
+  },
+  "dob": {
+   "maxWidth": 308
+  },
+  "birthplace": {
+   "maxWidth": 413
+  }
+ },
+ "ua-passport": {
+  "passportNo": {
+   "maxWidth": 256
+  },
+  "surnameOnly": {
+   "maxWidth": 507
+  },
+  "givenNameOnly": {
+   "maxWidth": 508
+  },
+  "dob": {
+   "maxWidth": 508
+  },
+  "idNo": {
+   "maxWidth": 255
+  },
+  "sex": {
+   "maxWidth": 507
+  },
+  "birthplace": {
+   "maxWidth": 421
+  },
+  "issueDate": {
+   "maxWidth": 508
+  },
+  "authority": {
+   "maxWidth": 255
+  },
+  "expiryDate": {
+   "maxWidth": 508
+  },
+  "mrz1": {
+   "maxWidth": 697
+  },
+  "mrz2": {
+   "maxWidth": 697
+  }
+ },
+ "by-passport": {
+  "passportNo": {
+   "maxWidth": 189
+  },
+  "surnameOnly": {
+   "maxWidth": 462
+  },
+  "givenNameOnly": {
+   "maxWidth": 462
+  },
+  "sex": {
+   "maxWidth": 462
+  },
+  "mrz1": {
+   "maxWidth": 671
+  },
+  "mrz2": {
+   "maxWidth": 671
+  },
+  "issueDate": {
+   "maxWidth": 461
+  },
+  "dob": {
+   "maxWidth": 461
+  }
+ },
+ "ee-passport": {
+  "sex": {
+   "maxWidth": 471
+  },
+  "passportNo": {
+   "maxWidth": 197
+  },
+  "mrz1": {
+   "maxWidth": 698
+  },
+  "mrz2": {
+   "maxWidth": 698
+  },
+  "surnameOnly": {
+   "maxWidth": 471
+  },
+  "givenNameOnly": {
+   "maxWidth": 471
+  },
+  "dob": {
+   "maxWidth": 471
+  },
+  "issueDate": {
+   "maxWidth": 471
+  },
+  "expiryDate": {
+   "maxWidth": 471
+  },
+  "nationality": {
+   "maxWidth": 276
+  },
+  "birthplace": {
+   "maxWidth": 228
+  }
+ },
+ "lv-passport": {
+  "givenNameOnly": {
+   "maxWidth": 458
+  },
+  "passportNo": {
+   "maxWidth": 248
+  },
+  "mrz1": {
+   "maxWidth": 590
+  },
+  "mrz2": {
+   "maxWidth": 590
+  },
+  "issueDate": {
+   "maxWidth": 458
+  },
+  "dob": {
+   "maxWidth": 296
+  },
+  "expiryDate": {
+   "maxWidth": 459
+  },
+  "birthplace": {
+   "maxWidth": 459
+  }
+ },
+ "lt-passport": {
+  "passportNo": {
+   "maxWidth": 313
+  },
+  "surnameOnly": {
+   "maxWidth": 492
+  },
+  "givenNameOnly": {
+   "maxWidth": 492
+  },
+  "dob": {
+   "maxWidth": 490
+  },
+  "idNo": {
+   "maxWidth": 286
+  },
+  "sex": {
+   "maxWidth": 492
+  },
+  "birthplace": {
+   "maxWidth": 284
+  },
+  "issueDate": {
+   "maxWidth": 492
+  },
+  "authority": {
+   "maxWidth": 286
+  },
+  "expiryDate": {
+   "maxWidth": 492
+  },
+  "mrz1": {
+   "maxWidth": 700
+  },
+  "mrz2": {
+   "maxWidth": 701
+  }
+ },
+ "sk-passport": {
+  "givenNameOnly": {
+   "maxWidth": 511
+  },
+  "sex": {
+   "maxWidth": 512
+  },
+  "passportNo": {
+   "maxWidth": 262
+  },
+  "mrz1": {
+   "maxWidth": 691
+  },
+  "mrz2": {
+   "maxWidth": 691
+  },
+  "dob": {
+   "maxWidth": 511
+  },
+  "issueDate": {
+   "maxWidth": 512
+  },
+  "expiryDate": {
+   "maxWidth": 512
+  },
+  "nationality": {
+   "maxWidth": 395
+  },
+  "birthplace": {
+   "maxWidth": 259
+  }
+ },
+ "hu-passport": {
+  "passportNo": {
+   "maxWidth": 438
+  },
+  "mrz1": {
+   "maxWidth": 695
+  },
+  "mrz2": {
+   "maxWidth": 695
+  },
+  "givenNameOnly": {
+   "maxWidth": 580
+  },
+  "sex": {
+   "maxWidth": 581
+  },
+  "dob": {
+   "maxWidth": 438
+  },
+  "issueDate": {
+   "maxWidth": 581
+  },
+  "expiryDate": {
+   "maxWidth": 581
+  },
+  "birthplace": {
+   "maxWidth": 513
+  },
+  "nationality": {
+   "maxWidth": 580
+  }
+ },
+ "bg-passport": {
+  "passportNo": {
+   "maxWidth": 189
+  },
+  "surnameOnly": {
+   "maxWidth": 488
+  },
+  "givenNameOnly": {
+   "maxWidth": 488
+  },
+  "nationality": {
+   "maxWidth": 487
+  },
+  "dob": {
+   "maxWidth": 488
+  },
+  "idNo": {
+   "maxWidth": 247
+  },
+  "birthplace": {
+   "maxWidth": 293
+  },
+  "issueDate": {
+   "maxWidth": 488
+  },
+  "authority": {
+   "maxWidth": 245
+  },
+  "expiryDate": {
+   "maxWidth": 488
+  },
+  "mrz1": {
+   "maxWidth": 702
+  },
+  "mrz2": {
+   "maxWidth": 703
+  }
+ },
+ "cy-passport": {
+  "passportNo": {
+   "maxWidth": 329
+  },
+  "mrz1": {
+   "maxWidth": 581
+  },
+  "mrz2": {
+   "maxWidth": 581
+  },
+  "givenNameOnly": {
+   "maxWidth": 470
+  },
+  "surnameOnly": {
+   "maxWidth": 470
+  },
+  "issueDate": {
+   "maxWidth": 283
+  },
+  "dob": {
+   "maxWidth": 283
+  },
+  "expiryDate": {
+   "maxWidth": 283
+  },
+  "birthplace": {
+   "maxWidth": 283
+  },
+  "nationality": {
+   "maxWidth": 469
+  }
+ },
+ "mt-passport": {
+  "fullName": {
+   "maxWidth": 506
+  },
+  "givenNameOnly": {
+   "maxWidth": 506
+  },
+  "sex": {
+   "maxWidth": 260
+  },
+  "passportNo": {
+   "maxWidth": 260
+  },
+  "mrz1": {
+   "maxWidth": 704
+  },
+  "mrz2": {
+   "maxWidth": 704
+  },
+  "dob": {
+   "maxWidth": 506
+  },
+  "issueDate": {
+   "maxWidth": 506
+  },
+  "expiryDate": {
+   "maxWidth": 506
+  },
+  "nationality": {
+   "maxWidth": 506
+  },
+  "birthplace": {
+   "maxWidth": 506
+  }
+ },
+ "md-passport": {
+  "mrz1": {
+   "maxWidth": 701
+  },
+  "mrz2": {
+   "maxWidth": 701
+  },
+  "issueDate": {
+   "maxWidth": 487
+  },
+  "expiryDate": {
+   "maxWidth": 340
+  },
+  "birthplace": {
+   "maxWidth": 487
+  },
+  "dob": {
+   "maxWidth": 487
+  },
+  "idNo": {
+   "maxWidth": 340
+  },
+  "sex": {
+   "maxWidth": 84
+  },
+  "surnameOnly": {
+   "maxWidth": 167
+  },
+  "passportNo": {
+   "maxWidth": 192
+  },
+  "authority": {
+   "maxWidth": 360
+  },
+  "docType": {
+   "maxWidth": 487
+  },
+  "givenNameOnly": {
+   "maxWidth": 487
+  },
+  "nationality": {
+   "maxWidth": 487
+  }
+ },
+ "am-passport": {
+  "mrz1": {
+   "maxWidth": 669
+  },
+  "mrz2": {
+   "maxWidth": 669
+  },
+  "passportNo": {
+   "maxWidth": 277
+  },
+  "givenNameOnly": {
+   "maxWidth": 463
+  },
+  "sex": {
+   "maxWidth": 465
+  },
+  "dob": {
+   "maxWidth": 465
+  },
+  "issueDate": {
+   "maxWidth": 466
+  },
+  "expiryDate": {
+   "maxWidth": 261
+  },
+  "nationality": {
+   "maxWidth": 393
+  }
+ },
+ "kg-passport": {
+  "surnameOnly": {
+   "maxWidth": 465
+  },
+  "givenNameOnly": {
+   "maxWidth": 464
+  },
+  "sex": {
+   "maxWidth": 278
+  },
+  "passportNo": {
+   "maxWidth": 167
+  },
+  "idNo": {
+   "maxWidth": 607
+  },
+  "mrz1": {
+   "maxWidth": 635
+  },
+  "mrz2": {
+   "maxWidth": 635
+  },
+  "dob": {
+   "maxWidth": 462
+  },
+  "issueDate": {
+   "maxWidth": 460
+  },
+  "expiryDate": {
+   "maxWidth": 460
+  },
+  "nationality": {
+   "maxWidth": 462
+  },
+  "birthplace": {
+   "maxWidth": 462
+  }
+ },
+ "uz-passport": {
+  "surnameOnly": {
+   "maxWidth": 460
+  },
+  "mrz1": {
+   "maxWidth": 620
+  },
+  "passportNo": {
+   "maxWidth": 223
+  },
+  "givenNameOnly": {
+   "maxWidth": 460
+  },
+  "sex": {
+   "maxWidth": 447
+  },
+  "idNo": {
+   "maxWidth": 292
+  },
+  "issueDate": {
+   "maxWidth": 462
+  },
+  "dob": {
+   "maxWidth": 462
+  },
+  "expiryDate": {
+   "maxWidth": 462
+  },
+  "birthplace": {
+   "maxWidth": 379
+  },
+  "nationality": {
+   "maxWidth": 460
+  }
+ },
+ "pk-passport": {
+  "mrz1": {
+   "maxWidth": 705
+  },
+  "mrz2": {
+   "maxWidth": 705
+  },
+  "expiryDate": {
+   "maxWidth": 495
+  },
+  "issueDate": {
+   "maxWidth": 495
+  },
+  "sex": {
+   "maxWidth": 494
+  },
+  "passportNo": {
+   "maxWidth": 254
+  },
+  "dob": {
+   "maxWidth": 494
+  },
+  "givenNameOnly": {
+   "maxWidth": 494
+  },
+  "surnameOnly": {
+   "maxWidth": 493
+  },
+  "docType": {
+   "maxWidth": 493
+  },
+  "countryCode": {
+   "maxWidth": 417
+  },
+  "birthplace": {
+   "maxWidth": 494
+  }
+ },
+ "mm-passport": {
+  "mrz1": {
+   "maxWidth": 689
+  },
+  "mrz2": {
+   "maxWidth": 689
+  },
+  "expiryDate": {
+   "maxWidth": 508
+  },
+  "issueDate": {
+   "maxWidth": 508
+  },
+  "sex": {
+   "maxWidth": 508
+  },
+  "dob": {
+   "maxWidth": 508
+  },
+  "nationality": {
+   "maxWidth": 508
+  },
+  "fullName": {
+   "maxWidth": 508
+  },
+  "docType": {
+   "maxWidth": 508
+  },
+  "countryCode": {
+   "maxWidth": 422
+  },
+  "passportNo": {
+   "maxWidth": 245
+  },
+  "birthplace": {
+   "maxWidth": 316
+  },
+  "authority": {
+   "maxWidth": 316
+  },
+  "surnameOnly": {
+   "maxWidth": 268
+  }
+ },
+ "om-passport": {
+  "mrz1": {
+   "maxWidth": 554
+  },
+  "mrz2": {
+   "maxWidth": 554
+  },
+  "sex": {
+   "maxWidth": 425
+  },
+  "givenNameOnly": {
+   "maxWidth": 392
+  },
+  "surnameOnly": {
+   "maxWidth": 393
+  },
+  "birthplace": {
+   "maxWidth": 262
+  }
+ },
+ "eg-passport": {
+  "docType": {
+   "maxWidth": 488
+  },
+  "countryCode": {
+   "maxWidth": 388
+  },
+  "passportNo": {
+   "maxWidth": 220
+  },
+  "fullName": {
+   "maxWidth": 488
+  },
+  "dob": {
+   "maxWidth": 488
+  },
+  "nationality": {
+   "maxWidth": 243
+  },
+  "sex": {
+   "maxWidth": 488
+  },
+  "birthplace": {
+   "maxWidth": 358
+  },
+  "issueDate": {
+   "maxWidth": 488
+  },
+  "expiryDate": {
+   "maxWidth": 243
+  },
+  "mrz1": {
+   "maxWidth": 702
+  },
+  "mrz2": {
+   "maxWidth": 702
+  }
+ },
+ "ma-passport": {
+  "mrz1": {
+   "maxWidth": 703
+  },
+  "mrz2": {
+   "maxWidth": 703
+  },
+  "expiryDate": {
+   "maxWidth": 498
+  },
+  "issueDate": {
+   "maxWidth": 498
+  },
+  "birthplace": {
+   "maxWidth": 498
+  },
+  "nationality": {
+   "maxWidth": 499
+  },
+  "givenNameOnly": {
+   "maxWidth": 498
+  },
+  "fullName": {
+   "maxWidth": 499
+  },
+  "passportNo": {
+   "maxWidth": 665
+  },
+  "docType": {
+   "maxWidth": 476
+  },
+  "countryCode": {
+   "maxWidth": 391
+  },
+  "sex": {
+   "maxWidth": 320
+  },
+  "dob": {
+   "maxWidth": 252
+  }
+ },
+ "tn-passport": {
+  "surnameOnly": {
+   "maxWidth": 490
+  },
+  "givenNameOnly": {
+   "maxWidth": 491
+  },
+  "sex": {
+   "maxWidth": 491
+  },
+  "mrz1": {
+   "maxWidth": 642
+  },
+  "mrz2": {
+   "maxWidth": 642
+  },
+  "passportNo": {
+   "maxWidth": 277
+  },
+  "dob": {
+   "maxWidth": 491
+  },
+  "issueDate": {
+   "maxWidth": 491
+  },
+  "expiryDate": {
+   "maxWidth": 491
+  }
+ },
+ "za-passport": {
+  "surnameOnly": {
+   "maxWidth": 499
+  },
+  "idNo": {
+   "maxWidth": 246
+  },
+  "givenNameOnly": {
+   "maxWidth": 500
+  },
+  "passportNo": {
+   "maxWidth": 245
+  },
+  "mrz1": {
+   "maxWidth": 696
+  },
+  "mrz2": {
+   "maxWidth": 696
+  },
+  "sex": {
+   "maxWidth": 499
+  },
+  "dob": {
+   "maxWidth": 499
+  },
+  "issueDate": {
+   "maxWidth": 501
+  },
+  "nationality": {
+   "maxWidth": 498
+  }
+ },
+ "ng-passport": {
+  "mrz1": {
+   "maxWidth": 697
+  },
+  "mrz2": {
+   "maxWidth": 697
+  },
+  "expiryDate": {
+   "maxWidth": 497
+  },
+  "issueDate": {
+   "maxWidth": 497
+  },
+  "sex": {
+   "maxWidth": 497
+  },
+  "birthplace": {
+   "maxWidth": 429
+  },
+  "dob": {
+   "maxWidth": 497
+  },
+  "nationality": {
+   "maxWidth": 497
+  },
+  "givenNameOnly": {
+   "maxWidth": 497
+  },
+  "surnameOnly": {
+   "maxWidth": 497
+  },
+  "docType": {
+   "maxWidth": 497
+  },
+  "countryCode": {
+   "maxWidth": 355
+  },
+  "authority": {
+   "maxWidth": 237
+  },
+  "passportNo": {
+   "maxWidth": 195
+  }
+ },
+ "ke-passport": {
+  "passportNo": {
+   "maxWidth": 242
+  },
+  "idNo": {
+   "maxWidth": 243
+  },
+  "countryCode": {
+   "maxWidth": 427
+  },
+  "docType": {
+   "maxWidth": 500
+  },
+  "surnameOnly": {
+   "maxWidth": 500
+  },
+  "givenNameOnly": {
+   "maxWidth": 500
+  },
+  "nationality": {
+   "maxWidth": 500
+  },
+  "dob": {
+   "maxWidth": 501
+  },
+  "issueDate": {
+   "maxWidth": 500
+  },
+  "expiryDate": {
+   "maxWidth": 500
+  },
+  "mrz1": {
+   "maxWidth": 695
+  },
+  "mrz2": {
+   "maxWidth": 695
+  },
+  "authority": {
+   "maxWidth": 243
+  },
+  "sex": {
+   "maxWidth": 500
+  },
+  "birthplace": {
+   "maxWidth": 428
+  }
+ },
+ "ug-passport": {
+  "surnameOnly": {
+   "maxWidth": 463
+  },
+  "givenNameOnly": {
+   "maxWidth": 462
+  },
+  "sex": {
+   "maxWidth": 463
+  },
+  "passportNo": {
+   "maxWidth": 246
+  },
+  "fullName": {
+   "maxWidth": 373
+  },
+  "mrz1": {
+   "maxWidth": 682
+  },
+  "mrz2": {
+   "maxWidth": 682
+  },
+  "issueDate": {
+   "maxWidth": 462
+  },
+  "dob": {
+   "maxWidth": 463
+  },
+  "expiryDate": {
+   "maxWidth": 463
+  },
+  "nationality": {
+   "maxWidth": 463
+  }
+ },
+ "bf-passport": {
+  "docType": {
+   "maxWidth": 493
+  },
+  "countryCode": {
+   "maxWidth": 422
+  },
+  "passportNo": {
+   "maxWidth": 217
+  },
+  "surnameOnly": {
+   "maxWidth": 493
+  },
+  "givenNameOnly": {
+   "maxWidth": 493
+  },
+  "nationality": {
+   "maxWidth": 493
+  },
+  "dob": {
+   "maxWidth": 493
+  },
+  "sex": {
+   "maxWidth": 312
+  },
+  "issueDate": {
+   "maxWidth": 493
+  },
+  "birthplace": {
+   "maxWidth": 312
+  },
+  "expiryDate": {
+   "maxWidth": 493
+  },
+  "authority": {
+   "maxWidth": 312
+  },
+  "mrz1": {
+   "maxWidth": 693
+  },
+  "mrz2": {
+   "maxWidth": 693
+  }
+ },
+ "dl-australia-queensland": {
+  "surnameOnly": {
+   "maxWidth": 824
+  },
+  "givenNameOnly": {
+   "maxWidth": 819
+  },
+  "passportNo": {
+   "maxWidth": 202
+  },
+  "dob": {
+   "maxWidth": 550
+  },
+  "sex": {
+   "maxWidth": 329
+  },
+  "issueDate": {
+   "maxWidth": 495
+  },
+  "expiryDate": {
+   "maxWidth": 366
+  }
+ },
+ "dl-australia-victoria": {
+  "dob": {
+   "maxWidth": 697
+  },
+  "issueDate": {
+   "maxWidth": 453
+  },
+  "surnameOnly": {
+   "maxWidth": 697
+  },
+  "passportNo": {
+   "maxWidth": 137
+  }
+ },
+ "dl-australia-western-australia": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 40
+  },
+  "passportNo": {
+   "maxWidth": 128
+  },
+  "surnameOnly": {
+   "maxWidth": 675
+  }
+ },
+ "dl-austria": {
+  "dob": {
+   "maxWidth": 464
+  },
+  "issueDate": {
+   "maxWidth": 463
+  },
+  "expiryDate": {
+   "maxWidth": 335
+  },
+  "surnameOnly": {
+   "maxWidth": 464
+  },
+  "givenNameOnly": {
+   "maxWidth": 464
+  },
+  "passportNo": {
+   "maxWidth": 460
+  }
+ },
+ "dl-belarus": {
+  "dob": {
+   "maxWidth": 492
+  },
+  "issueDate": {
+   "maxWidth": 492
+  },
+  "expiryDate": {
+   "maxWidth": 274
+  },
+  "surnameOnly": {
+   "maxWidth": 374
+  },
+  "givenNameOnly": {
+   "maxWidth": 492
+  }
+ },
+ "dl-belgium": {
+  "passportNo": {
+   "maxWidth": 516
+  },
+  "dob": {
+   "maxWidth": 512
+  },
+  "issueDate": {
+   "maxWidth": 512
+  },
+  "surnameOnly": {
+   "maxWidth": 751
+  }
+ },
+ "dl-canada-british-columbia-province": {
+  "surnameOnly": {
+   "maxWidth": 688
+  },
+  "givenNameOnly": {
+   "maxWidth": 688
+  },
+  "passportNo": {
+   "maxWidth": 173
+  },
+  "dob": {
+   "maxWidth": 186
+  },
+  "issueDate": {
+   "maxWidth": 406
+  },
+  "expiryDate": {
+   "maxWidth": 405
+  },
+  "sex": {
+   "maxWidth": 447
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 20,
+   "maxLines": 29
+  }
+ },
+ "dl-canada-nwt": {
+  "passportNo": {
+   "maxWidth": 210
+  },
+  "surnameOnly": {
+   "maxWidth": 483
+  },
+  "givenNameOnly": {
+   "maxWidth": 483
+  },
+  "dob": {
+   "maxWidth": 482
+  },
+  "expiryDate": {
+   "maxWidth": 283
+  },
+  "sex": {
+   "maxWidth": 483
+  },
+  "issueDate": {
+   "maxWidth": 483
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 20,
+   "maxLines": 29
+  },
+  "idNo": {
+   "maxWidth": 176
+  },
+  "idNoBack": {
+   "maxWidth": 280
+  }
+ },
+ "dl-canada-quebec": {
+  "sex": {
+   "maxWidth": 118
+  },
+  "expiryDate": {
+   "maxWidth": 436
+  },
+  "dob": {
+   "maxWidth": 201
+  },
+  "surnameOnly": {
+   "maxWidth": 118
+  }
+ },
+ "dl-china-vehicle": {
+  "passportNo": {
+   "maxWidth": 582
+  },
+  "extra1": {
+   "maxWidth": 295
+  },
+  "cnName": {
+   "maxWidth": 583
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 24,
+   "maxLines": 31
+  },
+  "extra3": {
+   "maxWidth": 353
+  },
+  "idNo": {
+   "maxWidth": 361
+  },
+  "extra2": {
+   "maxWidth": 380
+  },
+  "issueDate": {
+   "maxWidth": 427
+  },
+  "expiryDate": {
+   "maxWidth": 179
+  },
+  "passportNo2": {
+   "maxWidth": 586
+  },
+  "cardSerial": {
+   "maxWidth": 372
+  }
+ },
+ "dl-czech-republic": {
+  "dob": {
+   "maxWidth": 472
+  },
+  "issueDate": {
+   "maxWidth": 473
+  },
+  "expiryDate": {
+   "maxWidth": 292
+  },
+  "surnameOnly": {
+   "maxWidth": 474
+  },
+  "givenNameOnly": {
+   "maxWidth": 473
+  }
+ },
+ "dl-france": {
+  "dob": {
+   "maxWidth": 501
+  },
+  "issueDate": {
+   "maxWidth": 503
+  },
+  "expiryDate": {
+   "maxWidth": 500
+  },
+  "passportNo": {
+   "maxWidth": 502
+  },
+  "surnameOnly": {
+   "maxWidth": 501
+  }
+ },
+ "dl-hungary": {
+  "surnameOnly": {
+   "maxWidth": 480
+  },
+  "givenNameOnly": {
+   "maxWidth": 480
+  },
+  "dob": {
+   "maxWidth": 479
+  },
+  "issueDate": {
+   "maxWidth": 479
+  },
+  "authority": {
+   "maxWidth": 258
+  },
+  "expiryDate": {
+   "maxWidth": 479
+  },
+  "passportNo": {
+   "maxWidth": 475
+  }
+ },
+ "dl-ireland": {
+  "mrz1": {
+   "maxWidth": 665
+  },
+  "passportNo": {
+   "maxWidth": 339
+  },
+  "dob": {
+   "maxWidth": 476
+  },
+  "issueDate": {
+   "maxWidth": 477
+  },
+  "expiryDate": {
+   "maxWidth": 475
+  },
+  "surnameOnly": {
+   "maxWidth": 476
+  },
+  "givenNameOnly": {
+   "maxWidth": 476
+  }
+ },
+ "dl-italy": {
+  "surnameOnly": {
+   "maxWidth": 514
+  },
+  "givenNameOnly": {
+   "maxWidth": 515
+  },
+  "dob": {
+   "maxWidth": 473
+  },
+  "extra1": {
+   "maxWidth": 701
+  },
+  "issueDate": {
+   "maxWidth": 473
+  },
+  "expiryDate": {
+   "maxWidth": 475
+  }
+ },
+ "dl-japan": {
+  "cnName": {
+   "maxWidth": 638
+  },
+  "dob": {
+   "maxWidth": 265
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 22,
+   "maxLines": 36
+  },
+  "issueDate": {
+   "maxWidth": 613
+  },
+  "extra1": {
+   "maxWidth": 373
+  },
+  "expiryDate": {
+   "maxWidth": 690
+  },
+  "passportNo": {
+   "maxWidth": 595
+  },
+  "authority": {
+   "maxWidth": 223
+  }
+ },
+ "dl-malaysia": {
+  "fullName": {
+   "maxWidth": 464
+  },
+  "passportNo": {
+   "maxWidth": 294
+  },
+  "extra1": {
+   "maxWidth": 458
+  },
+  "expiryDate": {
+   "maxWidth": 458
+  }
+ },
+ "dl-mexico-print": {
+  "passportNo": {
+   "maxWidth": 504
+  },
+  "givenNameOnly": {
+   "maxWidth": 505
+  },
+  "surnameOnly": {
+   "maxWidth": 505
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 19,
+   "maxLines": 35
+  },
+  "issueDate": {
+   "maxWidth": 339
+  },
+  "expiryDate": {
+   "maxWidth": 339
+  },
+  "extra1": {
+   "maxWidth": 696
+  },
+  "dob": {
+   "maxWidth": 380
+  }
+ },
+ "dl-myanmar": {
+  "extra2": {
+   "maxWidth": 572
+  },
+  "passportNo": {
+   "maxWidth": 573
+  }
+ },
+ "dl-nigeria": {
+  "passportNo": {
+   "maxWidth": 614
+  },
+  "extra1": {
+   "maxWidth": 155
+  },
+  "dob": {
+   "maxWidth": 393
+  },
+  "expiryDate": {
+   "maxWidth": 153
+  },
+  "fullName": {
+   "maxWidth": 469
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 20,
+   "maxLines": 37
+  },
+  "sex": {
+   "maxWidth": 423
+  },
+  "issueDate": {
+   "maxWidth": 323
+  },
+  "cardSerial": {
+   "maxWidth": 505
+  }
+ },
+ "dl-norway": {
+  "surnameOnly": {
+   "maxWidth": 487
+  },
+  "givenNameOnly": {
+   "maxWidth": 488
+  },
+  "dob": {
+   "maxWidth": 487
+  },
+  "issueDate": {
+   "maxWidth": 487
+  },
+  "authority": {
+   "maxWidth": 310
+  },
+  "expiryDate": {
+   "maxWidth": 487
+  },
+  "passportNo": {
+   "maxWidth": 311
+  },
+  "idNo": {
+   "maxWidth": 487
+  },
+  "extra1": {
+   "maxWidth": 677
+  }
+ },
+ "dl-peru": {
+  "passportNo": {
+   "maxWidth": 573
+  },
+  "mrz1": {
+   "maxWidth": 1422
+  },
+  "mrz2": {
+   "maxWidth": 1422
+  },
+  "mrz3": {
+   "maxWidth": 1422
+  }
+ },
+ "dl-phipplines": {
+  "fullName": {
+   "maxWidth": 464
+  },
+  "countryCode": {
+   "maxWidth": 464
+  },
+  "sex": {
+   "maxWidth": 382
+  },
+  "dob": {
+   "maxWidth": 333
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 19,
+   "maxLines": 36
+  },
+  "passportNo": {
+   "maxWidth": 464
+  },
+  "expiryDate": {
+   "maxWidth": 296
+  },
+  "cardSerial": {
+   "maxWidth": 198
+  }
+ },
+ "dl-poland": {
+  "surnameOnly": {
+   "maxWidth": 455
+  },
+  "dob": {
+   "maxWidth": 456
+  },
+  "issueDate": {
+   "maxWidth": 456
+  },
+  "expiryDate": {
+   "maxWidth": 457
+  },
+  "passportNo": {
+   "maxWidth": 457
+  },
+  "extra1": {
+   "maxWidth": 672
+  },
+  "givenNameOnly": {
+   "maxWidth": 145
+  }
+ },
+ "dl-singapore": {
+  "passportNo": {
+   "maxWidth": 319
+  },
+  "fullName": {
+   "maxWidth": 432
+  },
+  "dob": {
+   "maxWidth": 358
+  },
+  "issueDate": {
+   "maxWidth": 358
+  },
+  "passportNo2": {
+   "maxWidth": 224
+  }
+ },
+ "dl-sri-lanka": {
+  "passportNo": {
+   "maxWidth": 532
+  },
+  "dob": {
+   "maxWidth": 531
+  },
+  "issueDate": {
+   "maxWidth": 531
+  },
+  "expiryDate": {
+   "maxWidth": 530
+  },
+  "surnameOnly": {
+   "maxWidth": 530
+  },
+  "givenNameOnly": {
+   "maxWidth": 529
+  }
+ },
+ "dl-sweden": {
+  "birthplace": {
+   "maxWidth": 339
+  },
+  "dob": {
+   "maxWidth": 436
+  },
+  "expiryDate": {
+   "maxWidth": 435
+  },
+  "surnameOnly": {
+   "maxWidth": 435
+  },
+  "givenNameOnly": {
+   "maxWidth": 436
+  },
+  "passportNo": {
+   "maxWidth": 435
+  }
+ },
+ "dl-taiwan": {
+  "idNo": {
+   "maxWidth": 630
+  },
+  "cnName": {
+   "maxWidth": 632
+  },
+  "sexCn": {
+   "maxWidth": 320
+  },
+  "dob": {
+   "maxWidth": 628
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 28,
+   "maxLines": 24
+  },
+  "expiryDate": {
+   "maxWidth": 629
+  },
+  "cardSerial": {
+   "maxWidth": 329
+  },
+  "extra2": {
+   "maxWidth": 631
+  },
+  "extra1": {
+   "maxWidth": 334
+  },
+  "issueDate": {
+   "maxWidth": 628
+  },
+  "cardSerialShort": {
+   "maxWidth": 552
+  }
+ },
+ "dl-thailand": {
+  "passportNo": {
+   "maxWidth": 465
+  },
+  "issueDate": {
+   "maxWidth": 439
+  },
+  "expiryDate": {
+   "maxWidth": 193
+  },
+  "fullName": {
+   "maxWidth": 472
+  },
+  "dob": {
+   "maxWidth": 440
+  },
+  "idNo": {
+   "maxWidth": 296
+  },
+  "cardSerial": {
+   "maxWidth": 168
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 20,
+   "maxLines": 9
+  }
+ },
+ "dl-uae": {
+  "dob": {
+   "maxWidth": 345
+  },
+  "issueDate": {
+   "maxWidth": 343
+  },
+  "expiryDate": {
+   "maxWidth": 344
+  },
+  "passportNo": {
+   "maxWidth": 332
+  },
+  "surnameOnly": {
+   "maxWidth": 439
+  }
+ },
+ "dl-uk": {
+  "fullName": {
+   "maxWidth": 478
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 34
+  },
+  "dob": {
+   "maxWidth": 478
+  },
+  "issueDate": {
+   "maxWidth": 478
+  },
+  "expiryDate": {
+   "maxWidth": 478
+  },
+  "givenNameOnly": {
+   "maxWidth": 344
+  }
+ },
+ "dl-uk-provisional-driving": {
+  "dob": {
+   "maxWidth": 463
+  },
+  "passportNo": {
+   "maxWidth": 214
+  },
+  "issueDate": {
+   "maxWidth": 531
+  },
+  "expiryDate": {
+   "maxWidth": 532
+  },
+  "surnameOnly": {
+   "maxWidth": 532
+  },
+  "givenNameOnly": {
+   "maxWidth": 403
+  }
+ },
+ "dl-ukraine": {
+  "surnameOnly": {
+   "maxWidth": 432
+  },
+  "givenNameOnly": {
+   "maxWidth": 432
+  },
+  "dob": {
+   "maxWidth": 431
+  },
+  "birthplace": {
+   "maxWidth": 431
+  },
+  "issueDate": {
+   "maxWidth": 432
+  },
+  "expiryDate": {
+   "maxWidth": 209
+  },
+  "authority": {
+   "maxWidth": 432
+  },
+  "passportNo": {
+   "maxWidth": 431
+  },
+  "extra1": {
+   "maxWidth": 427
+  },
+  "passportNo2": {
+   "maxWidth": 657
+  }
+ },
+ "dl-us-alabama": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "extra2": {
+   "maxWidth": 169
+  },
+  "sex": {
+   "maxWidth": 231
+  },
+  "dob": {
+   "maxWidth": 410
+  },
+  "issueDate": {
+   "maxWidth": 443
+  },
+  "passportNo": {
+   "maxWidth": 376
+  },
+  "surnameOnly": {
+   "maxWidth": 471
+  },
+  "givenNameOnly": {
+   "maxWidth": 470
+  }
+ },
+ "dl-us-alaska": {
+  "issueDate": {
+   "maxWidth": 380
+  },
+  "dob": {
+   "maxWidth": 514
+  },
+  "surnameOnly": {
+   "maxWidth": 514
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 41
+  },
+  "sex": {
+   "maxWidth": 439
+  },
+  "extra3": {
+   "maxWidth": 365
+  },
+  "extra2": {
+   "maxWidth": 509
+  },
+  "expiryDate": {
+   "maxWidth": 510
+  },
+  "passportNo": {
+   "maxWidth": 676
+  }
+ },
+ "dl-us-arkansas": {
+  "dob": {
+   "maxWidth": 186
+  },
+  "expiryDate": {
+   "maxWidth": 300
+  },
+  "passportNo": {
+   "maxWidth": 400
+  }
+ },
+ "dl-us-california": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "dob": {
+   "maxWidth": 394
+  },
+  "sex": {
+   "maxWidth": 327
+  },
+  "issueDate": {
+   "maxWidth": 115
+  },
+  "expiryDate": {
+   "maxWidth": 397
+  },
+  "passportNo": {
+   "maxWidth": 408
+  },
+  "surnameOnly": {
+   "maxWidth": 411
+  },
+  "givenNameOnly": {
+   "maxWidth": 410
+  }
+ },
+ "dl-us-colombia": {
+  "passportNo": {
+   "maxWidth": 483
+  },
+  "sex": {
+   "maxWidth": 484
+  },
+  "issueDate": {
+   "maxWidth": 346
+  },
+  "surnameOnly": {
+   "maxWidth": 394
+  },
+  "givenNameOnly": {
+   "maxWidth": 484
+  }
+ },
+ "dl-us-colorado": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 44
+  },
+  "issueDate": {
+   "maxWidth": 343
+  },
+  "dob": {
+   "maxWidth": 501
+  },
+  "sex": {
+   "maxWidth": 166
+  },
+  "expiryDate": {
+   "maxWidth": 343
+  },
+  "cardSerial": {
+   "maxWidth": 501
+  },
+  "extra2": {
+   "maxWidth": 342
+  },
+  "extra3": {
+   "maxWidth": 502
+  },
+  "surnameOnly": {
+   "maxWidth": 484
+  },
+  "givenNameOnly": {
+   "maxWidth": 484
+  },
+  "passportNo": {
+   "maxWidth": 187
+  }
+ },
+ "dl-us-connecticut": {
+  "extra1": {
+   "maxWidth": 416
+  },
+  "sex": {
+   "maxWidth": 85
+  },
+  "passportNo": {
+   "maxWidth": 385
+  },
+  "dob": {
+   "maxWidth": 499
+  },
+  "extra2": {
+   "maxWidth": 87
+  },
+  "surnameOnly": {
+   "maxWidth": 475
+  },
+  "givenNameOnly": {
+   "maxWidth": 475
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 33
+  },
+  "issueDate": {
+   "maxWidth": 244
+  }
+ },
+ "dl-us-delaware": {
+  "issueDate": {
+   "maxWidth": 476
+  },
+  "expiryDate": {
+   "maxWidth": 231
+  },
+  "extra2": {
+   "maxWidth": 413
+  },
+  "extra3": {
+   "maxWidth": 267
+  },
+  "cardSerial": {
+   "maxWidth": 396
+  },
+  "sex": {
+   "maxWidth": 454
+  },
+  "dob": {
+   "maxWidth": 168
+  },
+  "surnameOnly": {
+   "maxWidth": 572
+  },
+  "passportNo": {
+   "maxWidth": 398
+  },
+  "givenNameOnly": {
+   "maxWidth": 456
+  }
+ },
+ "dl-us-florida": {
+  "sex": {
+   "maxWidth": 230
+  },
+  "cardSerial": {
+   "maxWidth": 230
+  },
+  "dob": {
+   "maxWidth": 416
+  },
+  "issueDate": {
+   "maxWidth": 395
+  },
+  "expiryDate": {
+   "maxWidth": 418
+  },
+  "surnameOnly": {
+   "maxWidth": 468
+  },
+  "givenNameOnly": {
+   "maxWidth": 467
+  },
+  "passportNo": {
+   "maxWidth": 443
+  }
+ },
+ "dl-us-georgia": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "sex": {
+   "maxWidth": 365
+  },
+  "cardSerial": {
+   "maxWidth": 368
+  },
+  "dob": {
+   "maxWidth": 177
+  },
+  "issueDate": {
+   "maxWidth": 429
+  },
+  "expiryDate": {
+   "maxWidth": 178
+  },
+  "passportNo": {
+   "maxWidth": 407
+  },
+  "surnameOnly": {
+   "maxWidth": 364
+  },
+  "givenNameOnly": {
+   "maxWidth": 265
+  }
+ },
+ "dl-us-hawaii": {
+  "sex": {
+   "maxWidth": 125
+  },
+  "birthplace": {
+   "maxWidth": 602
+  },
+  "passportNo": {
+   "maxWidth": 450
+  },
+  "surnameOnly": {
+   "maxWidth": 490
+  },
+  "givenNameOnly": {
+   "maxWidth": 125
+  }
+ },
+ "dl-us-idaho": {
+  "sex": {
+   "maxWidth": 370
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 38
+  },
+  "dob": {
+   "maxWidth": 136
+  },
+  "issueDate": {
+   "maxWidth": 122
+  },
+  "expiryDate": {
+   "maxWidth": 122
+  },
+  "surnameOnly": {
+   "maxWidth": 442
+  },
+  "givenNameOnly": {
+   "maxWidth": 444
+  },
+  "passportNo": {
+   "maxWidth": 421
+  }
+ },
+ "dl-us-illinois": {
+  "dob": {
+   "maxWidth": 454
+  },
+  "issueDate": {
+   "maxWidth": 187
+  },
+  "expiryDate": {
+   "maxWidth": 453
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "sex": {
+   "maxWidth": 413
+  },
+  "extra2": {
+   "maxWidth": 315
+  },
+  "extra3": {
+   "maxWidth": 268
+  },
+  "passportNo": {
+   "maxWidth": 393
+  },
+  "surnameOnly": {
+   "maxWidth": 456
+  },
+  "givenNameOnly": {
+   "maxWidth": 455
+  }
+ },
+ "dl-us-indiana": {
+  "sex": {
+   "maxWidth": 464
+  },
+  "dob": {
+   "maxWidth": 459
+  },
+  "issueDate": {
+   "maxWidth": 154
+  },
+  "expiryDate": {
+   "maxWidth": 279
+  },
+  "passportNo": {
+   "maxWidth": 462
+  },
+  "surnameOnly": {
+   "maxWidth": 499
+  },
+  "givenNameOnly": {
+   "maxWidth": 499
+  }
+ },
+ "dl-us-iowa": {
+  "sex": {
+   "maxWidth": 121
+  },
+  "cardSerial": {
+   "maxWidth": 122
+  },
+  "extra3": {
+   "maxWidth": 120
+  },
+  "dob": {
+   "maxWidth": 384
+  },
+  "issueDate": {
+   "maxWidth": 465
+  },
+  "expiryDate": {
+   "maxWidth": 253
+  },
+  "surnameOnly": {
+   "maxWidth": 501
+  },
+  "givenNameOnly": {
+   "maxWidth": 501
+  },
+  "passportNo": {
+   "maxWidth": 441
+  }
+ },
+ "dl-us-kansas": {
+  "issueDate": {
+   "maxWidth": 131
+  },
+  "dob": {
+   "maxWidth": 396
+  },
+  "expiryDate": {
+   "maxWidth": 130
+  },
+  "surnameOnly": {
+   "maxWidth": 448
+  },
+  "givenNameOnly": {
+   "maxWidth": 446
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 41
+  },
+  "sex": {
+   "maxWidth": 396
+  },
+  "cardSerial": {
+   "maxWidth": 397
+  },
+  "extra3": {
+   "maxWidth": 396
+  },
+  "passportNo": {
+   "maxWidth": 373
+  }
+ },
+ "dl-us-kentucky": {
+  "dob": {
+   "maxWidth": 649
+  }
+ },
+ "dl-us-louisiana": {
+  "expiryDate": {
+   "maxWidth": 220
+  },
+  "issueDate": {
+   "maxWidth": 254
+  },
+  "sex": {
+   "maxWidth": 453
+  },
+  "dob": {
+   "maxWidth": 427
+  },
+  "surnameOnly": {
+   "maxWidth": 145
+  },
+  "passportNo": {
+   "maxWidth": 412
+  },
+  "givenNameOnly": {
+   "maxWidth": 459
+  }
+ },
+ "dl-us-maine": {
+  "sex": {
+   "maxWidth": 204
+  },
+  "extra3": {
+   "maxWidth": 191
+  },
+  "surnameOnly": {
+   "maxWidth": 469
+  },
+  "dob": {
+   "maxWidth": 188
+  },
+  "issueDate": {
+   "maxWidth": 408
+  },
+  "expiryDate": {
+   "maxWidth": 398
+  },
+  "passportNo": {
+   "maxWidth": 398
+  },
+  "givenNameOnly": {
+   "maxWidth": 478
+  }
+ },
+ "dl-us-maryland": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 38
+  },
+  "sex": {
+   "maxWidth": 386
+  },
+  "dob": {
+   "maxWidth": 146
+  },
+  "issueDate": {
+   "maxWidth": 141
+  },
+  "expiryDate": {
+   "maxWidth": 141
+  },
+  "surnameOnly": {
+   "maxWidth": 499
+  },
+  "givenNameOnly": {
+   "maxWidth": 497
+  }
+ },
+ "dl-us-massachusetts": {
+  "passportNo": {
+   "maxWidth": 413
+  },
+  "extra3": {
+   "maxWidth": 350
+  },
+  "sex": {
+   "maxWidth": 357
+  },
+  "dob": {
+   "maxWidth": 170
+  },
+  "issueDate": {
+   "maxWidth": 164
+  },
+  "expiryDate": {
+   "maxWidth": 364
+  },
+  "surnameOnly": {
+   "maxWidth": 412
+  },
+  "givenNameOnly": {
+   "maxWidth": 411
+  }
+ },
+ "dl-us-michigan": {
+  "sex": {
+   "maxWidth": 475
+  },
+  "dob": {
+   "maxWidth": 460
+  },
+  "issueDate": {
+   "maxWidth": 158
+  },
+  "expiryDate": {
+   "maxWidth": 243
+  },
+  "passportNo": {
+   "maxWidth": 118
+  }
+ },
+ "dl-us-minnesota": {
+  "givenNameOnly": {
+   "maxWidth": 477
+  },
+  "birthplace": {
+   "maxWidth": 476
+  },
+  "sex": {
+   "maxWidth": 470
+  },
+  "passportNo": {
+   "maxWidth": 677
+  },
+  "dob": {
+   "maxWidth": 363
+  },
+  "issueDate": {
+   "maxWidth": 172
+  }
+ },
+ "dl-us-mississippi": {
+  "expiryDate": {
+   "maxWidth": 179
+  },
+  "dob": {
+   "maxWidth": 386
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 38
+  },
+  "issueDate": {
+   "maxWidth": 503
+  },
+  "sex": {
+   "maxWidth": 417
+  },
+  "cardSerial": {
+   "maxWidth": 325
+  },
+  "extra3": {
+   "maxWidth": 409
+  },
+  "passportNo": {
+   "maxWidth": 387
+  },
+  "surnameOnly": {
+   "maxWidth": 487
+  },
+  "givenNameOnly": {
+   "maxWidth": 488
+  }
+ },
+ "dl-us-missouri": {
+  "sex": {
+   "maxWidth": 457
+  },
+  "extra2": {
+   "maxWidth": 457
+  },
+  "dob": {
+   "maxWidth": 229
+  },
+  "issueDate": {
+   "maxWidth": 225
+  },
+  "expiryDate": {
+   "maxWidth": 232
+  },
+  "passportNo": {
+   "maxWidth": 434
+  },
+  "surnameOnly": {
+   "maxWidth": 497
+  },
+  "givenNameOnly": {
+   "maxWidth": 497
+  }
+ },
+ "dl-us-montana": {
+  "extra1": {
+   "maxWidth": 394
+  },
+  "passportNo": {
+   "maxWidth": 403
+  },
+  "sex": {
+   "maxWidth": 118
+  },
+  "extra2": {
+   "maxWidth": 118
+  },
+  "dob": {
+   "maxWidth": 403
+  },
+  "expiryDate": {
+   "maxWidth": 403
+  },
+  "extra3": {
+   "maxWidth": 111
+  },
+  "issueDate": {
+   "maxWidth": 403
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 35
+  },
+  "cardSerial": {
+   "maxWidth": 426
+  },
+  "surnameOnly": {
+   "maxWidth": 449
+  },
+  "givenNameOnly": {
+   "maxWidth": 448
+  }
+ },
+ "dl-us-nebraska": {
+  "sex": {
+   "maxWidth": 483
+  },
+  "passportNo": {
+   "maxWidth": 338
+  },
+  "surnameOnly": {
+   "maxWidth": 63
+  },
+  "givenNameOnly": {
+   "maxWidth": 698
+  }
+ },
+ "dl-us-nevada": {
+  "givenNameOnly": {
+   "maxWidth": 496
+  },
+  "surnameOnly": {
+   "maxWidth": 498
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 42
+  },
+  "extra2": {
+   "maxWidth": 374
+  },
+  "extra3": {
+   "maxWidth": 156
+  },
+  "sex": {
+   "maxWidth": 458
+  },
+  "extra1": {
+   "maxWidth": 449
+  },
+  "issueDate": {
+   "maxWidth": 116
+  },
+  "cardSerial": {
+   "maxWidth": 247
+  },
+  "passportNo": {
+   "maxWidth": 343
+  },
+  "dob": {
+   "maxWidth": 343
+  },
+  "expiryDate": {
+   "maxWidth": 344
+  }
+ },
+ "dl-us-new-hampshire": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 40
+  },
+  "sex": {
+   "maxWidth": 470
+  },
+  "dob": {
+   "maxWidth": 323
+  },
+  "issueDate": {
+   "maxWidth": 480
+  },
+  "expiryDate": {
+   "maxWidth": 480
+  },
+  "passportNo": {
+   "maxWidth": 289
+  },
+  "surnameOnly": {
+   "maxWidth": 480
+  },
+  "givenNameOnly": {
+   "maxWidth": 479
+  }
+ },
+ "dl-us-new-jersey": {
+  "issueDate": {
+   "maxWidth": 371
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 38
+  },
+  "sex": {
+   "maxWidth": 433
+  },
+  "extra3": {
+   "maxWidth": 255
+  },
+  "dob": {
+   "maxWidth": 406
+  },
+  "expiryDate": {
+   "maxWidth": 406
+  },
+  "passportNo": {
+   "maxWidth": 158
+  },
+  "surnameOnly": {
+   "maxWidth": 472
+  },
+  "givenNameOnly": {
+   "maxWidth": 472
+  }
+ },
+ "dl-us-new-mexico": {
+  "issueDate": {
+   "maxWidth": 248
+  },
+  "dob": {
+   "maxWidth": 502
+  },
+  "expiryDate": {
+   "maxWidth": 248
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 40
+  },
+  "sex": {
+   "maxWidth": 425
+  },
+  "extra2": {
+   "maxWidth": 290
+  },
+  "passportNo": {
+   "maxWidth": 414
+  },
+  "surnameOnly": {
+   "maxWidth": 503
+  },
+  "givenNameOnly": {
+   "maxWidth": 502
+  }
+ },
+ "dl-us-new-york": {
+  "extra1": {
+   "maxWidth": 106
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 43
+  },
+  "extra2": {
+   "maxWidth": 376
+  },
+  "sex": {
+   "maxWidth": 448
+  },
+  "dob": {
+   "maxWidth": 443
+  },
+  "expiryDate": {
+   "maxWidth": 426
+  },
+  "issueDate": {
+   "maxWidth": 426
+  },
+  "passportNo": {
+   "maxWidth": 456
+  },
+  "surnameOnly": {
+   "maxWidth": 474
+  },
+  "givenNameOnly": {
+   "maxWidth": 473
+  }
+ },
+ "dl-us-north-carolina": {
+  "dob": {
+   "maxWidth": 166
+  },
+  "expiryDate": {
+   "maxWidth": 166
+  },
+  "sex": {
+   "maxWidth": 442
+  },
+  "issueDate": {
+   "maxWidth": 449
+  },
+  "passportNo": {
+   "maxWidth": 436
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "givenNameOnly": {
+   "maxWidth": 479
+  }
+ },
+ "dl-us-northcarolina": {
+  "dob": {
+   "maxWidth": 166
+  },
+  "expiryDate": {
+   "maxWidth": 166
+  },
+  "sex": {
+   "maxWidth": 442
+  },
+  "cardSerial": {
+   "maxWidth": 444
+  },
+  "issueDate": {
+   "maxWidth": 449
+  },
+  "passportNo": {
+   "maxWidth": 436
+  },
+  "surnameOnly": {
+   "maxWidth": 478
+  },
+  "givenNameOnly": {
+   "maxWidth": 479
+  }
+ },
+ "dl-us-ohio": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 44
+  },
+  "sex": {
+   "maxWidth": 306
+  },
+  "extra2": {
+   "maxWidth": 423
+  },
+  "dob": {
+   "maxWidth": 236
+  },
+  "issueDate": {
+   "maxWidth": 635
+  },
+  "expiryDate": {
+   "maxWidth": 421
+  },
+  "surnameOnly": {
+   "maxWidth": 452
+  },
+  "givenNameOnly": {
+   "maxWidth": 452
+  },
+  "passportNo": {
+   "maxWidth": 422
+  }
+ },
+ "dl-us-oklahoma": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 40
+  },
+  "sex": {
+   "maxWidth": 388
+  },
+  "dob": {
+   "maxWidth": 430
+  },
+  "issueDate": {
+   "maxWidth": 261
+  },
+  "expiryDate": {
+   "maxWidth": 172
+  },
+  "passportNo": {
+   "maxWidth": 413
+  },
+  "surnameOnly": {
+   "maxWidth": 476
+  },
+  "givenNameOnly": {
+   "maxWidth": 476
+  }
+ },
+ "dl-us-oregon": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 41
+  },
+  "cardSerial": {
+   "maxWidth": 177
+  },
+  "extra3": {
+   "maxWidth": 177
+  },
+  "sex": {
+   "maxWidth": 429
+  },
+  "dob": {
+   "maxWidth": 636
+  },
+  "issueDate": {
+   "maxWidth": 429
+  },
+  "expiryDate": {
+   "maxWidth": 429
+  },
+  "passportNo": {
+   "maxWidth": 432
+  },
+  "surnameOnly": {
+   "maxWidth": 453
+  },
+  "givenNameOnly": {
+   "maxWidth": 452
+  }
+ },
+ "dl-us-pennsylvania": {},
+ "dl-us-pennsylvania-v2": {},
+ "dl-us-pensylvania": {
+  "dob": {
+   "maxWidth": 461
+  },
+  "expiryDate": {
+   "maxWidth": 461
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "sex": {
+   "maxWidth": 420
+  },
+  "extra3": {
+   "maxWidth": 326
+  },
+  "cardSerial": {
+   "maxWidth": 421
+  },
+  "issueDate": {
+   "maxWidth": 175
+  },
+  "passportNo": {
+   "maxWidth": 414
+  },
+  "surnameOnly": {
+   "maxWidth": 467
+  },
+  "givenNameOnly": {
+   "maxWidth": 467
+  }
+ },
+ "dl-us-rhode-island": {
+  "dob": {
+   "maxWidth": 471
+  },
+  "issueDate": {
+   "maxWidth": 258
+  },
+  "expiryDate": {
+   "maxWidth": 472
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 39
+  },
+  "extra3": {
+   "maxWidth": 227
+  },
+  "sex": {
+   "maxWidth": 417
+  },
+  "cardSerial": {
+   "maxWidth": 418
+  },
+  "passportNo": {
+   "maxWidth": 200
+  },
+  "surnameOnly": {
+   "maxWidth": 459
+  },
+  "givenNameOnly": {
+   "maxWidth": 573
+  }
+ },
+ "dl-us-south-carolina": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 41
+  },
+  "sex": {
+   "maxWidth": 412
+  },
+  "dob": {
+   "maxWidth": 398
+  },
+  "issueDate": {
+   "maxWidth": 380
+  },
+  "expiryDate": {
+   "maxWidth": 362
+  },
+  "passportNo": {
+   "maxWidth": 404
+  },
+  "surnameOnly": {
+   "maxWidth": 469
+  },
+  "givenNameOnly": {
+   "maxWidth": 469
+  }
+ },
+ "dl-us-south-carolina-v1-print": {
+  "passportNo": {
+   "maxWidth": 488
+  },
+  "sex": {
+   "maxWidth": 470
+  },
+  "dob": {
+   "maxWidth": 432
+  },
+  "expiryDate": {
+   "maxWidth": 432
+  },
+  "surnameOnly": {
+   "maxWidth": 557
+  },
+  "givenNameOnly": {
+   "maxWidth": 557
+  }
+ },
+ "dl-us-south-dakota": {
+  "sex": {
+   "maxWidth": 224
+  },
+  "dob": {
+   "maxWidth": 427
+  },
+  "issueDate": {
+   "maxWidth": 295
+  },
+  "expiryDate": {
+   "maxWidth": 295
+  },
+  "passportNo": {
+   "maxWidth": 429
+  },
+  "surnameOnly": {
+   "maxWidth": 470
+  },
+  "givenNameOnly": {
+   "maxWidth": 471
+  }
+ },
+ "dl-us-tennessee": {
+  "dob": {
+   "maxWidth": 182
+  },
+  "expiryDate": {
+   "maxWidth": 382
+  },
+  "issueDate": {
+   "maxWidth": 189
+  },
+  "extra3": {
+   "maxWidth": 235
+  },
+  "extra2": {
+   "maxWidth": 343
+  },
+  "sex": {
+   "maxWidth": 402
+  },
+  "cardSerial": {
+   "maxWidth": 411
+  },
+  "surnameOnly": {
+   "maxWidth": 437
+  },
+  "givenNameOnly": {
+   "maxWidth": 436
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 32
+  },
+  "passportNo": {
+   "maxWidth": 386
+  }
+ },
+ "dl-us-texas": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 37
+  },
+  "cardSerial": {
+   "maxWidth": 448
+  },
+  "sex": {
+   "maxWidth": 312
+  },
+  "dob": {
+   "maxWidth": 453
+  },
+  "issueDate": {
+   "maxWidth": 138
+  },
+  "expiryDate": {
+   "maxWidth": 216
+  },
+  "passportNo": {
+   "maxWidth": 448
+  },
+  "surnameOnly": {
+   "maxWidth": 492
+  },
+  "givenNameOnly": {
+   "maxWidth": 491
+  }
+ },
+ "dl-us-utah": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 38
+  },
+  "sex": {
+   "maxWidth": 405
+  },
+  "cardSerial": {
+   "maxWidth": 406
+  },
+  "extra3": {
+   "maxWidth": 406
+  },
+  "dob": {
+   "maxWidth": 404
+  },
+  "issueDate": {
+   "maxWidth": 163
+  },
+  "expiryDate": {
+   "maxWidth": 163
+  },
+  "passportNo": {
+   "maxWidth": 448
+  },
+  "surnameOnly": {
+   "maxWidth": 458
+  },
+  "givenNameOnly": {
+   "maxWidth": 458
+  }
+ },
+ "dl-us-vermont": {
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 40
+  },
+  "sex": {
+   "maxWidth": 396
+  },
+  "surnameOnly": {
+   "maxWidth": 423
+  },
+  "dob": {
+   "maxWidth": 170
+  },
+  "issueDate": {
+   "maxWidth": 111
+  },
+  "expiryDate": {
+   "maxWidth": 265
+  },
+  "passportNo": {
+   "maxWidth": 364
+  },
+  "givenNameOnly": {
+   "maxWidth": 463
+  }
+ },
+ "dl-us-virginia": {
+  "passportNo": {
+   "maxWidth": 490
+  },
+  "sex": {
+   "maxWidth": 488
+  },
+  "surnameOnly": {
+   "maxWidth": 402
+  },
+  "dob": {
+   "maxWidth": 293
+  },
+  "issueDate": {
+   "maxWidth": 294
+  },
+  "expiryDate": {
+   "maxWidth": 294
+  },
+  "givenNameOnly": {
+   "maxWidth": 324
+  }
+ },
+ "dl-us-washington": {
+  "surnameOnly": {
+   "maxWidth": 442
+  },
+  "givenNameOnly": {
+   "maxWidth": 443
+  },
+  "issueDate": {
+   "maxWidth": 149
+  },
+  "dob": {
+   "maxWidth": 395
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 43
+  },
+  "sex": {
+   "maxWidth": 401
+  },
+  "extra2": {
+   "maxWidth": 294
+  },
+  "expiryDate": {
+   "maxWidth": 149
+  }
+ },
+ "dl-us-west-virginia": {
+  "passportNo": {
+   "maxWidth": 539
+  },
+  "sex": {
+   "maxWidth": 105
+  },
+  "surnameOnly": {
+   "maxWidth": 803
+  },
+  "givenNameOnly": {
+   "maxWidth": 105
+  }
+ },
+ "dl-us-wisconsin": {
+  "extra1": {
+   "maxWidth": 138
+  },
+  "passportNo": {
+   "maxWidth": 465
+  },
+  "surnameOnly": {
+   "maxWidth": 466
+  },
+  "givenNameOnly": {
+   "maxWidth": 467
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 17,
+   "maxLines": 42
+  },
+  "extra2": {
+   "maxWidth": 299
+  },
+  "sex": {
+   "maxWidth": 429
+  },
+  "extra3": {
+   "maxWidth": 299
+  },
+  "issueDate": {
+   "maxWidth": 241
+  },
+  "expiryDate": {
+   "maxWidth": 239
+  },
+  "dob": {
+   "maxWidth": 480
+  }
+ },
+ "id-armenia-id-2011": {},
+ "id-austria": {
+  "sex": {
+   "maxWidth": 130
+  },
+  "dob": {
+   "maxWidth": 516
+  },
+  "idNo": {
+   "maxWidth": 515
+  }
+ },
+ "id-azerbaijan": {
+  "passportNo": {
+   "maxWidth": 457
+  },
+  "dob": {
+   "maxWidth": 203
+  },
+  "expiryDate": {
+   "maxWidth": 458
+  },
+  "issueDate": {
+   "maxWidth": 626
+  },
+  "surnameOnly": {
+   "maxWidth": 460
+  },
+  "givenNameOnly": {
+   "maxWidth": 460
+  }
+ },
+ "id-bangladesh": {
+  "fullName": {
+   "maxWidth": 496
+  },
+  "dob": {
+   "maxWidth": 496
+  },
+  "idNo": {
+   "maxWidth": 141
+  },
+  "mrz1": {
+   "maxWidth": 683
+  },
+  "mrz2": {
+   "maxWidth": 683
+  },
+  "mrz3": {
+   "maxWidth": 683
+  }
+ },
+ "id-belarus": {
+  "mrz1": {
+   "maxWidth": 648
+  },
+  "mrz2": {
+   "maxWidth": 648
+  },
+  "passportNo": {
+   "maxWidth": 475
+  },
+  "surnameOnly": {
+   "maxWidth": 475
+  },
+  "fullName": {
+   "maxWidth": 475
+  },
+  "sex": {
+   "maxWidth": 199
+  }
+ },
+ "id-brazil": {
+  "sex": {
+   "maxWidth": 529
+  },
+  "dob": {
+   "maxWidth": 528
+  },
+  "issueDate": {
+   "maxWidth": 529
+  },
+  "idNo": {
+   "maxWidth": 671
+  },
+  "mrz1": {
+   "maxWidth": 686
+  },
+  "mrz2": {
+   "maxWidth": 686
+  },
+  "mrz3": {
+   "maxWidth": 686
+  }
+ },
+ "id-cambodia": {
+  "mrz1": {
+   "maxWidth": 526
+  },
+  "mrz2": {
+   "maxWidth": 526
+  },
+  "passportNo": {
+   "maxWidth": 328
+  },
+  "fullName": {
+   "maxWidth": 404
+  },
+  "sex": {
+   "maxWidth": 324
+  },
+  "birthplace": {
+   "maxWidth": 419
+  }
+ },
+ "id-canada": {
+  "mrz1": {
+   "maxWidth": 505
+  },
+  "mrz2": {
+   "maxWidth": 505
+  },
+  "passportNo": {
+   "maxWidth": 442
+  },
+  "sex": {
+   "maxWidth": 401
+  },
+  "issueDate": {
+   "maxWidth": 381
+  },
+  "surnameOnly": {
+   "maxWidth": 316
+  },
+  "givenNameOnly": {
+   "maxWidth": 215
+  }
+ },
+ "id-china": {
+  "cnName": {
+   "maxWidth": 573
+  },
+  "sexCn": {
+   "maxWidth": 573
+  },
+  "ethnicity": {
+   "maxWidth": 459
+  },
+  "dobYear": {
+   "maxWidth": 572
+  },
+  "dobMonth": {
+   "maxWidth": 471
+  },
+  "dobDay": {
+   "maxWidth": 421
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 28,
+   "maxLines": 20
+  },
+  "idNo": {
+   "maxWidth": 479
+  },
+  "authority": {
+   "maxWidth": 410
+  },
+  "issueDateDot": {
+   "maxWidth": 305
+  },
+  "expiryDateDot": {
+   "maxWidth": 283
+  }
+ },
+ "id-estonia": {
+  "passportNo": {
+   "maxWidth": 654
+  },
+  "mrz1": {
+   "maxWidth": 683
+  },
+  "mrz2": {
+   "maxWidth": 683
+  },
+  "issueDate": {
+   "maxWidth": 346
+  },
+  "surnameOnly": {
+   "maxWidth": 675
+  }
+ },
+ "id-france": {
+  "surnameOnly": {
+   "maxWidth": 437
+  },
+  "givenNameOnly": {
+   "maxWidth": 437
+  },
+  "sex": {
+   "maxWidth": 438
+  },
+  "countryCode": {
+   "maxWidth": 355
+  },
+  "dob": {
+   "maxWidth": 200
+  },
+  "birthplace": {
+   "maxWidth": 438
+  },
+  "idNo": {
+   "maxWidth": 438
+  },
+  "expiryDate": {
+   "maxWidth": 202
+  },
+  "cardSerial": {
+   "maxWidth": 195
+  },
+  "issueDate": {
+   "maxWidth": 421
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 19,
+   "maxLines": 18
+  },
+  "mrz1": {
+   "maxWidth": 678
+  },
+  "mrz2": {
+   "maxWidth": 678
+  },
+  "mrz3": {
+   "maxWidth": 678
+  }
+ },
+ "id-france-residence-permit": {
+  "mrz1": {
+   "maxWidth": 503
+  },
+  "mrz2": {
+   "maxWidth": 503
+  },
+  "passportNo": {
+   "maxWidth": 259
+  },
+  "birthplace": {
+   "maxWidth": 391
+  },
+  "issueDate": {
+   "maxWidth": 501
+  },
+  "sex": {
+   "maxWidth": 393
+  },
+  "fullName": {
+   "maxWidth": 392
+  },
+  "surnameOnly": {
+   "maxWidth": 392
+  }
+ },
+ "id-georgia": {
+  "mrz1": {
+   "maxWidth": 507
+  },
+  "mrz2": {
+   "maxWidth": 507
+  },
+  "passportNo": {
+   "maxWidth": 306
+  },
+  "dob": {
+   "maxWidth": 404
+  },
+  "issueDate": {
+   "maxWidth": 424
+  },
+  "expiryDate": {
+   "maxWidth": 297
+  },
+  "surnameOnly": {
+   "maxWidth": 404
+  }
+ },
+ "id-germany": {
+  "dob": {
+   "maxWidth": 381
+  },
+  "issueDate": {
+   "maxWidth": 383
+  },
+  "idNo": {
+   "maxWidth": 186
+  },
+  "mrz1": {
+   "maxWidth": 675
+  },
+  "mrz2": {
+   "maxWidth": 675
+  },
+  "mrz3": {
+   "maxWidth": 675
+  }
+ },
+ "id-greece": {
+  "passportNo": {
+   "maxWidth": 271
+  },
+  "dob": {
+   "maxWidth": 297
+  },
+  "surnameOnly": {
+   "maxWidth": 594
+  },
+  "givenNameOnly": {
+   "maxWidth": 244
+  }
+ },
+ "id-hong-kong": {
+  "cnNameSpaced": {
+   "maxWidth": 691
+  },
+  "surname": {
+   "maxWidth": 689
+  },
+  "extra1": {
+   "maxWidth": 444
+  },
+  "dob": {
+   "maxWidth": 442
+  },
+  "sexCn": {
+   "maxWidth": 260
+  },
+  "sex": {
+   "maxWidth": 226
+  },
+  "extra2": {
+   "maxWidth": 443
+  },
+  "extra3": {
+   "maxWidth": 440
+  },
+  "issueDate": {
+   "maxWidth": 442
+  },
+  "idNo": {
+   "maxWidth": 229
+  },
+  "idNoShort": {
+   "maxWidth": 223
+  },
+  "idNoShortMirror": {
+   "maxWidth": 519
+  }
+ },
+ "id-hungary": {
+  "fullName": {
+   "maxWidth": 426
+  },
+  "sex": {
+   "maxWidth": 359
+  },
+  "countryCode": {
+   "maxWidth": 69
+  },
+  "dob": {
+   "maxWidth": 174
+  },
+  "expiryDate": {
+   "maxWidth": 174
+  },
+  "idNo": {
+   "maxWidth": 173
+  },
+  "cardSerial": {
+   "maxWidth": 390
+  },
+  "birthplace": {
+   "maxWidth": 685
+  },
+  "idNoBack": {
+   "maxWidth": 201
+  },
+  "authority": {
+   "maxWidth": 485
+  },
+  "issueDate": {
+   "maxWidth": 153
+  },
+  "mrz1": {
+   "maxWidth": 688
+  },
+  "mrz2": {
+   "maxWidth": 688
+  },
+  "mrz3": {
+   "maxWidth": 688
+  }
+ },
+ "id-indonesia": {
+  "dob": {
+   "maxWidth": 172
+  },
+  "issueDate": {
+   "maxWidth": 530
+  },
+  "surnameOnly": {
+   "maxWidth": 448
+  },
+  "givenNameOnly": {
+   "maxWidth": 482
+  }
+ },
+ "id-ireland": {
+  "docType": {
+   "maxWidth": 478
+  },
+  "countryCode": {
+   "maxWidth": 382
+  },
+  "idNo": {
+   "maxWidth": 252
+  },
+  "surnameOnly": {
+   "maxWidth": 477
+  },
+  "givenNameOnly": {
+   "maxWidth": 476
+  },
+  "nationality": {
+   "maxWidth": 477
+  },
+  "dob": {
+   "maxWidth": 251
+  },
+  "sex": {
+   "maxWidth": 477
+  },
+  "birthplace": {
+   "maxWidth": 384
+  },
+  "issueDate": {
+   "maxWidth": 476
+  },
+  "expiryDate": {
+   "maxWidth": 251
+  },
+  "mrz1": {
+   "maxWidth": 685
+  },
+  "mrz2": {
+   "maxWidth": 687
+  },
+  "mrz3": {
+   "maxWidth": 687
+  }
+ },
+ "id-italy": {
+  "mrz1": {
+   "maxWidth": 506
+  },
+  "mrz2": {
+   "maxWidth": 506
+  },
+  "surnameOnly": {
+   "maxWidth": 507
+  },
+  "birthplace": {
+   "maxWidth": 507
+  },
+  "sex": {
+   "maxWidth": 417
+  },
+  "dob": {
+   "maxWidth": 418
+  },
+  "issueDate": {
+   "maxWidth": 417
+  },
+  "expiryDate": {
+   "maxWidth": 307
+  },
+  "givenNameOnly": {
+   "maxWidth": 507
+  }
+ },
+ "id-italy-residence-permit": {
+  "passportNo": {
+   "maxWidth": 424
+  },
+  "mrz1": {
+   "maxWidth": 519
+  },
+  "mrz2": {
+   "maxWidth": 519
+  },
+  "sex": {
+   "maxWidth": 436
+  },
+  "dob": {
+   "maxWidth": 424
+  },
+  "issueDate": {
+   "maxWidth": 424
+  },
+  "surnameOnly": {
+   "maxWidth": 424
+  },
+  "givenNameOnly": {
+   "maxWidth": 424
+  }
+ },
+ "id-kazakhstan": {
+  "passportNo": {
+   "maxWidth": 299
+  },
+  "mrz1": {
+   "maxWidth": 507
+  },
+  "mrz2": {
+   "maxWidth": 507
+  },
+  "dob": {
+   "maxWidth": 399
+  },
+  "issueDate": {
+   "maxWidth": 429
+  },
+  "expiryDate": {
+   "maxWidth": 321
+  }
+ },
+ "id-kenya": {
+  "passportNo": {
+   "maxWidth": 255
+  },
+  "mrz1": {
+   "maxWidth": 684
+  },
+  "mrz2": {
+   "maxWidth": 684
+  },
+  "sex": {
+   "maxWidth": 448
+  },
+  "fullName": {
+   "maxWidth": 673
+  }
+ },
+ "id-korea-residence-permit": {
+  "idNo": {
+   "maxWidth": 386
+  },
+  "sex": {
+   "maxWidth": 88
+  },
+  "fullName": {
+   "maxWidth": 385
+  },
+  "birthplace": {
+   "maxWidth": 397
+  },
+  "extra1": {
+   "maxWidth": 347
+  },
+  "issueDateDot": {
+   "maxWidth": 177
+  }
+ },
+ "id-latvia": {
+  "passportNo": {
+   "maxWidth": 170
+  },
+  "dob": {
+   "maxWidth": 407
+  },
+  "expiryDate": {
+   "maxWidth": 406
+  },
+  "surnameOnly": {
+   "maxWidth": 406
+  }
+ },
+ "id-malaysia-idcard": {
+  "idNo": {
+   "maxWidth": 646
+  },
+  "surnameOnly": {
+   "maxWidth": 246
+  }
+ },
+ "id-mexico": {
+  "mrz1": {
+   "maxWidth": 506
+  },
+  "mrz2": {
+   "maxWidth": 506
+  },
+  "passportNo": {
+   "maxWidth": 244
+  },
+  "givenNameOnly": {
+   "maxWidth": 420
+  },
+  "dob": {
+   "maxWidth": 254
+  },
+  "surnameOnly": {
+   "maxWidth": 420
+  }
+ },
+ "id-mexico-id-elector-proof": {
+  "dob": {
+   "maxWidth": 131
+  }
+ },
+ "id-netherlands": {
+  "mrz1": {
+   "maxWidth": 513
+  },
+  "mrz2": {
+   "maxWidth": 513
+  },
+  "passportNo": {
+   "maxWidth": 260
+  },
+  "sex": {
+   "maxWidth": 400
+  },
+  "givenNameOnly": {
+   "maxWidth": 395
+  },
+  "surnameOnly": {
+   "maxWidth": 408
+  }
+ },
+ "id-norway": {
+  "mrz1": {
+   "maxWidth": 500
+  },
+  "mrz2": {
+   "maxWidth": 500
+  },
+  "passportNo": {
+   "maxWidth": 387
+  },
+  "surnameOnly": {
+   "maxWidth": 388
+  },
+  "givenNameOnly": {
+   "maxWidth": 388
+  }
+ },
+ "id-poland": {
+  "passportNo": {
+   "maxWidth": 103
+  },
+  "mrz1": {
+   "maxWidth": 696
+  },
+  "mrz2": {
+   "maxWidth": 696
+  },
+  "sex": {
+   "maxWidth": 277
+  },
+  "dob": {
+   "maxWidth": 459
+  },
+  "issueDate": {
+   "maxWidth": 683
+  },
+  "expiryDate": {
+   "maxWidth": 147
+  },
+  "surnameOnly": {
+   "maxWidth": 487
+  },
+  "givenNameOnly": {
+   "maxWidth": 683
+  }
+ },
+ "id-portugal": {
+  "mrz1": {
+   "maxWidth": 675
+  },
+  "mrz2": {
+   "maxWidth": 675
+  },
+  "passportNo": {
+   "maxWidth": 593
+  },
+  "surnameOnly": {
+   "maxWidth": 592
+  }
+ },
+ "id-romania": {
+  "mrz1": {
+   "maxWidth": 736
+  },
+  "passportNo": {
+   "maxWidth": 526
+  },
+  "sex": {
+   "maxWidth": 158
+  },
+  "expiryDate": {
+   "maxWidth": 315
+  },
+  "surnameOnly": {
+   "maxWidth": 558
+  },
+  "givenNameOnly": {
+   "maxWidth": 560
+  }
+ },
+ "id-singapore": {
+  "idNo": {
+   "maxWidth": 446
+  },
+  "fullName": {
+   "maxWidth": 463
+  },
+  "extra1": {
+   "maxWidth": 462
+  },
+  "dob": {
+   "maxWidth": 462
+  },
+  "sex": {
+   "maxWidth": 319
+  },
+  "idNo2": {
+   "maxWidth": 221
+  },
+  "birthplace": {
+   "maxWidth": 463
+  },
+  "cardSerial": {
+   "maxWidth": 147
+  },
+  "idNoBack": {
+   "maxWidth": 405
+  },
+  "extra2": {
+   "maxWidth": 462
+  },
+  "issueDate": {
+   "maxWidth": 372
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 20,
+   "maxLines": 5
+  }
+ },
+ "id-slovak": {
+  "mrz1": {
+   "maxWidth": 665
+  },
+  "mrz2": {
+   "maxWidth": 665
+  },
+  "passportNo": {
+   "maxWidth": 467
+  },
+  "sex": {
+   "maxWidth": 465
+  },
+  "dob": {
+   "maxWidth": 227
+  },
+  "issueDate": {
+   "maxWidth": 227
+  },
+  "expiryDate": {
+   "maxWidth": 227
+  },
+  "surnameOnly": {
+   "maxWidth": 465
+  },
+  "givenNameOnly": {
+   "maxWidth": 465
+  }
+ },
+ "id-slovenia": {
+  "passportNo": {
+   "maxWidth": 217
+  },
+  "mrz1": {
+   "maxWidth": 661
+  },
+  "mrz2": {
+   "maxWidth": 661
+  },
+  "dob": {
+   "maxWidth": 375
+  },
+  "issueDate": {
+   "maxWidth": 659
+  },
+  "expiryDate": {
+   "maxWidth": 375
+  },
+  "surnameOnly": {
+   "maxWidth": 438
+  },
+  "givenNameOnly": {
+   "maxWidth": 438
+  }
+ },
+ "id-south-africa": {
+  "passportNo": {
+   "maxWidth": 315
+  },
+  "sex": {
+   "maxWidth": 437
+  },
+  "dob": {
+   "maxWidth": 438
+  },
+  "issueDate": {
+   "maxWidth": 321
+  },
+  "surnameOnly": {
+   "maxWidth": 437
+  },
+  "givenNameOnly": {
+   "maxWidth": 437
+  }
+ },
+ "id-spain": {
+  "givenNameOnly": {
+   "maxWidth": 516
+  },
+  "passportNo": {
+   "maxWidth": 286
+  },
+  "mrz1": {
+   "maxWidth": 504
+  },
+  "mrz2": {
+   "maxWidth": 504
+  },
+  "surnameOnly": {
+   "maxWidth": 431
+  },
+  "sex": {
+   "maxWidth": 428
+  },
+  "dob": {
+   "maxWidth": 433
+  },
+  "issueDate": {
+   "maxWidth": 433
+  }
+ },
+ "id-sweden": {
+  "mrz1": {
+   "maxWidth": 751
+  },
+  "mrz2": {
+   "maxWidth": 751
+  }
+ },
+ "id-switzerland": {
+  "mrz1": {
+   "maxWidth": 733
+  },
+  "mrz2": {
+   "maxWidth": 733
+  },
+  "passportNo": {
+   "maxWidth": 320
+  },
+  "dob": {
+   "maxWidth": 505
+  },
+  "issueDate": {
+   "maxWidth": 729
+  },
+  "expiryDate": {
+   "maxWidth": 529
+  },
+  "surnameOnly": {
+   "maxWidth": 730
+  },
+  "givenNameOnly": {
+   "maxWidth": 730
+  }
+ },
+ "id-taiwan": {
+  "cnNameSpaced": {
+   "maxWidth": 603
+  },
+  "dobRoc": {
+   "maxWidth": 604
+  },
+  "sexCn": {
+   "maxWidth": 113
+  },
+  "issueDate": {
+   "maxWidth": 606
+  },
+  "idNo": {
+   "maxWidth": 212
+  },
+  "father": {
+   "maxWidth": 601
+  },
+  "mother": {
+   "maxWidth": 281
+  },
+  "spouse": {
+   "maxWidth": 598
+  },
+  "military": {
+   "maxWidth": 281
+  },
+  "birthplace": {
+   "maxWidth": 598
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 33,
+   "maxLines": 7
+  },
+  "cardSerial": {
+   "maxWidth": 255
+  }
+ },
+ "id-turkey": {
+  "mrz1": {
+   "maxWidth": 514
+  },
+  "mrz2": {
+   "maxWidth": 514
+  },
+  "passportNo": {
+   "maxWidth": 515
+  },
+  "sex": {
+   "maxWidth": 326
+  },
+  "givenNameOnly": {
+   "maxWidth": 410
+  },
+  "surnameOnly": {
+   "maxWidth": 410
+  },
+  "dob": {
+   "maxWidth": 410
+  },
+  "expiryDate": {
+   "maxWidth": 410
+  }
+ },
+ "id-uae": {
+  "mrz1": {
+   "maxWidth": 506
+  },
+  "mrz2": {
+   "maxWidth": 506
+  },
+  "passportNo": {
+   "maxWidth": 276
+  },
+  "sex": {
+   "maxWidth": 487
+  },
+  "dob": {
+   "maxWidth": 306
+  },
+  "issueDate": {
+   "maxWidth": 392
+  }
+ },
+ "id-uk": {
+  "idNo": {
+   "maxWidth": 171
+  },
+  "surnameOnly": {
+   "maxWidth": 604
+  },
+  "givenNameOnly": {
+   "maxWidth": 603
+  },
+  "sex": {
+   "maxWidth": 463
+  },
+  "nationality": {
+   "maxWidth": 370
+  },
+  "dob": {
+   "maxWidth": 465
+  },
+  "birthplace": {
+   "maxWidth": 251
+  },
+  "issueDate": {
+   "maxWidth": 463
+  },
+  "expiryDate": {
+   "maxWidth": 463
+  },
+  "mrz1": {
+   "maxWidth": 688
+  },
+  "mrz2": {
+   "maxWidth": 689
+  },
+  "mrz3": {
+   "maxWidth": 689
+  }
+ },
+ "id-uk-residence-dodumentation": {
+  "mrz1": {
+   "maxWidth": 610
+  },
+  "mrz2": {
+   "maxWidth": 610
+  },
+  "passportNo": {
+   "maxWidth": 178
+  },
+  "fullName": {
+   "maxWidth": 454
+  },
+  "sex": {
+   "maxWidth": 65
+  }
+ },
+ "id-usa-id-greencard": {
+  "surnameOnly": {
+   "maxWidth": 442
+  },
+  "givenNameOnly": {
+   "maxWidth": 432
+  },
+  "birthplace": {
+   "maxWidth": 428
+  },
+  "idNo": {
+   "maxWidth": 400
+  },
+  "extra1": {
+   "maxWidth": 239
+  },
+  "dob": {
+   "maxWidth": 401
+  },
+  "sex": {
+   "maxWidth": 239
+  },
+  "expiryDate": {
+   "maxWidth": 399
+  },
+  "extra2": {
+   "maxWidth": 270
+  },
+  "cardSerial": {
+   "maxWidth": 610
+  },
+  "dobSex": {
+   "maxWidth": 507
+  },
+  "mrz1": {
+   "maxWidth": 680
+  },
+  "mrz2": {
+   "maxWidth": 680
+  },
+  "mrz3": {
+   "maxWidth": 680
+  }
+ },
+ "id-vietnam-id-cccd": {},
+ "id-id-italy": {
+  "passportNo": {
+   "maxWidth": 201
+  },
+  "mrz1": {
+   "maxWidth": 803
+  },
+  "mrz2": {
+   "maxWidth": 803
+  },
+  "sex": {
+   "maxWidth": 305
+  },
+  "dob": {
+   "maxWidth": 558
+  },
+  "surnameOnly": {
+   "maxWidth": 563
+  },
+  "givenNameOnly": {
+   "maxWidth": 559
+  }
+ },
+ "id-id-poland": {
+  "passportNo": {
+   "maxWidth": 204
+  },
+  "mrz1": {
+   "maxWidth": 765
+  },
+  "mrz2": {
+   "maxWidth": 765
+  },
+  "sex": {
+   "maxWidth": 320
+  },
+  "dob": {
+   "maxWidth": 519
+  },
+  "issueDate": {
+   "maxWidth": 763
+  },
+  "surnameOnly": {
+   "maxWidth": 763
+  },
+  "givenNameOnly": {
+   "maxWidth": 558
+  }
+ },
+ "dl-china": {
+  "idNo": {
+   "maxWidth": 428
+  },
+  "cnName": {
+   "maxWidth": 628
+  },
+  "sexCn": {
+   "maxWidth": 327
+  },
+  "address": {
+   "maxCharsPerLine": 34,
+   "lineHeight": 28,
+   "maxLines": 28
+  },
+  "dob": {
+   "maxWidth": 428
+  },
+  "extra2": {
+   "maxWidth": 389
+  },
+  "extra1": {
+   "maxWidth": 328
+  },
+  "issueDate": {
+   "maxWidth": 574
+  },
+  "expiryDate": {
+   "maxWidth": 359
+  },
+  "idNo2": {
+   "maxWidth": 432
+  },
+  "cnName2": {
+   "maxWidth": 608
+  },
+  "extra3": {
+   "maxWidth": 267
+  }
+ },
+ "id-colombia": {},
+ "id-latvia-residence-permit": {}
+}

@@ -1,0 +1,16 @@
+{
+  "name": "filzra-template-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Filzra 200 套证件模板的本地工作台：可视化编辑 + 命令行渲染",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "studio": "node -e \"require('child_process').spawn('python',['-m','http.server','8899','--bind','127.0.0.1'],{stdio:'inherit'})\"",
+    "render": "node scripts/render.mjs",
+    "render:all": "node scripts/render.mjs all kyc final \"\" \"\" 3",
+    "fit": "node scripts/autofit.mjs",
+    "measure": "node scripts/measure_real.mjs"
+  },
+  "dependencies": {}
+}

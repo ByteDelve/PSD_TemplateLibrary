@@ -1,0 +1,3342 @@
+[
+ {
+  "file": "NEW SSN FRONT.psd",
+  "folder": "人证-mrverify",
+  "mb": 15.51,
+  "cat": "SSN/社保",
+  "version": 1,
+  "w": 2072,
+  "h": 1294,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.68,
+  "dups": [
+   "NEW_SSN_FRONT.psd"
+  ],
+  "canvas": "2072x1294",
+  "layers": 4,
+  "texts": 3,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "000-00-000",
+    "text": "000-00-000"
+   },
+   {
+    "name": "MICHAEL JACKSON",
+    "text": "MICHAEL JACKSON"
+   },
+   {
+    "name": "02/22/2010",
+    "text": "02/22/2010"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "miltempfront.psd",
+  "folder": "人证-mrverify",
+  "mb": 35.59,
+  "cat": "军人证件",
+  "version": 1,
+  "w": 4080,
+  "h": 2640,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.77,
+  "dups": [],
+  "canvas": "4080x2640",
+  "layers": 10,
+  "texts": 4,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "PO2  E5                       ",
+    "text": "PO2  E5                                     "
+   },
+   {
+    "name": "123-45-6789",
+    "text": "123-45-6789"
+   },
+   {
+    "name": "LASTNAME, FIRST",
+    "text": "LASTNAME, FIRST"
+   },
+   {
+    "name": "ACTIVE",
+    "text": "ACTIVE"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Military ID Template.psd",
+  "folder": "人证-mrverify",
+  "mb": 210.15,
+  "cat": "军人证件",
+  "version": 1,
+  "w": 2550,
+  "h": 4050,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 10.33,
+  "dups": [],
+  "canvas": "2550x4050",
+  "layers": 77,
+  "texts": 39,
+  "smarts": 0,
+  "groups": 15,
+  "text_samples": [
+   {
+    "name": "SGT",
+    "text": "SGT"
+   },
+   {
+    "name": "Rank",
+    "text": "Rank"
+   },
+   {
+    "name": "E5",
+    "text": "E5"
+   },
+   {
+    "name": "Pay Grade",
+    "text": "Pay Grade"
+   },
+   {
+    "name": "Geneva Conventions Identificat",
+    "text": "Geneva Conventions Identification Card"
+   },
+   {
+    "name": "Identification and Privilege C",
+    "text": "Identification and Privilege Card"
+   },
+   {
+    "name": "Unlimited Exchange",
+    "text": "Unlimited Exchange"
+   },
+   {
+    "name": "Commissary",
+    "text": "Commissary"
+   },
+   {
+    "name": "MWR",
+    "text": "MWR"
+   },
+   {
+    "name": "Overseas",
+    "text": "Overseas"
+   },
+   {
+    "name": "Authorized Patronage",
+    "text": "Authorized Patronage"
+   },
+   {
+    "name": "Contractor",
+    "text": "Contractor"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "SSN template.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.37,
+  "cat": "SSN/社保",
+  "version": 1,
+  "w": 341,
+  "h": 219,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.07,
+  "dups": [
+   "SSN_template.psd"
+  ],
+  "canvas": "341x219",
+  "layers": 12,
+  "texts": 4,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "PUT YOUR NAME HERE",
+    "text": "PUT YOUR NAME HERE"
+   },
+   {
+    "name": "216-13-7724",
+    "text": "216-13-7724"
+   },
+   {
+    "name": "THIS NUMBER HAS BEEN ESTABLISH",
+    "text": "THIS NUMBER HAS BEEN ESTABLISHED FOR"
+   },
+   {
+    "name": "SIGNATURE",
+    "text": "SIGNATURE"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Jordan motor insurance card.psd",
+  "folder": "其他",
+  "mb": 20.21,
+  "cat": "学历/证书",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 23,
+  "texts": 17,
+  "smarts": 0,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "Name",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy 2",
+    "text": "نصك"
+   },
+   {
+    "name": "21/03/2022",
+    "text": "21/03/2022"
+   },
+   {
+    "name": "/1122/2022/0",
+    "text": "/1122/2022/0"
+   },
+   {
+    "name": "70-000000",
+    "text": "70-000000"
+   },
+   {
+    "name": "20/03/2023",
+    "text": "20/03/2023"
+   },
+   {
+    "name": "Name copy 3",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy 4",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy 5",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy 6",
+    "text": "نصك"
+   },
+   {
+    "name": "Name copy 7",
+    "text": "نصك"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "miltempback.psd",
+  "folder": "人证-mrverify",
+  "mb": 2.64,
+  "cat": "军人证件",
+  "version": 1,
+  "w": 4080,
+  "h": 2640,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.77,
+  "dups": [],
+  "canvas": "4080x2640",
+  "layers": 9,
+  "texts": 5,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "DD FORM 2 (ACTIVE)            ",
+    "text": "DD FORM 2 (ACTIVE)             OCT 93       "
+   },
+   {
+    "name": "OUSD(PLR) OCT 2005",
+    "text": "OUSD(PLR) OCT 2005"
+   },
+   {
+    "name": "1983OCT26    150          72  ",
+    "text": "1983OCT26    150          72          BN    "
+   },
+   {
+    "name": "2000DEC04     O               ",
+    "text": "2000DEC04     O                             "
+   },
+   {
+    "name": "DATE OF ISSUE               BL",
+    "text": "DATE OF ISSUE               BLOOD TYPE      "
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "DjtoKa Military Back.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.17,
+  "cat": "军人证件",
+  "version": 1,
+  "w": 692,
+  "h": 461,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 0.32,
+  "dups": [],
+  "canvas": "692x461",
+  "layers": 27,
+  "texts": 18,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "I",
+    "text": "I"
+   },
+   {
+    "name": "GEMPLUS   GXP3 64V2N ",
+    "text": "GEMPLUS   GXP3 64V2N "
+   },
+   {
+    "name": "6030--5720--149E--6882--0E1D  ",
+    "text": "6030--5720--149E--6882--0E1D   00063942"
+   },
+   {
+    "name": "OCT 2003",
+    "text": "OCT 2003"
+   },
+   {
+    "name": "Property of the U.S. Governmen",
+    "text": "Property of the U.S. Government"
+   },
+   {
+    "name": "Layer 2",
+    "text": ""
+   },
+   {
+    "name": "Social Security Number",
+    "text": "Social Security Number"
+   },
+   {
+    "name": "Geneva conventions ",
+    "text": "Geneva conventions "
+   },
+   {
+    "name": "Category",
+    "text": "Category"
+   },
+   {
+    "name": "Layer 6",
+    "text": ""
+   },
+   {
+    "name": "SS#",
+    "text": "068-49-3584"
+   },
+   {
+    "name": "Layer 29",
+    "text": ""
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "DjtoKa Military front.psd",
+  "folder": "人证-mrverify",
+  "mb": 3.33,
+  "cat": "军人证件",
+  "version": 1,
+  "w": 639,
+  "h": 1026,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 0.66,
+  "dups": [],
+  "canvas": "639x1026",
+  "layers": 26,
+  "texts": 16,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "Issue Date",
+    "text": "Issue Date"
+   },
+   {
+    "name": "Armed Forces of",
+    "text": "Armed Forces of"
+   },
+   {
+    "name": "the United States",
+    "text": "the United States"
+   },
+   {
+    "name": "2009MAR31",
+    "text": "2009MAR31"
+   },
+   {
+    "name": "Expiration Date",
+    "text": "Expiration Date"
+   },
+   {
+    "name": "2012MAR30",
+    "text": "2012MAR30"
+   },
+   {
+    "name": "Geneva conventions Identificat",
+    "text": "Geneva conventions Identification Card"
+   },
+   {
+    "name": "Pay Grade      Rank",
+    "text": "Pay Grade      Rank"
+   },
+   {
+    "name": "THOMAS",
+    "text": "THOMAS"
+   },
+   {
+    "name": "Layer 37",
+    "text": ""
+   },
+   {
+    "name": "Army",
+    "text": "Army"
+   },
+   {
+    "name": "AIR FORCE",
+    "text": "AIR FORCE"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Czech motor insurance certificate.psd",
+  "folder": "其他",
+  "mb": 19.95,
+  "cat": "学历/证书",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 17,
+  "texts": 15,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "Generali Česká pojišťovna a.s.",
+    "text": "Generali Česká pojišťovna a.s.,  Spálená 75/"
+   },
+   {
+    "name": "45272956 zapsaná v  obchodním ",
+    "text": "45272956 zapsaná v  obchodním rejstříku u Mě"
+   },
+   {
+    "name": "Generali,  zapsané  v  italské",
+    "text": "Generali,  zapsané  v  italském  rejstříku  "
+   },
+   {
+    "name": "Potvrzujeme, že pojistník",
+    "text": "Potvrzujeme, že pojistník"
+   },
+   {
+    "name": "CEPS a.s.",
+    "text": "CEPS a.s."
+   },
+   {
+    "name": "Belnická 628, 25242, Je.senice",
+    "text": "Belnická 628, 25242, Je.senice"
+   },
+   {
+    "name": "25721551",
+    "text": "25721551"
+   },
+   {
+    "name": " v obchodním rejstříku u Městs",
+    "text": " v obchodním rejstříku u Městského soudu v P"
+   },
+   {
+    "name": "má uzavřenou pojistnou  smlouv",
+    "text": "má uzavřenou pojistnou  smlouvu 4283412952"
+   },
+   {
+    "name": "4283412952",
+    "text": "4283412952"
+   },
+   {
+    "name": "Oprávněnou osobou  z tohoto  p",
+    "text": "Oprávněnou osobou  z tohoto  pojištění je po"
+   },
+   {
+    "name": "Pojistnou událostí je škoda či",
+    "text": "Pojistnou událostí je škoda či újma vzniklá "
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Singapore motor insurance certificate.psd",
+  "folder": "其他",
+  "mb": 11.87,
+  "cat": "学历/证书",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 6,
+  "texts": 5,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "00000000000 Car Comprehensive ",
+    "text": "00000000000 Car Comprehensive (Value Plan) 0"
+   },
+   {
+    "name": "00-00-0000",
+    "text": "00-00-0000"
+   },
+   {
+    "name": "00-00-0000 copy",
+    "text": "00-00-0000"
+   },
+   {
+    "name": "John Citizen",
+    "text": "John Citizen"
+   },
+   {
+    "name": "Main Driver",
+    "text": "Main Driver"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Myanmar Yoma Bank visa debit card photolook.psd",
+  "folder": "人证-新",
+  "mb": 54.32,
+  "cat": "签证",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 41,
+  "texts": 16,
+  "smarts": 8,
+  "groups": 3,
+  "text_samples": [
+   {
+    "name": "This is a property of the Yoma",
+    "text": "This is a property of the Yoma Bank, Myanmar"
+   },
+   {
+    "name": "return to the nearest office o",
+    "text": "return to the nearest office of the Yoma Ban"
+   },
+   {
+    "name": "CVV",
+    "text": "999"
+   },
+   {
+    "name": "authorized signature     not v",
+    "text": "authorized signature     not valid unless si"
+   },
+   {
+    "name": "USE OF THIS CARD IS SUBJECT TO",
+    "text": "USE OF THIS CARD IS SUBJECT TO THE cARDMEMBE"
+   },
+   {
+    "name": "1234  5678  9012  3456",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "john citizen",
+    "text": "john citizen"
+   },
+   {
+    "name": "J. Citizen",
+    "text": "J. Citizen"
+   },
+   {
+    "name": "00/00  00/00",
+    "text": "00/00  00/00"
+   },
+   {
+    "name": "Card Number Front",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "Name",
+    "text": "JOHN CITIZEN"
+   },
+   {
+    "name": "Debit",
+    "text": "Debit"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "australia_pass_small file.psd",
+  "folder": "人证",
+  "mb": 17.22,
+  "cat": "护照",
+  "version": 1,
+  "w": 1200,
+  "h": 1700,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 2.04,
+  "dups": [],
+  "canvas": "1200x1700",
+  "layers": 22,
+  "texts": 16,
+  "smarts": 2,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "Signature",
+    "text": "Mel Gibson"
+   },
+   {
+    "name": "Name",
+    "text": "JOHN"
+   },
+   {
+    "name": "Surname",
+    "text": "CITIZEN"
+   },
+   {
+    "name": "Nationality",
+    "text": "australian"
+   },
+   {
+    "name": "Date of birth",
+    "text": "00 jan 0000"
+   },
+   {
+    "name": "Authority",
+    "text": "australia"
+   },
+   {
+    "name": "MRZ Line",
+    "text": "p<ausmr<<bean<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<"
+   },
+   {
+    "name": "Number 2",
+    "text": "PU45023912aus5601030m<<<<<<<<<<<<<<<<<<<<"
+   },
+   {
+    "name": "Dotted Letters",
+    "text": "AAA000000"
+   },
+   {
+    "name": "Place of birth",
+    "text": "peekskill"
+   },
+   {
+    "name": "Date of issue",
+    "text": "00 nov 0000"
+   },
+   {
+    "name": "Date of expiry",
+    "text": "00 nov 0000"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Iran Sepah Bank visa debit card photolook.psd",
+  "folder": "人证-新",
+  "mb": 44.05,
+  "cat": "签证",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 39,
+  "texts": 16,
+  "smarts": 6,
+  "groups": 3,
+  "text_samples": [
+   {
+    "name": "This is a property of the Bank",
+    "text": "This is a property of the Bank Sepah Iran, I"
+   },
+   {
+    "name": "return to the nearest office o",
+    "text": "return to the nearest office of the Bank Sep"
+   },
+   {
+    "name": "CVV",
+    "text": "999"
+   },
+   {
+    "name": "authorized signature     not v",
+    "text": "authorized signature     not valid unless si"
+   },
+   {
+    "name": "USE OF THIS CARD IS SUBJECT TO",
+    "text": "USE OF THIS CARD IS SUBJECT TO THE cARDMEMBE"
+   },
+   {
+    "name": "1234  5678  9012  3456",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "john citizen",
+    "text": "john citizen"
+   },
+   {
+    "name": "00/00  00/00",
+    "text": "00/00  00/00"
+   },
+   {
+    "name": "J. Citizen",
+    "text": "J. Citizen"
+   },
+   {
+    "name": "Card Number Front",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "Name",
+    "text": "JOHN CITIZEN"
+   },
+   {
+    "name": "Debit",
+    "text": "Debit"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "australia_pass_updated passport modify.psd",
+  "folder": "人证",
+  "mb": 20.93,
+  "cat": "护照",
+  "version": 1,
+  "w": 1200,
+  "h": 1700,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 2.04,
+  "dups": [],
+  "canvas": "1200x1700",
+  "layers": 24,
+  "texts": 17,
+  "smarts": 2,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "passport",
+    "text": "passport"
+   },
+   {
+    "name": "Signature",
+    "text": "Mel Gibson"
+   },
+   {
+    "name": "Name",
+    "text": "hume"
+   },
+   {
+    "name": "Surname",
+    "text": "kendelle paige margaret"
+   },
+   {
+    "name": "Nationality",
+    "text": "australian"
+   },
+   {
+    "name": "Date of birth",
+    "text": "27 jul 1992"
+   },
+   {
+    "name": "Authority",
+    "text": "australia"
+   },
+   {
+    "name": "MRZ Line",
+    "text": "p<aushume<<kendelle<paige<margaret<<<<<<<<<<"
+   },
+   {
+    "name": "Number 2",
+    "text": "pa4713646aus9207271f<<<<<<<<<<<<<<<<<<<<"
+   },
+   {
+    "name": "Dotted Letters",
+    "text": "pa4713646"
+   },
+   {
+    "name": "Place of birth",
+    "text": "launceston"
+   },
+   {
+    "name": "Date of issue",
+    "text": "15 sep 2016"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Malaysia visa.psd",
+  "folder": "人证",
+  "mb": 13.16,
+  "cat": "签证",
+  "version": 1,
+  "w": 2480,
+  "h": 3425,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 8.49,
+  "dups": [],
+  "canvas": "2480x3425",
+  "layers": 18,
+  "texts": 15,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "Mrz line",
+    "text": "vspCITIZEN<<JOHN<<<<<<<<<<<<<<<<<<<<<<<<<<<<"
+   },
+   {
+    "name": "signature",
+    "text": "j. citizen"
+   },
+   {
+    "name": "number",
+    "text": "VE0000000"
+   },
+   {
+    "name": "name",
+    "text": "JOHN CITIZEN"
+   },
+   {
+    "name": "gender",
+    "text": "MALE"
+   },
+   {
+    "name": "nationality",
+    "text": "PAKISTAN"
+   },
+   {
+    "name": "remarks",
+    "text": "FOR ISSUE OF VP (SOCIAL) 00 DAYS ONLY "
+   },
+   {
+    "name": "Ref. No",
+    "text": "OVS/00000/0J00/000"
+   },
+   {
+    "name": "date of issue",
+    "text": "00 MAY 0000"
+   },
+   {
+    "name": "place of issue",
+    "text": "HIGH COMMISSION OF MALAYSIA, ISLAMABAD"
+   },
+   {
+    "name": "Pass No",
+    "text": "CJ0000000"
+   },
+   {
+    "name": "Receipt No",
+    "text": "VPK0L00000"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Iran Sepah Bank Iran visa debit card.psd",
+  "folder": "人证-新",
+  "mb": 2.92,
+  "cat": "签证",
+  "version": 1,
+  "w": 1080,
+  "h": 1500,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 1.62,
+  "dups": [],
+  "canvas": "1080x1500",
+  "layers": 33,
+  "texts": 16,
+  "smarts": 11,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "This is a property of the Bank",
+    "text": "This is a property of the Bank Sepah Iran, I"
+   },
+   {
+    "name": "return to the nearest office o",
+    "text": "return to the nearest office of the Bank Sep"
+   },
+   {
+    "name": "CVV",
+    "text": "999"
+   },
+   {
+    "name": "authorized signature     not v",
+    "text": "authorized signature     not valid unless si"
+   },
+   {
+    "name": "USE OF THIS CARD IS SUBJECT TO",
+    "text": "USE OF THIS CARD IS SUBJECT TO THE cARDMEMBE"
+   },
+   {
+    "name": "1234  5678  9012  3456",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "john citizen",
+    "text": "john citizen"
+   },
+   {
+    "name": "00/00  00/00",
+    "text": "00/00  00/00"
+   },
+   {
+    "name": "Card Number Front",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "Name",
+    "text": "JOHN CITIZEN"
+   },
+   {
+    "name": "Debit",
+    "text": "Debit"
+   },
+   {
+    "name": "EXPIRY 1",
+    "text": "00/00"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "skrill visa card free.psd",
+  "folder": "人证",
+  "mb": 2.87,
+  "cat": "签证",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 10,
+  "texts": 5,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "Exp.                 CVV",
+    "text": "Exp.                 CVV"
+   },
+   {
+    "name": "John Citizen",
+    "text": "John Citizen"
+   },
+   {
+    "name": "0/00            999",
+    "text": "0/00            999"
+   },
+   {
+    "name": "Skrill",
+    "text": "Skrill"
+   },
+   {
+    "name": "1234 5678 9012 3456",
+    "text": "1234 5678 9012 3456"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Myanmar Yoma Bank visa debit card.psd",
+  "folder": "人证-新",
+  "mb": 3.95,
+  "cat": "签证",
+  "version": 1,
+  "w": 1080,
+  "h": 1500,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 1.62,
+  "dups": [],
+  "canvas": "1080x1500",
+  "layers": 33,
+  "texts": 16,
+  "smarts": 11,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "This is a property of the Yoma",
+    "text": "This is a property of the Yoma Bank, Myanmar"
+   },
+   {
+    "name": "return to the nearest office o",
+    "text": "return to the nearest office of the Yoma Ban"
+   },
+   {
+    "name": "CVV",
+    "text": "999"
+   },
+   {
+    "name": "authorized signature     not v",
+    "text": "authorized signature     not valid unless si"
+   },
+   {
+    "name": "USE OF THIS CARD IS SUBJECT TO",
+    "text": "USE OF THIS CARD IS SUBJECT TO THE cARDMEMBE"
+   },
+   {
+    "name": "1234  5678  9012  3456",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "john citizen",
+    "text": "john citizen"
+   },
+   {
+    "name": "00/00  00/00",
+    "text": "00/00  00/00"
+   },
+   {
+    "name": "Card Number Front",
+    "text": "1234  5678  9012  3456"
+   },
+   {
+    "name": "Name",
+    "text": "JOHN CITIZEN"
+   },
+   {
+    "name": "Debit",
+    "text": "Debit"
+   },
+   {
+    "name": "EXPIRY 1",
+    "text": "00/00"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "skrill VISA Card new.psd",
+  "folder": "人证-mrverify",
+  "mb": 0.37,
+  "cat": "签证",
+  "version": 1,
+  "w": 363,
+  "h": 229,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.08,
+  "dups": [
+   "skrill_VISA_Card_new.psd"
+  ],
+  "canvas": "363x229",
+  "layers": 7,
+  "texts": 5,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "Exp.                 CVV",
+    "text": "Exp.                 CVV"
+   },
+   {
+    "name": "Skrill",
+    "text": "Skrill"
+   },
+   {
+    "name": "1234 5678 9012 3456",
+    "text": "1234 5678 9012 3456"
+   },
+   {
+    "name": "John Citizen",
+    "text": "John Citizen"
+   },
+   {
+    "name": "0/00            999",
+    "text": "0/00            999"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "skrill mastercard free.psd",
+  "folder": "人证",
+  "mb": 2.97,
+  "cat": "银行卡",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 11,
+  "texts": 6,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "mastercard",
+    "text": "mastercard"
+   },
+   {
+    "name": "Exp.                 CVV",
+    "text": "Exp.                 CVV"
+   },
+   {
+    "name": "John Citizen",
+    "text": "John Citizen"
+   },
+   {
+    "name": "0/00            999",
+    "text": "0/00            999"
+   },
+   {
+    "name": "Skrill",
+    "text": "Skrill"
+   },
+   {
+    "name": "1234 5678 9012 3456",
+    "text": "1234 5678 9012 3456"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "USA product design certificate template in Word and PSD format.psd",
+  "folder": "人证-新",
+  "mb": 12.21,
+  "cat": "学历/证书",
+  "version": 1,
+  "w": 2332,
+  "h": 3300,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 7.7,
+  "dups": [],
+  "canvas": "2332x3300",
+  "layers": 84,
+  "texts": 76,
+  "smarts": 0,
+  "groups": 4,
+  "text_samples": [
+   {
+    "name": "EMERSON AUTOMATION SOLUTIONS",
+    "text": "EMERSON AUTOMATION SOLUTIONS"
+   },
+   {
+    "name": "As of 29/Oct/2021",
+    "text": "As of 29/Oct/2021"
+   },
+   {
+    "name": "19200 NORTHWEST FREEWAY HOUSTO",
+    "text": "19200 NORTHWEST FREEWAY HOUSTON TX United St"
+   },
+   {
+    "name": "HOUSTON TX",
+    "text": "HOUSTON TX"
+   },
+   {
+    "name": "United States 77065",
+    "text": "United States 77065"
+   },
+   {
+    "name": "Telephone: 281-477-4667",
+    "text": "Telephone: 281-477-4667"
+   },
+   {
+    "name": "Fax:",
+    "text": "Fax:"
+   },
+   {
+    "name": "Email: Gagan Perbar@emerson.co",
+    "text": "Email: Gagan Perbar@emerson.com"
+   },
+   {
+    "name": "The Rules for Conditions of Cl",
+    "text": "The Rules for Conditions of Classification, "
+   },
+   {
+    "name": "2021 ASME BPVC Section VII Div",
+    "text": "2021 ASME BPVC Section VII Division 1 and Se"
+   },
+   {
+    "name": "NA",
+    "text": "NA"
+   },
+   {
+    "name": "NA copy",
+    "text": "NA"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "skrill mastercard new.psd",
+  "folder": "人证-mrverify",
+  "mb": 0.38,
+  "cat": "银行卡",
+  "version": 1,
+  "w": 363,
+  "h": 229,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.08,
+  "dups": [
+   "skrill_mastercard_new.psd"
+  ],
+  "canvas": "363x229",
+  "layers": 6,
+  "texts": 5,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "Exp.                 CVV",
+    "text": "Exp.                 CVV"
+   },
+   {
+    "name": "Skrill",
+    "text": "Skrill"
+   },
+   {
+    "name": "1234 5678 9012 3456",
+    "text": "1234 5678 9012 3456"
+   },
+   {
+    "name": "John Citizen",
+    "text": "John Citizen"
+   },
+   {
+    "name": "0/00            999",
+    "text": "0/00            999"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "walmart_moneycard.psd",
+  "folder": "人证-mrverify",
+  "mb": 2.44,
+  "cat": "银行卡",
+  "version": 1,
+  "w": 1000,
+  "h": 620,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.62,
+  "dups": [],
+  "canvas": "1000x620",
+  "layers": 18,
+  "texts": 9,
+  "smarts": 0,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "Valued Customer",
+    "text": "valued customer"
+   },
+   {
+    "name": "Account Number",
+    "text": "0000 0000 0000 0000"
+   },
+   {
+    "name": "First Four",
+    "text": "   0000"
+   },
+   {
+    "name": "Valid only in",
+    "text": "valid only in    united states"
+   },
+   {
+    "name": "Expiration date",
+    "text": "05/14"
+   },
+   {
+    "name": "Debit",
+    "text": "DEBIT"
+   },
+   {
+    "name": "CVV",
+    "text": "737"
+   },
+   {
+    "name": "Last Four Sig stripe",
+    "text": "0000"
+   },
+   {
+    "name": "Customer Service number",
+    "text": "non-reloadable     customer service/servicio"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "california_dl_scan_.psd",
+  "folder": "人证-roposh",
+  "mb": 99.23,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 62,
+  "texts": 30,
+  "smarts": 0,
+  "groups": 11,
+  "text_samples": [
+   {
+    "name": "A-Any vehicle or combination o",
+    "text": "A-Any vehicle or combination of vehicles exc"
+   },
+   {
+    "name": "None",
+    "text": "None"
+   },
+   {
+    "name": "None",
+    "text": "None"
+   },
+   {
+    "name": "10273I2345660401",
+    "text": "10273I2345660401"
+   },
+   {
+    "name": "DOB: MM/DD/YY LAST TWO DIJIT",
+    "text": "083177"
+   },
+   {
+    "name": "Layer 1",
+    "text": ""
+   },
+   {
+    "name": "Rev 04/16/2018",
+    "text": "Rev 04/16/2018"
+   },
+   {
+    "name": "Sign (font 2)",
+    "text": "Signature"
+   },
+   {
+    "name": "Sign (font 1)",
+    "text": "Lee Steven"
+   },
+   {
+    "name": "Sign (font 2)",
+    "text": "Signature"
+   },
+   {
+    "name": "Sign (font 1)",
+    "text": "Lee Steven"
+   },
+   {
+    "name": "Issue Date",
+    "text": "09/30/2018"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "chase-statement.psd",
+  "folder": "人证-mrverify",
+  "mb": 4.65,
+  "cat": "银行卡",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 54,
+  "texts": 40,
+  "smarts": 0,
+  "groups": 6,
+  "text_samples": [
+   {
+    "name": "YAW A FRIMPONG MRS FAUSTINA A ",
+    "text": "YAW A FRIMPONG MRS FAUSTINA A FRIMPONG 6924 "
+   },
+   {
+    "name": "September 10, 2016 through Oct",
+    "text": "September 10, 2016 through October 11, 2016"
+   },
+   {
+    "name": "000002943582524",
+    "text": "000002943582524"
+   },
+   {
+    "name": "$30.63",
+    "text": "$30.63"
+   },
+   {
+    "name": "SAVINGS SUMMARY",
+    "text": "SAVINGS SUMMARY"
+   },
+   {
+    "name": "Chase Savings",
+    "text": "Chase Savings"
+   },
+   {
+    "name": "$25.63",
+    "text": "$25.63"
+   },
+   {
+    "name": "2,025.00",
+    "text": "2,025.00"
+   },
+   {
+    "name": "- 2,030.00",
+    "text": "- 2,030.00"
+   },
+   {
+    "name": "0.00%",
+    "text": "0.00%"
+   },
+   {
+    "name": "$0.01",
+    "text": "$0.01"
+   },
+   {
+    "name": "Layer 3",
+    "text": ""
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Empty Manitoba Licence.psd",
+  "folder": "人证-mrverify",
+  "mb": 59.19,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4067,
+  "h": 2540,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.33,
+  "dups": [
+   "Empty_Manitoba_Licence.psd"
+  ],
+  "canvas": "4067x2540",
+  "layers": 2,
+  "texts": 0,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [],
+  "ok": true
+ },
+ {
+  "file": "Myanmar Driving License FREE photolook.psd",
+  "folder": "人证",
+  "mb": 50.87,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 24,
+  "texts": 13,
+  "smarts": 0,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "D-N 124",
+    "text": "D-N 124"
+   },
+   {
+    "name": "NO",
+    "text": "B/ 08665/ 17"
+   },
+   {
+    "name": "NAME",
+    "text": "MR  LI XING"
+   },
+   {
+    "name": "N.R.C. NO.",
+    "text": "E 61123710"
+   },
+   {
+    "name": "DATE OF BIRTH",
+    "text": "13-3-1992"
+   },
+   {
+    "name": "BLOOD TYPE",
+    "text": "O"
+   },
+   {
+    "name": "VAILD UP TO",
+    "text": "25-5-2022"
+   },
+   {
+    "name": "issued place",
+    "text": "Myanmar"
+   },
+   {
+    "name": "Road  Transport  Administratio",
+    "text": "Road  Transport  Administration  Department"
+   },
+   {
+    "name": "ADRESS",
+    "text": "SOUTHOUKALA TSP"
+   },
+   {
+    "name": "AUTHENTICATED",
+    "text": "AUTHENTICATED"
+   },
+   {
+    "name": "issued date",
+    "text": "25-5-2017"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "NY_DL_Scan_.psd",
+  "folder": "人证-roposh",
+  "mb": 57.52,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1653,
+  "h": 2339,
+  "channels": 4,
+  "depth": 16,
+  "megapixel": 3.87,
+  "dups": [],
+  "canvas": "1653x2339",
+  "layers": 82,
+  "texts": 32,
+  "smarts": 2,
+  "groups": 17,
+  "text_samples": [
+   {
+    "name": "c",
+    "text": "c"
+   },
+   {
+    "name": "None",
+    "text": "None"
+   },
+   {
+    "name": "None copy",
+    "text": "None"
+   },
+   {
+    "name": "08/06/1976",
+    "text": "08/06/1976"
+   },
+   {
+    "name": "03/10/2017",
+    "text": "03/10/2017"
+   },
+   {
+    "name": "004020040667",
+    "text": "004020040667"
+   },
+   {
+    "name": "NMXBUO01",
+    "text": "NMXBUO01"
+   },
+   {
+    "name": "dmv.ny.gov",
+    "text": "dmv.ny.gov"
+   },
+   {
+    "name": "042084 MICH AELMOTO RIST04 208",
+    "text": "042084 MICH AELMOTO RIST04 2084MIMCHEYE4LMOT"
+   },
+   {
+    "name": "01201 000126471 28",
+    "text": "01201 000126471 28"
+   },
+   {
+    "name": "C2NZJTBN11",
+    "text": "C2NZJTBN11"
+   },
+   {
+    "name": "Exec. Deputy Comissioner of Mo",
+    "text": "Exec. Deputy Comissioner of Motor Vehicles"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Universal Manitoba Licence.psd",
+  "folder": "人证-mrverify",
+  "mb": 63.43,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4067,
+  "h": 2540,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.33,
+  "dups": [
+   "Universal_Manitoba_Licence.psd"
+  ],
+  "canvas": "4067x2540",
+  "layers": 24,
+  "texts": 0,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [],
+  "ok": true
+ },
+ {
+  "file": "Maryland micro 1200 DPI.psd",
+  "folder": "人证-mrverify",
+  "mb": 16.36,
+  "cat": "驾照",
+  "version": 1,
+  "w": 9920,
+  "h": 14032,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 139.2,
+  "dups": [
+   "Maryland_micro_1200_DPI.psd"
+  ],
+  "canvas": "9920x14032",
+  "layers": 9,
+  "texts": 1,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "Micro print",
+    "text": "MVADOTMVADOTMVADOTMVADOTMVADOTMVADOTMVADOTMV"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Mass-Holos.psd",
+  "folder": "人证-mrverify",
+  "mb": 13.06,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4800,
+  "h": 6000,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 28.8,
+  "dups": [],
+  "canvas": "4800x6000",
+  "layers": 6,
+  "texts": 0,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [],
+  "ok": true
+ },
+ {
+  "file": "Mass-Front.psd",
+  "folder": "人证-mrverify",
+  "mb": 18.98,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4080,
+  "h": 2580,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.53,
+  "dups": [],
+  "canvas": "4080x2580",
+  "layers": 44,
+  "texts": 13,
+  "smarts": 0,
+  "groups": 8,
+  "text_samples": [
+   {
+    "name": "DOB LARGE PHOTO BOX",
+    "text": "05-12-1956"
+   },
+   {
+    "name": "DOB SMALL PHOTO BOX",
+    "text": "05-12-1956"
+   },
+   {
+    "name": "ZIP, POSTAL CODE",
+    "text": "01106-1637"
+   },
+   {
+    "name": "CITY, STATE",
+    "text": "LONGMEADOW, MA"
+   },
+   {
+    "name": "STREET ADDY",
+    "text": "45 EVERGREEN TR"
+   },
+   {
+    "name": "FIRST, MI",
+    "text": "HOMER JAY"
+   },
+   {
+    "name": "LASTNAME",
+    "text": "SIMPSON"
+   },
+   {
+    "name": "EXPIRES",
+    "text": "05-12-2009"
+   },
+   {
+    "name": "DOB",
+    "text": "05-12-1956"
+   },
+   {
+    "name": "DL#",
+    "text": "014452074"
+   },
+   {
+    "name": "Sex",
+    "text": "M"
+   },
+   {
+    "name": "Height",
+    "text": "6-00"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Mass 2009 front.psd",
+  "folder": "人证-mrverify",
+  "mb": 12.97,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2022,
+  "h": 1275,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.58,
+  "dups": [
+   "Mass_2009_front.psd"
+  ],
+  "canvas": "2022x1275",
+  "layers": 49,
+  "texts": 23,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "DRIVER’S LICENSE",
+    "text": "DRIVER’S LICENSE"
+   },
+   {
+    "name": "NUMBER",
+    "text": "NUMBER"
+   },
+   {
+    "name": "EXP",
+    "text": "EXP"
+   },
+   {
+    "name": "DOB",
+    "text": "DOB"
+   },
+   {
+    "name": "CLASS",
+    "text": "CLASS"
+   },
+   {
+    "name": "REST",
+    "text": "REST"
+   },
+   {
+    "name": "HGT",
+    "text": "HGT"
+   },
+   {
+    "name": "D",
+    "text": "D"
+   },
+   {
+    "name": "B",
+    "text": "B"
+   },
+   {
+    "name": "5-11",
+    "text": "5-11"
+   },
+   {
+    "name": "M",
+    "text": "M"
+   },
+   {
+    "name": "MARK D",
+    "text": "MARK D"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Louisiana Temp.psd",
+  "folder": "人证-mrverify",
+  "mb": 10.18,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4080,
+  "h": 2640,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 10.77,
+  "dups": [
+   "Louisiana_Temp.psd"
+  ],
+  "canvas": "4080x2640",
+  "layers": 29,
+  "texts": 16,
+  "smarts": 0,
+  "groups": 4,
+  "text_samples": [
+   {
+    "name": "Audit #",
+    "text": "5118"
+   },
+   {
+    "name": "Office #",
+    "text": "011"
+   },
+   {
+    "name": "Issue Date",
+    "text": "03-11-2008"
+   },
+   {
+    "name": "Weight",
+    "text": "115"
+   },
+   {
+    "name": "Height",
+    "text": "5-04"
+   },
+   {
+    "name": "Sex",
+    "text": "F"
+   },
+   {
+    "name": "Parish #",
+    "text": "55"
+   },
+   {
+    "name": "DOB",
+    "text": "10-11-1987"
+   },
+   {
+    "name": "CITY, LA ZIP",
+    "text": "BATON ROUGE, LA 70826-0000"
+   },
+   {
+    "name": "Address",
+    "text": "3432 N WATERS ST"
+   },
+   {
+    "name": "LAST, FIRST M",
+    "text": "SMITH, MARY A"
+   },
+   {
+    "name": "Restrictions",
+    "text": "01"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Hawaii 2010.psd",
+  "folder": "人证-mrverify",
+  "mb": 27.17,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2025,
+  "h": 1275,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.58,
+  "dups": [
+   "Hawaii_2010.psd"
+  ],
+  "canvas": "2025x1275",
+  "layers": 95,
+  "texts": 49,
+  "smarts": 0,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "DOB:",
+    "text": "DOB:"
+   },
+   {
+    "name": "Exp:",
+    "text": "Exp:"
+   },
+   {
+    "name": "5.",
+    "text": "5."
+   },
+   {
+    "name": "16. Ht:",
+    "text": "16. Ht:"
+   },
+   {
+    "name": "17. Wt:",
+    "text": "17. Wt:"
+   },
+   {
+    "name": "18. Eye:",
+    "text": "18. Eye:"
+   },
+   {
+    "name": "15. Sex:",
+    "text": "15. Sex:"
+   },
+   {
+    "name": "8.",
+    "text": "8."
+   },
+   {
+    "name": "2.",
+    "text": "2."
+   },
+   {
+    "name": "1.",
+    "text": "1."
+   },
+   {
+    "name": "3.",
+    "text": "3."
+   },
+   {
+    "name": "4b.",
+    "text": "4b."
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "TX.psd",
+  "folder": "人证-roposh",
+  "mb": 11.18,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1060,
+  "h": 1480,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 1.57,
+  "dups": [],
+  "canvas": "1060x1480",
+  "layers": 101,
+  "texts": 54,
+  "smarts": 3,
+  "groups": 8,
+  "text_samples": [
+   {
+    "name": "Emergency contact number",
+    "text": "Emergency contact number"
+   },
+   {
+    "name": "Allergic reaction to drugs",
+    "text": "Allergic reaction to drugs"
+   },
+   {
+    "name": "ENDORSEMENTS: NONE",
+    "text": "ENDORSEMENTS: NONE"
+   },
+   {
+    "name": "REV. 05/01/2007",
+    "text": "REV. 05/01/2007"
+   },
+   {
+    "name": "TEXAS ROADSIDE ASSISTANCE 1-80",
+    "text": "TEXAS ROADSIDE ASSISTANCE 1-800-525-5555 "
+   },
+   {
+    "name": "RESTRICTIONS -  NONE",
+    "text": "RESTRICTIONS -  NONE"
+   },
+   {
+    "name": "Spiral",
+    "text": "L O N ESTARSTATELONESTARSTATELONESTARSTATELO"
+   },
+   {
+    "name": "CAPITOLCITYSKYLINECAPITOLCITYS",
+    "text": "CAPITOLCITYSKYLINECAPITOLCITYSKYLINECAPITOLC"
+   },
+   {
+    "name": "CAPITOLCITYSKYLINECAPITOLCITYS",
+    "text": "CAPITOLCITYSKYLINECAPITOLCITYSKYLINECAPITOLC"
+   },
+   {
+    "name": "STATECAPITOLSTATECAPITOLSTATEC",
+    "text": "STATECAPITOLSTATECAPITOLSTATECAPITOLSTATECAP"
+   },
+   {
+    "name": "USA TX",
+    "text": "USA TX"
+   },
+   {
+    "name": "DRIVER LICENSE",
+    "text": "DRIVER LICENSE"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Louisiana.psd",
+  "folder": "人证-mrverify",
+  "mb": 9.88,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2040,
+  "h": 1320,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.69,
+  "dups": [],
+  "canvas": "2040x1320",
+  "layers": 57,
+  "texts": 33,
+  "smarts": 0,
+  "groups": 5,
+  "text_samples": [
+   {
+    "name": "AUDIT",
+    "text": "AUDIT"
+   },
+   {
+    "name": "OFFICE",
+    "text": "OFFICE"
+   },
+   {
+    "name": "ISSUE DATE",
+    "text": "ISSUE DATE"
+   },
+   {
+    "name": "WGT",
+    "text": "WGT"
+   },
+   {
+    "name": "HGT",
+    "text": "HGT"
+   },
+   {
+    "name": "SEX",
+    "text": "SEX"
+   },
+   {
+    "name": "PARISH ",
+    "text": "PARISH "
+   },
+   {
+    "name": "SS NUMBER ",
+    "text": "SS NUMBER "
+   },
+   {
+    "name": "DATE OF BIRTH",
+    "text": "DATE OF BIRTH"
+   },
+   {
+    "name": "RESTRICTIONS",
+    "text": "RESTRICTIONS"
+   },
+   {
+    "name": "ENDORSEMENTS",
+    "text": "ENDORSEMENTS"
+   },
+   {
+    "name": "EXPIRATION DATE",
+    "text": "EXPIRATION DATE"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Maryland.psd",
+  "folder": "人证-mrverify",
+  "mb": 10.0,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [],
+  "canvas": "2480x3508",
+  "layers": 86,
+  "texts": 43,
+  "smarts": 0,
+  "groups": 8,
+  "text_samples": [
+   {
+    "name": "Date:",
+    "text": "Date:"
+   },
+   {
+    "name": "Issue",
+    "text": "Issue"
+   },
+   {
+    "name": "Type:",
+    "text": "Type:"
+   },
+   {
+    "name": "Restr:",
+    "text": "Restr:"
+   },
+   {
+    "name": ":",
+    "text": ":"
+   },
+   {
+    "name": ":",
+    "text": ":"
+   },
+   {
+    "name": "WT",
+    "text": "WT"
+   },
+   {
+    "name": "HT",
+    "text": "HT"
+   },
+   {
+    "name": "Sex:",
+    "text": "Sex:"
+   },
+   {
+    "name": "EXPIRES:",
+    "text": "EXPIRES:"
+   },
+   {
+    "name": "EXPIRES: copy",
+    "text": "BIRTH   DATE:"
+   },
+   {
+    "name": "LIC #:",
+    "text": "LIC #:"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Mass-UV.psd",
+  "folder": "人证-mrverify",
+  "mb": 7.24,
+  "cat": "驾照",
+  "version": 1,
+  "w": 4800,
+  "h": 6000,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 28.8,
+  "dups": [],
+  "canvas": "4800x6000",
+  "layers": 6,
+  "texts": 0,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [],
+  "ok": true
+ },
+ {
+  "file": "New_York_DL_Front.psd",
+  "folder": "人证-roposh",
+  "mb": 9.8,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1171,
+  "h": 704,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.82,
+  "dups": [],
+  "canvas": "1171x704",
+  "layers": 69,
+  "texts": 25,
+  "smarts": 0,
+  "groups": 14,
+  "text_samples": [
+   {
+    "name": "dmv.ny.gov",
+    "text": "dmv.ny.gov"
+   },
+   {
+    "name": "042084 MICH AELMOTO RIST04 208",
+    "text": "042084 MICH AELMOTO RIST04 2084MIMCHEYE4LMOT"
+   },
+   {
+    "name": "01201 000126471 28",
+    "text": "01201 000126471 28"
+   },
+   {
+    "name": "C2NZJTBN11",
+    "text": "C2NZJTBN11"
+   },
+   {
+    "name": "Exec. Deputy Comissioner of Mo",
+    "text": "Exec. Deputy Comissioner of Motor Vehicles"
+   },
+   {
+    "name": "29KEW430167",
+    "text": "29KEW430167"
+   },
+   {
+    "name": "Month Year of DoB",
+    "text": "APR 73"
+   },
+   {
+    "name": "Issued",
+    "text": "08/23/2017"
+   },
+   {
+    "name": "Restriction",
+    "text": "NONE"
+   },
+   {
+    "name": "End",
+    "text": "NONE"
+   },
+   {
+    "name": "Expires",
+    "text": "04/07/2020"
+   },
+   {
+    "name": "DoB",
+    "text": "04/07/1973"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Hawaii old style.psd",
+  "folder": "人证-mrverify",
+  "mb": 6.58,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2480,
+  "h": 3508,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 8.7,
+  "dups": [
+   "Hawaii_old_style.psd"
+  ],
+  "canvas": "2480x3508",
+  "layers": 53,
+  "texts": 25,
+  "smarts": 0,
+  "groups": 4,
+  "text_samples": [
+   {
+    "name": "USA",
+    "text": "USA"
+   },
+   {
+    "name": "DRIVER LICENSE",
+    "text": "DRIVER LICENSE"
+   },
+   {
+    "name": "HAWAII",
+    "text": "HAWAII"
+   },
+   {
+    "name": "HAWAII",
+    "text": "HAWAII"
+   },
+   {
+    "name": "8.",
+    "text": "8."
+   },
+   {
+    "name": "1.",
+    "text": "1."
+   },
+   {
+    "name": "15.",
+    "text": "15.Hgt"
+   },
+   {
+    "name": "16.",
+    "text": "16.Wgt"
+   },
+   {
+    "name": "18.",
+    "text": "18.Hair"
+   },
+   {
+    "name": "17.",
+    "text": "17.Eye"
+   },
+   {
+    "name": "4a.",
+    "text": "4a.ISS"
+   },
+   {
+    "name": "9.",
+    "text": "9.Class"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California_DL_front_back.psd",
+  "folder": "人证-roposh",
+  "mb": 9.18,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1171,
+  "h": 700,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.82,
+  "dups": [],
+  "canvas": "1171x700",
+  "layers": 63,
+  "texts": 30,
+  "smarts": 0,
+  "groups": 11,
+  "text_samples": [
+   {
+    "name": "A-Any vehicle or combination o",
+    "text": "A-Any vehicle or combination of vehicles exc"
+   },
+   {
+    "name": "None",
+    "text": "None"
+   },
+   {
+    "name": "None",
+    "text": "None"
+   },
+   {
+    "name": "10273I2345660401",
+    "text": "10273I2345660401"
+   },
+   {
+    "name": "DOB: MM/DD/YY LAST TWO DIJIT",
+    "text": "083177"
+   },
+   {
+    "name": "Layer 1",
+    "text": ""
+   },
+   {
+    "name": "Rev 04/16/2018",
+    "text": "Rev 04/16/2018"
+   },
+   {
+    "name": "Sign (font 2)",
+    "text": "Signature"
+   },
+   {
+    "name": "Sign (font 1)",
+    "text": "Lee Steven"
+   },
+   {
+    "name": "Sign (font 2)",
+    "text": "Signature"
+   },
+   {
+    "name": "Sign (font 1)",
+    "text": "Lee Steven"
+   },
+   {
+    "name": "Issue Date",
+    "text": "09/30/2018"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Maryland with correct back.psd",
+  "folder": "人证-mrverify",
+  "mb": 6.16,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1020,
+  "h": 660,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.67,
+  "dups": [
+   "Maryland_with_correct_back.psd"
+  ],
+  "canvas": "1020x660",
+  "layers": 76,
+  "texts": 41,
+  "smarts": 0,
+  "groups": 6,
+  "text_samples": [
+   {
+    "name": "Date:",
+    "text": "Date:"
+   },
+   {
+    "name": "Issue",
+    "text": "Issue"
+   },
+   {
+    "name": "Restr:",
+    "text": "Restr:"
+   },
+   {
+    "name": "Type:",
+    "text": "Type:"
+   },
+   {
+    "name": "WT",
+    "text": "WT"
+   },
+   {
+    "name": "HT",
+    "text": "HT"
+   },
+   {
+    "name": "Sex:",
+    "text": "Sex:"
+   },
+   {
+    "name": "EXPIRES:",
+    "text": "EXPIRES:"
+   },
+   {
+    "name": "License #",
+    "text": "S-514-778-616-977"
+   },
+   {
+    "name": "LIC #:",
+    "text": "LIC #:"
+   },
+   {
+    "name": "Class",
+    "text": "Class"
+   },
+   {
+    "name": "12-25-1952",
+    "text": "12-25-1952"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California Lawyer ID badge version 3.psd",
+  "folder": "其他",
+  "mb": 2.28,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 13,
+  "texts": 7,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "aa-0000000  00/00/0000  +00 00",
+    "text": "aa-0000000  00/00/0000  +00 000 0000  Your M"
+   },
+   {
+    "name": "ID   DOB  Phone  Email",
+    "text": "ID   DOB  Phone  Email"
+   },
+   {
+    "name": ":  :  :  :",
+    "text": ":  :  :  :"
+   },
+   {
+    "name": "California lawyer",
+    "text": "California lawyer"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "New life church ordained ministers license.psd",
+  "folder": "其他",
+  "mb": 2.23,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 16,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 11,
+  "texts": 6,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "New  Life  Church",
+    "text": "New  Life  Church"
+   },
+   {
+    "name": "New Life Church",
+    "text": "New Life Church"
+   },
+   {
+    "name": "Ordained ministers license",
+    "text": "Ordained ministers license"
+   },
+   {
+    "name": "john citizen",
+    "text": "john citizen"
+   },
+   {
+    "name": "Any street Any address",
+    "text": "Any street Any address"
+   },
+   {
+    "name": "Valid until 00/00/0000",
+    "text": "Valid until 00/00/0000"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "UAE DL File.psd",
+  "folder": "人证-mrverify",
+  "mb": 5.36,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1748,
+  "h": 2480,
+  "channels": 4,
+  "depth": 8,
+  "megapixel": 4.34,
+  "dups": [
+   "UAE_DL_File.psd"
+  ],
+  "canvas": "1748x2480",
+  "layers": 59,
+  "texts": 45,
+  "smarts": 0,
+  "groups": 6,
+  "text_samples": [
+   {
+    "name": "License No. copy",
+    "text": "00000000"
+   },
+   {
+    "name": "License No. copy 2",
+    "text": "000000000 EPM"
+   },
+   {
+    "name": "Traffic Code No.",
+    "text": "Traffic Code No."
+   },
+   {
+    "name": "This license should be with yo",
+    "text": "This license should be with you when you are"
+   },
+   {
+    "name": "يجب أن تكون هذه الرخصة معك أثن",
+    "text": "يجب أن تكون هذه الرخصة معك أثناء القيادة و ي"
+   },
+   {
+    "name": "تفسح المجال لسيارة الإسعاف وال",
+    "text": "تفسح المجال لسيارة الإسعاف والدفاع المدني وم"
+   },
+   {
+    "name": "المركبات المسموح بها",
+    "text": "المركبات المسموح بها"
+   },
+   {
+    "name": "رقم رمز المرور",
+    "text": "رقم رمز المرور"
+   },
+   {
+    "name": "جير أوتوماتيكي",
+    "text": "جير أوتوماتيكي"
+   },
+   {
+    "name": "وقود خفيف",
+    "text": "وقود خفيف"
+   },
+   {
+    "name": "Give way to ambulance, civil d",
+    "text": "Give way to ambulance, civil defence, VIP es"
+   },
+   {
+    "name": "Permitted Vehicles",
+    "text": "Permitted Vehicles"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California lawyer ID card.psd",
+  "folder": "其他",
+  "mb": 2.21,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 13,
+  "texts": 7,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "aa-0000000  00/00/0000  +00 00",
+    "text": "aa-0000000  00/00/0000  +00 000 0000  Your M"
+   },
+   {
+    "name": "ID   DOB  Phone  Email",
+    "text": "ID   DOB  Phone  Email"
+   },
+   {
+    "name": ":  :  :  :",
+    "text": ":  :  :  :"
+   },
+   {
+    "name": "California lawyer",
+    "text": "California lawyer"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California Lawyer ID badge version 6.psd",
+  "folder": "其他",
+  "mb": 2.08,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 12,
+  "texts": 7,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "aa-0000000  00/00/0000   O+  +",
+    "text": "aa-0000000  00/00/0000   O+  +00 000 0000  Y"
+   },
+   {
+    "name": "ID no  D.O.B  BLODD  PHONE  E-",
+    "text": "ID no  D.O.B  BLODD  PHONE  E-MAIL"
+   },
+   {
+    "name": ":  :  :  :  :  ",
+    "text": ":  :  :  :  :  "
+   },
+   {
+    "name": "California Lawyer",
+    "text": "California Lawyer"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California lawyer ID card version 1.psd",
+  "folder": "其他",
+  "mb": 2.04,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 12,
+  "texts": 7,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "000000000  +00 000 0000  info@",
+    "text": "000000000  +00 000 0000  info@lawyermail.com"
+   },
+   {
+    "name": "ID No  Phone  Email",
+    "text": "ID No  Phone  Email"
+   },
+   {
+    "name": ":  :  :",
+    "text": ":  :  :"
+   },
+   {
+    "name": "California lawyer",
+    "text": "California lawyer"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California Lawyer ID badge version 4.psd",
+  "folder": "其他",
+  "mb": 2.03,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 14,
+  "texts": 8,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "aa-0000000  00/00/0000  +00 00",
+    "text": "aa-0000000  00/00/0000  +00 000 0000  Your M"
+   },
+   {
+    "name": "ID   DOB  Phone  Email",
+    "text": "ID   DOB  Phone  Email"
+   },
+   {
+    "name": ":  :  :  :",
+    "text": ":  :  :  :"
+   },
+   {
+    "name": "California Lawyer",
+    "text": "California Lawyer"
+   },
+   {
+    "name": "-",
+    "text": "-"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Maryland1.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.64,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1020,
+  "h": 660,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.67,
+  "dups": [],
+  "canvas": "1020x660",
+  "layers": 28,
+  "texts": 17,
+  "smarts": 0,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "C",
+    "text": "C"
+   },
+   {
+    "name": "CLASS",
+    "text": "CLASS"
+   },
+   {
+    "name": "DL",
+    "text": "DL"
+   },
+   {
+    "name": "Driver’s License",
+    "text": "Driver’s License"
+   },
+   {
+    "name": "Maryland",
+    "text": "Maryland"
+   },
+   {
+    "name": "Signature 2",
+    "text": "Signature"
+   },
+   {
+    "name": "Signature",
+    "text": "Signature"
+   },
+   {
+    "name": "003904083",
+    "text": "003904083"
+   },
+   {
+    "name": "Issue   Date: 12-12-2008      ",
+    "text": "Issue   Date: 12-12-2008              12-12-"
+   },
+   {
+    "name": "Restr:  BC          Type:  GN",
+    "text": "Restr:  BC          Type:  GN"
+   },
+   {
+    "name": "Sex: F      HT:  5-06   WT: 12",
+    "text": "Sex: F      HT:  5-06   WT: 120"
+   },
+   {
+    "name": "EXPIRES:  12-12-2012",
+    "text": "EXPIRES:  12-12-2012"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Hawaii.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.93,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1020,
+  "h": 660,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.67,
+  "dups": [],
+  "canvas": "1020x660",
+  "layers": 37,
+  "texts": 20,
+  "smarts": 0,
+  "groups": 2,
+  "text_samples": [
+   {
+    "name": "USA",
+    "text": "USA"
+   },
+   {
+    "name": "DRIVER LICENSE",
+    "text": "DRIVER LICENSE"
+   },
+   {
+    "name": "HAWAII",
+    "text": "HAWAII"
+   },
+   {
+    "name": "8.",
+    "text": "8."
+   },
+   {
+    "name": "1.",
+    "text": "1."
+   },
+   {
+    "name": "9a.End",
+    "text": "9a.End"
+   },
+   {
+    "name": "4a.Iss                   9.Cla",
+    "text": "4a.Iss                   9.Class            "
+   },
+   {
+    "name": "15.Hgt",
+    "text": "15.Hgt    16.Wgt   18.Hair  17.Eye   13.Sex "
+   },
+   {
+    "name": "4b.Exp",
+    "text": "4b.Exp"
+   },
+   {
+    "name": "3.DOB",
+    "text": "3.DOB"
+   },
+   {
+    "name": "4d.",
+    "text": "4d."
+   },
+   {
+    "name": "BARBRADY, OFFICER P.",
+    "text": "BARBRADY, OFFICER P. 47465 WHATEVER AVE HONA"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Mass-Back.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.59,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2025,
+  "h": 1275,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.58,
+  "dups": [],
+  "canvas": "2025x1275",
+  "layers": 14,
+  "texts": 6,
+  "smarts": 0,
+  "groups": 4,
+  "text_samples": [
+   {
+    "name": "Place change of address label ",
+    "text": "Place change of address label here"
+   },
+   {
+    "name": "Class -  D: Small vehicle less",
+    "text": "Class -  D: Small vehicle less than 26,001 l"
+   },
+   {
+    "name": "www.mass.gov/rmv",
+    "text": "www.mass.gov/rmv"
+   },
+   {
+    "name": "1D Barcode Text Format",
+    "text": "240008776653005"
+   },
+   {
+    "name": "Date of Birth",
+    "text": "05-12-1956"
+   },
+   {
+    "name": "Issue Date",
+    "text": "MA 05-12-2004"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Mass 2009 back.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.54,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2025,
+  "h": 1275,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 2.58,
+  "dups": [
+   "Mass_2009_back.psd"
+  ],
+  "canvas": "2025x1275",
+  "layers": 17,
+  "texts": 8,
+  "smarts": 0,
+  "groups": 5,
+  "text_samples": [
+   {
+    "name": "Place change of address label ",
+    "text": "Place change of address label here"
+   },
+   {
+    "name": "Class -  D: Single or combinat",
+    "text": "Class -  D: Single or combination vehicle, n"
+   },
+   {
+    "name": "www.mass.gov/rmv",
+    "text": "www.mass.gov/rmv"
+   },
+   {
+    "name": "B: Corrective Lenses",
+    "text": "B: Corrective Lenses"
+   },
+   {
+    "name": "Restrictions -",
+    "text": "Restrictions -"
+   },
+   {
+    "name": "1D Barcode Text Format",
+    "text": "24000877665300501"
+   },
+   {
+    "name": "Date of Birth",
+    "text": "06-25-1963"
+   },
+   {
+    "name": "Issue Date",
+    "text": "MA 06-30-2008"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "California Lawyer ID badge version 5.psd",
+  "folder": "其他",
+  "mb": 1.41,
+  "cat": "驾照",
+  "version": 1,
+  "w": 2067,
+  "h": 2854,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 5.9,
+  "dups": [],
+  "canvas": "2067x2854",
+  "layers": 14,
+  "texts": 8,
+  "smarts": 1,
+  "groups": 1,
+  "text_samples": [
+   {
+    "name": "jane citizen",
+    "text": "jane citizen"
+   },
+   {
+    "name": "aa-0000000  00/00/0000  +00 00",
+    "text": "aa-0000000  00/00/0000  +00 000 0000  Your M"
+   },
+   {
+    "name": "ID   DOB  Phone  Email",
+    "text": "ID   DOB  Phone  Email"
+   },
+   {
+    "name": ":  :  :  :",
+    "text": ":  :  :  :"
+   },
+   {
+    "name": "California Lawyer",
+    "text": "California Lawyer"
+   },
+   {
+    "name": "-",
+    "text": "-"
+   },
+   {
+    "name": "your tagline here",
+    "text": "your tagline here"
+   },
+   {
+    "name": "law firm logo",
+    "text": "law firm logo"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Iowa 2.psd",
+  "folder": "人证-mrverify",
+  "mb": 3.65,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1013,
+  "h": 638,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.65,
+  "dups": [
+   "Iowa_2.psd"
+  ],
+  "canvas": "1013x638",
+  "layers": 183,
+  "texts": 35,
+  "smarts": 0,
+  "groups": 9,
+  "text_samples": [
+   {
+    "name": "IA",
+    "text": "IA"
+   },
+   {
+    "name": "USA",
+    "text": "USA"
+   },
+   {
+    "name": "DRIVER LICENSE",
+    "text": "DRIVER LICENSE"
+   },
+   {
+    "name": "12 Restrictions NONE",
+    "text": "12 Restrictions NONE"
+   },
+   {
+    "name": "DOB",
+    "text": "DOB"
+   },
+   {
+    "name": "Class C            9a End NONE",
+    "text": "Class C            9a End NONE"
+   },
+   {
+    "name": "16",
+    "text": "16"
+   },
+   {
+    "name": "1",
+    "text": "1"
+   },
+   {
+    "name": "18",
+    "text": "18"
+   },
+   {
+    "name": "15 ",
+    "text": "15 "
+   },
+   {
+    "name": "8",
+    "text": "8"
+   },
+   {
+    "name": "4d",
+    "text": "4d"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "Iowa.psd",
+  "folder": "人证-mrverify",
+  "mb": 2.93,
+  "cat": "驾照",
+  "version": 1,
+  "w": 1013,
+  "h": 638,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.65,
+  "dups": [],
+  "canvas": "1013x638",
+  "layers": 182,
+  "texts": 35,
+  "smarts": 0,
+  "groups": 8,
+  "text_samples": [
+   {
+    "name": "IA",
+    "text": "IA"
+   },
+   {
+    "name": "USA",
+    "text": "USA"
+   },
+   {
+    "name": "DRIVER LICENSE",
+    "text": "DRIVER LICENSE"
+   },
+   {
+    "name": "12 Restrictions NONE",
+    "text": "12 Restrictions NONE"
+   },
+   {
+    "name": "DOB",
+    "text": "DOB"
+   },
+   {
+    "name": "Class C            9a End NONE",
+    "text": "Class C            9a End NONE"
+   },
+   {
+    "name": "16",
+    "text": "16"
+   },
+   {
+    "name": "1",
+    "text": "1"
+   },
+   {
+    "name": "18",
+    "text": "18"
+   },
+   {
+    "name": "15 ",
+    "text": "15 "
+   },
+   {
+    "name": "8",
+    "text": "8"
+   },
+   {
+    "name": "4d",
+    "text": "4d"
+   }
+  ],
+  "ok": true
+ },
+ {
+  "file": "real_maryland.psd",
+  "folder": "人证-mrverify",
+  "mb": 1.19,
+  "cat": "驾照",
+  "version": 1,
+  "w": 633,
+  "h": 393,
+  "channels": 3,
+  "depth": 8,
+  "megapixel": 0.25,
+  "dups": [],
+  "canvas": "633x393",
+  "layers": 30,
+  "texts": 20,
+  "smarts": 0,
+  "groups": 0,
+  "text_samples": [
+   {
+    "name": "BEULER, JONATHAN 4007 SOUTH CO",
+    "text": "BEULER, JONATHAN 4007 SOUTH COLEMAN RD. TOWS"
+   },
+   {
+    "name": "BIRTHDATE: EXPIRES: Sex:  HT: ",
+    "text": "BIRTHDATE: EXPIRES: Sex:\t\tHT:\t\tWT: Restr:\t\tT"
+   },
+   {
+    "name": "Layer 19",
+    "text": ""
+   },
+   {
+    "name": "S-320-401-574",
+    "text": "S-320-401-574"
+   },
+   {
+    "name": "07-07-1985",
+    "text": "07-07-1985"
+   },
+   {
+    "name": "08-01-2014",
+    "text": "08-01-2014"
+   },
+   {
+    "name": "M",
+    "text": "M"
+   },
+   {
+    "name": "5’08",
+    "text": "5’08"
+   },
+   {
+    "name": "135",
+    "text": "135"
+   },
+   {
+    "name": "S-320-401-574",
+    "text": "S-320-401-574"
+   },
+   {
+    "name": "BD",
+    "text": "BD"
+   },
+   {
+    "name": "ON",
+    "text": "ON"
+   }
+  ],
+  "ok": true
+ }
+]

@@ -1,0 +1,164 @@
+{
+ "https://allpsdtemplates.com": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://roposh.com": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://mr-verify.net": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://mytempl.cc": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 200,
+   "head": ""
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 404,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 404,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://katempl.cc": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://gotempl.cc": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<html>\r <head><title>403 Forbidden</title></head>\r <body>\r <center><h1>403 Forbidden</h1></center>\r <hr><center>nginx/1."
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 404,
+   "head": "<!DOCTYPE html>\r <html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\r <head>\r <meta charset=\"UTF-8\">\r <meta na"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 404,
+   "head": "<!DOCTYPE html>\r <html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\r <head>\r <meta charset=\"UTF-8\">\r <meta na"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://pretempl.cc": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 200,
+   "head": ""
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 404,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 404,
+   "head": "<!DOCTYPE html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, ini"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://idprolab.com": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ },
+ "https://quickedit.is": {
+  "/wp-content/uploads/woocommerce_uploads/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2023/08/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/uploads/woocommerce_uploads/2024/01/": {
+   "status": 403,
+   "head": "<!DOCTYPE html> <html style=\"height:100%\"> <head> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, sh"
+  },
+  "/wp-content/plugins/woocommerce/readme.txt": {
+   "status": 200,
+   "head": "=== WooCommerce === Contributors: automattic, woocommerce, mikejolley, jameskoster, claudiosanches, rodrigosprimo, peter"
+  }
+ }
+}

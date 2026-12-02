@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSD Template Library · 图层索引与浏览器端渲染</title>
+<meta name="description" content="把 PSD 模板从设计文件变成可编程的渲染资产：解析图层结构、提取文字层坐标、浏览器端改字段与导出。">
+<style>
+:root{
+  --bg:#0b1016; --panel:#111a23; --panel2:#16212c; --line:#22303d;
+  --ink:#e6edf3; --muted:#8fa3b5; --acc:#2ecc8f; --acc2:#5ac8fa;
+  --warn:#f0b849; --code:#0a0f14;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.7 "Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--acc2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* ---------- hero ---------- */
+header{
+  padding:72px 0 56px;
+  background:
+    radial-gradient(900px 420px at 15% -10%, #12405c55, transparent 70%),
+    radial-gradient(700px 380px at 85% 0%, #0f5a4455, transparent 70%);
+  border-bottom:1px solid var(--line);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--acc);border:1px solid #1d6449;background:#0d2a21;
+  padding:5px 12px;border-radius:999px;margin-bottom:22px;
+}
+h1{
+  margin:0 0 16px;font-size:clamp(30px,5vw,52px);line-height:1.15;
+  letter-spacing:-.02em;font-weight:800;
+}
+h1 .grad{
+  background:linear-gradient(100deg,var(--acc),var(--acc2) 70%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:clamp(15px,2vw,19px);color:var(--muted);max-width:760px;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:9px;
+  font-weight:600;font-size:14px;border:1px solid transparent;transition:.18s;
+}
+.btn.primary{background:var(--acc);color:#04150e}
+.btn.primary:hover{filter:brightness(1.1);text-decoration:none}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:var(--panel)}
+.btn.ghost:hover{border-color:var(--acc);text-decoration:none}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:1px;background:var(--line);border:1px solid var(--line);
+  border-radius:12px;overflow:hidden;margin:44px 0 0;
+}
+.stat{background:var(--panel);padding:22px 20px;text-align:center}
+.stat b{display:block;font-size:26px;font-weight:800;color:var(--acc);letter-spacing:-.02em}
+.stat span{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+
+/* ---------- sections ---------- */
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{
+  font-size:26px;margin:0 0 8px;font-weight:750;letter-spacing:-.01em;
+}
+h2 + .sub{color:var(--muted);margin:0 0 32px;font-size:15px}
+
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;
+  transition:.18s;
+}
+.card:hover{border-color:#2f4a5e;transform:translateY(-2px)}
+.card .ico{font-size:22px;margin-bottom:12px;display:block}
+.card h3{margin:0 0 8px;font-size:16px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card code{font-size:12.5px}
+
+/* ---------- steps ---------- */
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{
+  counter-increment:s;position:relative;padding:18px 20px 18px 62px;
+  background:var(--panel);border:1px solid var(--line);border-radius:11px;
+}
+.step::before{
+  content:counter(s);position:absolute;left:18px;top:50%;transform:translateY(-50%);
+  width:28px;height:28px;border-radius:50%;background:#123a2e;color:var(--acc);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;
+  border:1px solid #1d6449;
+}
+.step b{display:block;margin-bottom:3px}
+.step span{color:var(--muted);font-size:13.5px}
+
+/* ---------- code ---------- */
+pre{
+  background:var(--code);border:1px solid var(--line);border-radius:11px;
+  padding:18px 20px;overflow:auto;font-size:13px;line-height:1.65;margin:0;
+}
+code{
+  font-family:"JetBrains Mono","Cascadia Code",Consolas,monospace;
+  color:#a5d6ff;
+}
+pre code{color:#c9d6e2}
+pre .c{color:#5c7385}
+pre .k{color:#ff7b72}
+pre .s{color:#9ece6a}
+
+/* ---------- table ---------- */
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr:hover{background:var(--panel2)}
+
+/* ---------- feature band ---------- */
+.band{
+  background:linear-gradient(135deg,#0f2a22,#0b1d2a);
+  border:1px solid #1d6449;border-radius:14px;padding:30px 28px;
+}
+.band h3{margin:0 0 10px;font-size:19px}
+.band p{margin:0;color:#b7c8d6;font-size:14.5px}
+
+/* ---------- footer ---------- */
+footer{padding:44px 0 60px;color:var(--muted);font-size:13.5px}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  border-top:1px solid var(--line);padding-top:24px}
+
+@media(max-width:640px){
+  header{padding:48px 0 40px}
+  section{padding:44px 0}
+  .step{padding-left:54px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">● PSD 模板工程</div>
+    <h1>把 PSD 从设计文件<br>变成<span class="grad">可编程的渲染资产</span></h1>
+    <p class="lead">
+      解析 PSD 的图层结构，提取每个文字层的真实坐标、字号、字体、颜色与对齐；
+      在浏览器里改字段、隐藏图层、替换照片位，直接导出 PNG / JPG。
+      不依赖 Photoshop，不需要设计师介入。
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/ByteDelve/PSD_TemplateLibrary">查看仓库 →</a>
+      <a class="btn ghost" href="#start">快速开始</a>
+      <a class="btn ghost" href="https://github.com/ByteDelve/PSD_TemplateLibrary/blob/main/docs/SOURCES.md">来源文档</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>552</b><span>PSD 模板</span></div>
+      <div class="stat"><b>11,425</b><span>可编辑文字层</span></div>
+      <div class="stat"><b>442</b><span>图层索引</span></div>
+      <div class="stat"><b>55,341</b><span>商品目录</span></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>三个核心能力</h2>
+    <p class="sub">都是从 PSD 二进制里直接读出来的，不是猜的</p>
+    <div class="grid">
+      <div class="card">
+        <span class="ico">✎</span>
+        <h3>改文字</h3>
+        <p>读样式表的 <code>FontSize</code> / <code>FillColor</code> / <code>FontSet</code>，
+           按图层 <code>bbox</code> 定位，自动折行与缩字号适配。</p>
+      </div>
+      <div class="card">
+        <span class="ico">◐</span>
+        <h3>隐藏图层</h3>
+        <p>只把改动过的图层设为不可见，其余保留 Photoshop 原始渲染——
+           抗锯齿、字距、仿粗体都不丢。</p>
+      </div>
+      <div class="card">
+        <span class="ico">▣</span>
+        <h3>换照片位</h3>
+        <p>识别图层名含 <code>photo</code> / <code>portrait</code> / <code>照片</code>
+           且尺寸达标的层，上传图片按框等比裁切嵌入。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>素材构成</h2>
+    <p class="sub">按内容分类，全部带 sha256 校验</p>
+    <table>
+      <thead><tr><th>分类</th><th class="num">数量</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>证件类</td><td class="num">158</td><td>护照 / 驾照 / 签证 / SSN / 军人 ID / 银行卡</td></tr>
+        <tr><td>机构工牌</td><td class="num">33</td><td>警局 / 消防 / 医院 / 教会 / 律所 / 安保</td></tr>
+        <tr><td>版式参考</td><td class="num">172</td><td>90 国宠物护照，图层组织方式与人证件同构</td></tr>
+        <tr><td>其他</td><td class="num">183</td><td>banner / 合同 / 证书 / 账单</td></tr>
+      </tbody>
+    </table>
+    <div style="margin-top:26px" class="band">
+      <h3>PSD 本体不入库</h3>
+      <p>单个文件最大 210 MB，总量 8 GB，超过 GitHub 单文件 100 MB 与仓库 1 GB 的限制。
+         仓库改为保存 <code>psd_manifest.json</code>（552 条 <code>{path, size, sha256}</code>），
+         用 <code>scripts/sync_psd.py</code> 校验完整性，按 <code>docs/SOURCES.md</code> 重新采集。</p>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <h2>快速开始</h2>
+    <p class="sub">本地起服务，不需要联网</p>
+    <div class="steps">
+      <div class="step"><b>克隆仓库</b><span>git clone https://github.com/ByteDelve/PSD_TemplateLibrary.git</span></div>
+      <div class="step"><b>装依赖</b><span>pip install psd-tools pillow scipy</span></div>
+      <div class="step"><b>准备素材</b><span>把 PSD 放进 PSD/ 目录，再跑 python scripts/sync_psd.py 校验</span></div>
+      <div class="step"><b>启动</b><span>python psd_server.py --port 8901</span></div>
+      <div class="step"><b>打开</b><span>浏览器访问 http://127.0.0.1:8901/</span></div>
+    </div>
+
+    <div style="margin-top:28px">
+      <pre><code><span class="c"># 校验本地素材完整性</span>
+python scripts/sync_psd.py
+
+<span class="c"># 输出</span>
+清单 552 个文件，8.01 GB
+  完整   552
+  缺失   0
+  不一致 0</code></pre>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>架构</h2>
+    <p class="sub">零框架依赖，纯标准库 + psd-tools</p>
+    <pre><code>浏览器 (psd_studio.html)
+   │  原生 JS + Canvas
+   │
+   ▼  HTTP / JSON
+psd_server.py            <span class="c"># Python 标准库 http.server</span>
+   │
+   ├─ /api/templates      <span class="c"># 枚举 552 个模板</span>
+   ├─ /api/template       <span class="c"># 读图层结构（临时解析）</span>
+   ├─ /api/image          <span class="c"># 原图 / 去文字底图</span>
+   └─ /api/render         <span class="c"># 合成 + 导出 PNG/JPG</span>
+         │
+         ▼
+      psd-tools ──► PIL ──► exports/</code></pre>
+    <div style="margin-top:24px">
+      <pre><code><span class="c"># 渲染接口示例</span>
+curl -X POST http://127.0.0.1:8901/api/render \
+  -H <span class="s">"Content-Type: application/json"</span> \
+  -d <span class="s">'{"id":"人证-roposh/TX.psd","values":{"97":"SMITH"},"scale":2,"format":"png"}'</span>
+
+<span class="c"># 返回</span>
+{"ok":true,"file":"TX_20261202.png","width":2120,"height":2960}</code></pre>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>文档</h2>
+    <p class="sub">研究记录与工程说明</p>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="https://github.com/ByteDelve/PSD_TemplateLibrary/blob/main/README_PSD.md">项目说明</a></h3>
+        <p>功能、编辑原理、API、已知限制。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/ByteDelve/PSD_TemplateLibrary/blob/main/docs/SOURCES.md">素材来源</a></h3>
+        <p>三种采集方法的完整复现步骤与各站门禁状态。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/ByteDelve/PSD_TemplateLibrary/blob/main/docs/PSD工作台说明.md">工作台手册</a></h3>
+        <p>界面、编辑机制、坐标来源、故障排查。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/ByteDelve/PSD_TemplateLibrary/blob/main/docs/仓库托管.md">仓库托管</a></h3>
+        <p>Git Data API 推送、大文件处理、日常更新流程。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div>PSD Template Library · MIT</div>
+      <div>
+        <a href="https://github.com/ByteDelve/PSD_TemplateLibrary">GitHub</a> ·
+        <a href="https://github.com/ByteDelve">Organization</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

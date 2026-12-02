@@ -1,0 +1,2140 @@
+{
+  "tw-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 569,
+        "space": 710.94,
+        "fill": 80
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 557,
+        "space": 710.94,
+        "fill": 78
+      }
+    ]
+  },
+  "au-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "birthplace",
+        "text": "UMUAHIA, ABIA STATE",
+        "width": 212,
+        "space": 243.89,
+        "fill": 87
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 533,
+        "space": 710.95,
+        "fill": 75
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 521,
+        "space": 710.95,
+        "fill": 73
+      }
+    ]
+  },
+  "sg-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 491,
+        "space": 686.06,
+        "fill": 72
+      }
+    ]
+  },
+  "uk-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 475,
+        "space": 647.26,
+        "fill": 73
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 465,
+        "space": 647.26,
+        "fill": 72
+      }
+    ]
+  },
+  "hk-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 514,
+        "space": 670.35,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 503,
+        "space": 670.35,
+        "fill": 75
+      }
+    ]
+  },
+  "jp-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 703.24,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 703.24,
+        "fill": 75
+      }
+    ]
+  },
+  "fr-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 465,
+        "space": 496.77,
+        "fill": 94
+      }
+    ]
+  },
+  "es-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 496,
+        "space": 693.31,
+        "fill": 72
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 110,
+        "space": 144.47000000000003,
+        "fill": 76
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 110,
+        "space": 144.47000000000003,
+        "fill": 76
+      }
+    ]
+  },
+  "nl-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 135,
+        "space": 28.279999999999973,
+        "fill": 478
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 691.26,
+        "fill": 78
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 691.26,
+        "fill": 77
+      }
+    ]
+  },
+  "fi-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 381,
+        "space": 480.3,
+        "fill": 79
+      }
+    ]
+  },
+  "ie-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 490,
+        "space": 677.69,
+        "fill": 72
+      }
+    ]
+  },
+  "at-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "ADEBAYO CHUKWUEMEKA OLUWASELE",
+        "width": 356,
+        "space": 197.01999999999998,
+        "fill": 181
+      }
+    ]
+  },
+  "vn-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 392,
+        "space": 555.15,
+        "fill": 71
+      }
+    ]
+  },
+  "id-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 135,
+        "space": 151.82000000000005,
+        "fill": 89
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 496,
+        "space": 692.98,
+        "fill": 72
+      }
+    ]
+  },
+  "mx-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 512,
+        "space": 680.82,
+        "fill": 75
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 501,
+        "space": 680.82,
+        "fill": 74
+      }
+    ]
+  },
+  "br-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 494,
+        "space": 682.65,
+        "fill": 72
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 483,
+        "space": 682.65,
+        "fill": 71
+      }
+    ]
+  },
+  "ar-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 498,
+        "space": 693.12,
+        "fill": 72
+      },
+      {
+        "k": "birthplace",
+        "text": "UMUAHIA, ABIA STATE",
+        "width": 233,
+        "space": 256.02,
+        "fill": 91
+      }
+    ]
+  },
+  "by-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 537,
+        "space": 671.26,
+        "fill": 80
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 526,
+        "space": 671.26,
+        "fill": 78
+      }
+    ]
+  },
+  "ee-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 517,
+        "space": 698.05,
+        "fill": 74
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 505,
+        "space": 698.05,
+        "fill": 72
+      },
+      {
+        "k": "birthplace",
+        "text": "UMUAHIA, ABIA STATE",
+        "width": 164,
+        "space": 227.85000000000002,
+        "fill": 72
+      }
+    ]
+  },
+  "sk-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 690.78,
+        "fill": 78
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 690.78,
+        "fill": 77
+      }
+    ]
+  },
+  "mt-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 540,
+        "space": 703.71,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 528,
+        "space": 703.71,
+        "fill": 75
+      }
+    ]
+  },
+  "md-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 701.24,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 701.24,
+        "fill": 76
+      }
+    ]
+  },
+  "pk-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 704.65,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 704.65,
+        "fill": 75
+      }
+    ]
+  },
+  "mm-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 528,
+        "space": 688.57,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 517,
+        "space": 688.57,
+        "fill": 75
+      }
+    ]
+  },
+  "ma-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 702.99,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 702.99,
+        "fill": 75
+      }
+    ]
+  },
+  "ng-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 526,
+        "space": 697.01,
+        "fill": 75
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 514,
+        "space": 697.01,
+        "fill": 74
+      }
+    ]
+  },
+  "ke-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 542,
+        "space": 694.91,
+        "fill": 78
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 530,
+        "space": 694.91,
+        "fill": 76
+      }
+    ]
+  },
+  "ug-passport": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "ADEBAYO CHUKWUEMEKA OLUWASELE",
+        "width": 275,
+        "space": 372.75,
+        "fill": 74
+      }
+    ]
+  },
+  "dl-australia-victoria": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 115,
+        "space": 137,
+        "fill": 84
+      }
+    ]
+  },
+  "dl-australia-western-australia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 121,
+        "space": 128,
+        "fill": 95
+      }
+    ]
+  },
+  "dl-china-vehicle": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 483,
+        "space": 584,
+        "fill": 83
+      }
+    ]
+  },
+  "dl-ireland": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 473,
+        "space": 664.94,
+        "fill": 71
+      }
+    ]
+  },
+  "dl-japan": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 490,
+        "space": 634,
+        "fill": 77
+      }
+    ]
+  },
+  "dl-malaysia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 381,
+        "space": 464,
+        "fill": 82
+      }
+    ]
+  },
+  "dl-mexico-print": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 368,
+        "space": 505,
+        "fill": 73
+      }
+    ]
+  },
+  "dl-nigeria": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 380,
+        "space": 468,
+        "fill": 81
+      }
+    ]
+  },
+  "dl-phipplines": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 362,
+        "space": 464,
+        "fill": 78
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 380,
+        "space": 464,
+        "fill": 82
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 184,
+        "space": 198,
+        "fill": 93
+      }
+    ]
+  },
+  "dl-singapore": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 481,
+        "space": 432,
+        "fill": 111
+      }
+    ]
+  },
+  "dl-taiwan": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 676,
+        "space": 630,
+        "fill": 107
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 232,
+        "space": 329,
+        "fill": 71
+      }
+    ]
+  },
+  "dl-thailand": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 385,
+        "space": 472,
+        "fill": 82
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 180,
+        "space": 168,
+        "fill": 107
+      }
+    ]
+  },
+  "dl-uk": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 347,
+        "space": 478,
+        "fill": 73
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 645,
+        "space": 478,
+        "fill": 135
+      }
+    ]
+  },
+  "dl-us-alabama": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 645,
+        "space": 471,
+        "fill": 137
+      }
+    ]
+  },
+  "dl-us-alaska": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 388,
+        "space": 514,
+        "fill": 75
+      }
+    ]
+  },
+  "dl-us-arkansas": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 147,
+        "space": 186,
+        "fill": 79
+      }
+    ]
+  },
+  "dl-us-california": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 388,
+        "space": 435,
+        "fill": 89
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 97,
+        "space": 115,
+        "fill": 84
+      }
+    ]
+  },
+  "dl-us-colorado": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 484,
+        "fill": 138
+      }
+    ]
+  },
+  "dl-us-connecticut": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 523,
+        "space": 476,
+        "fill": 110
+      }
+    ]
+  },
+  "dl-us-delaware": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 135,
+        "space": 168,
+        "fill": 81
+      }
+    ]
+  },
+  "dl-us-florida": {
+    "W": 747,
+    "over": [
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 221,
+        "space": 230,
+        "fill": 96
+      }
+    ]
+  },
+  "dl-us-georgia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 472,
+        "fill": 142
+      },
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 135,
+        "space": 177,
+        "fill": 77
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 135,
+        "space": 178,
+        "fill": 76
+      }
+    ]
+  },
+  "dl-us-idaho": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 645,
+        "space": 444,
+        "fill": 145
+      },
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 124,
+        "space": 136,
+        "fill": 91
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 105,
+        "space": 122,
+        "fill": 86
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 111,
+        "space": 122,
+        "fill": 91
+      }
+    ]
+  },
+  "dl-us-illinois": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 455,
+        "fill": 147
+      }
+    ]
+  },
+  "dl-us-indiana": {
+    "W": 747,
+    "over": [
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 159,
+        "space": 154,
+        "fill": 103
+      }
+    ]
+  },
+  "dl-us-iowa": {
+    "W": 747,
+    "over": [
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 201,
+        "space": 122,
+        "fill": 164
+      }
+    ]
+  },
+  "dl-us-kansas": {
+    "W": 747,
+    "over": [
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 123,
+        "space": 131,
+        "fill": 94
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 123,
+        "space": 130,
+        "fill": 95
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 448,
+        "fill": 149
+      }
+    ]
+  },
+  "dl-us-maine": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 159,
+        "space": 188,
+        "fill": 85
+      }
+    ]
+  },
+  "dl-us-maryland": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 400,
+        "space": 497,
+        "fill": 81
+      },
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 106,
+        "space": 146,
+        "fill": 72
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 117,
+        "space": 141,
+        "fill": 83
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 105,
+        "space": 141,
+        "fill": 75
+      }
+    ]
+  },
+  "dl-us-massachusetts": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 153,
+        "space": 170,
+        "fill": 90
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 165,
+        "space": 164,
+        "fill": 101
+      }
+    ]
+  },
+  "dl-us-michigan": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 106,
+        "space": 118,
+        "fill": 90
+      }
+    ]
+  },
+  "dl-us-minnesota": {
+    "W": 747,
+    "over": [
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 153,
+        "space": 172,
+        "fill": 89
+      }
+    ]
+  },
+  "dl-us-mississippi": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 487,
+        "fill": 138
+      }
+    ]
+  },
+  "dl-us-montana": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 388,
+        "space": 449,
+        "fill": 86
+      }
+    ]
+  },
+  "dl-us-nevada": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 400,
+        "space": 499,
+        "fill": 80
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 99,
+        "space": 116,
+        "fill": 86
+      }
+    ]
+  },
+  "dl-us-new-hampshire": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 645,
+        "space": 481,
+        "fill": 134
+      }
+    ]
+  },
+  "dl-us-new-jersey": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 472,
+        "fill": 142
+      },
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 138,
+        "space": 158,
+        "fill": 87
+      }
+    ]
+  },
+  "dl-us-new-mexico": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 400,
+        "space": 504,
+        "fill": 79
+      }
+    ]
+  },
+  "dl-us-new-york": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 474,
+        "space": 475,
+        "fill": 100
+      }
+    ]
+  },
+  "dl-us-north-carolina": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 118,
+        "space": 166,
+        "fill": 71
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 117,
+        "space": 166,
+        "fill": 71
+      }
+    ]
+  },
+  "dl-us-northcarolina": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 118,
+        "space": 166,
+        "fill": 71
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 117,
+        "space": 166,
+        "fill": 71
+      }
+    ]
+  },
+  "dl-us-ohio": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 498,
+        "space": 451,
+        "fill": 110
+      }
+    ]
+  },
+  "dl-us-oklahoma": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 476,
+        "fill": 141
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 141,
+        "space": 172,
+        "fill": 82
+      }
+    ]
+  },
+  "dl-us-oregon": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 453,
+        "fill": 148
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 211,
+        "space": 177,
+        "fill": 119
+      }
+    ]
+  },
+  "dl-us-pensylvania": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 468,
+        "fill": 143
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 147,
+        "space": 175,
+        "fill": 84
+      }
+    ]
+  },
+  "dl-us-rhode-island": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 458,
+        "fill": 146
+      },
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 151,
+        "space": 200,
+        "fill": 76
+      }
+    ]
+  },
+  "dl-us-south-carolina": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 645,
+        "space": 468,
+        "fill": 138
+      }
+    ]
+  },
+  "dl-us-tennessee": {
+    "W": 747,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 147,
+        "space": 182,
+        "fill": 81
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 425,
+        "space": 436,
+        "fill": 97
+      }
+    ]
+  },
+  "dl-us-texas": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 493,
+        "fill": 136
+      }
+    ]
+  },
+  "dl-us-utah": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 459,
+        "fill": 146
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 135,
+        "space": 163,
+        "fill": 83
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 141,
+        "space": 163,
+        "fill": 87
+      }
+    ]
+  },
+  "dl-us-vermont": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 462,
+        "fill": 145
+      },
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 130,
+        "space": 170,
+        "fill": 76
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 97,
+        "space": 111,
+        "fill": 87
+      }
+    ]
+  },
+  "dl-us-washington": {
+    "W": 747,
+    "over": [
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 129,
+        "space": 149,
+        "fill": 87
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 388,
+        "space": 442,
+        "fill": 88
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 129,
+        "space": 149,
+        "fill": 87
+      }
+    ]
+  },
+  "dl-us-wisconsin": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 670,
+        "space": 466,
+        "fill": 144
+      }
+    ]
+  },
+  "id-bangladesh": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 621,
+        "space": 683,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 608,
+        "space": 683,
+        "fill": 89
+      }
+    ]
+  },
+  "id-belarus": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 598,
+        "space": 648.45,
+        "fill": 92
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 585,
+        "space": 648.45,
+        "fill": 90
+      }
+    ]
+  },
+  "id-brazil": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 621,
+        "space": 686,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 608,
+        "space": 686,
+        "fill": 89
+      }
+    ]
+  },
+  "id-cambodia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 506,
+        "space": 525.75,
+        "fill": 96
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 495,
+        "space": 525.75,
+        "fill": 94
+      },
+      {
+        "k": "fullName",
+        "text": "ADEBAYO CHUKWUEMEKA OLUWASELE",
+        "width": 319,
+        "space": 404.21,
+        "fill": 79
+      }
+    ]
+  },
+  "id-canada": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 460,
+        "space": 505.36,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 450,
+        "space": 505.36,
+        "fill": 89
+      }
+    ]
+  },
+  "id-china": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 594,
+        "space": 573,
+        "fill": 104
+      }
+    ]
+  },
+  "id-estonia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 598,
+        "space": 683.26,
+        "fill": 88
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 585,
+        "space": 683.26,
+        "fill": 86
+      }
+    ]
+  },
+  "id-france": {
+    "W": 747,
+    "over": [
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 216,
+        "space": 195,
+        "fill": 111
+      },
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 412,
+        "space": 527,
+        "fill": 78
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 644,
+        "space": 678,
+        "fill": 95
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 630,
+        "space": 678,
+        "fill": 93
+      }
+    ]
+  },
+  "id-france-residence-permit": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 506,
+        "space": 503.11,
+        "fill": 101
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 495,
+        "space": 503.11,
+        "fill": 98
+      }
+    ]
+  },
+  "id-georgia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 460,
+        "space": 507.16999999999996,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 450,
+        "space": 507.16999999999996,
+        "fill": 89
+      }
+    ]
+  },
+  "id-germany": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 621,
+        "space": 675,
+        "fill": 92
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 608,
+        "space": 675,
+        "fill": 90
+      }
+    ]
+  },
+  "id-hungary": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 404,
+        "space": 426,
+        "fill": 95
+      },
+      {
+        "k": "issueDate",
+        "text": "15 JUN 2022",
+        "width": 111,
+        "space": 153,
+        "fill": 73
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 644,
+        "space": 688,
+        "fill": 94
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 630,
+        "space": 688,
+        "fill": 92
+      }
+    ]
+  },
+  "id-ireland": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 644,
+        "space": 685,
+        "fill": 94
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 630,
+        "space": 687,
+        "fill": 92
+      }
+    ]
+  },
+  "id-italy": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 460,
+        "space": 506.27,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 450,
+        "space": 506.27,
+        "fill": 89
+      }
+    ]
+  },
+  "id-italy-residence-permit": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 460,
+        "space": 519.34,
+        "fill": 89
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 450,
+        "space": 519.34,
+        "fill": 87
+      }
+    ]
+  },
+  "id-kazakhstan": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 460,
+        "space": 506.72,
+        "fill": 91
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 450,
+        "space": 506.72,
+        "fill": 89
+      }
+    ]
+  },
+  "id-kenya": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 598,
+        "space": 684.03,
+        "fill": 87
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 585,
+        "space": 684.03,
+        "fill": 86
+      }
+    ]
+  },
+  "id-korea-residence-permit": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 443,
+        "space": 385,
+        "fill": 115
+      }
+    ]
+  },
+  "id-latvia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 136,
+        "space": 169.57000000000005,
+        "fill": 80
+      }
+    ]
+  },
+  "id-mexico": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 386,
+        "space": 506.27,
+        "fill": 76
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 378,
+        "space": 506.27,
+        "fill": 75
+      }
+    ]
+  },
+  "id-mexico-id-elector-proof": {
+    "W": 860,
+    "over": [
+      {
+        "k": "dob",
+        "text": "12 APR 1990",
+        "width": 136,
+        "space": 131.14,
+        "fill": 104
+      }
+    ]
+  },
+  "id-netherlands": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 386,
+        "space": 512.6,
+        "fill": 75
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 378,
+        "space": 512.6,
+        "fill": 74
+      }
+    ]
+  },
+  "id-norway": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 386,
+        "space": 499.94,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 378,
+        "space": 499.94,
+        "fill": 76
+      }
+    ]
+  },
+  "id-poland": {
+    "W": 747,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 116,
+        "space": 102.92999999999995,
+        "fill": 113
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 695.67,
+        "fill": 75
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 513,
+        "space": 695.67,
+        "fill": 74
+      },
+      {
+        "k": "expiryDate",
+        "text": "15 JUN 2032",
+        "width": 113,
+        "space": 146.64999999999998,
+        "fill": 77
+      }
+    ]
+  },
+  "id-portugal": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 675.01,
+        "fill": 78
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 513,
+        "space": 675.01,
+        "fill": 76
+      }
+    ]
+  },
+  "id-romania": {
+    "W": 860,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 736.3,
+        "fill": 71
+      }
+    ]
+  },
+  "id-singapore": {
+    "W": 747,
+    "over": [
+      {
+        "k": "fullName",
+        "text": "OLUWASEUN ADEBAYO CHUKWUEMEKA",
+        "width": 397,
+        "space": 463,
+        "fill": 86
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 169,
+        "space": 147,
+        "fill": 115
+      }
+    ]
+  },
+  "id-slovak": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 665.22,
+        "fill": 79
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 513,
+        "space": 665.22,
+        "fill": 77
+      }
+    ]
+  },
+  "id-slovenia": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 660.59,
+        "fill": 79
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 513,
+        "space": 660.59,
+        "fill": 78
+      }
+    ]
+  },
+  "id-spain": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 386,
+        "space": 503.56,
+        "fill": 77
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 378,
+        "space": 503.56,
+        "fill": 75
+      }
+    ]
+  },
+  "id-switzerland": {
+    "W": 860,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 524,
+        "space": 733.02,
+        "fill": 72
+      }
+    ]
+  },
+  "id-taiwan": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 597,
+        "space": 598,
+        "fill": 100
+      },
+      {
+        "k": "cardSerial",
+        "text": "NG-DL-2022-0012345",
+        "width": 274,
+        "space": 255,
+        "fill": 107
+      }
+    ]
+  },
+  "id-turkey": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 487,
+        "space": 513.95,
+        "fill": 95
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 477,
+        "space": 513.95,
+        "fill": 93
+      }
+    ]
+  },
+  "id-uae": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 469,
+        "space": 506.27,
+        "fill": 93
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 459,
+        "space": 506.27,
+        "fill": 91
+      }
+    ]
+  },
+  "id-uk": {
+    "W": 747,
+    "over": [
+      {
+        "k": "birthplace",
+        "text": "UMUAHIA, ABIA STATE",
+        "width": 211,
+        "space": 251,
+        "fill": 84
+      },
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 607,
+        "space": 688,
+        "fill": 88
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 594,
+        "space": 689,
+        "fill": 86
+      }
+    ]
+  },
+  "id-uk-residence-dodumentation": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 561,
+        "space": 609.72,
+        "fill": 92
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 549,
+        "space": 609.72,
+        "fill": 90
+      },
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 145,
+        "space": 177.89999999999998,
+        "fill": 82
+      }
+    ]
+  },
+  "id-usa-id-greencard": {
+    "W": 747,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 653,
+        "space": 680,
+        "fill": 96
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 639,
+        "space": 680,
+        "fill": 94
+      }
+    ]
+  },
+  "id-id-italy": {
+    "W": 860,
+    "over": [
+      {
+        "k": "passportNo",
+        "text": "A1234567890",
+        "width": 145,
+        "space": 200.83000000000004,
+        "fill": 72
+      }
+    ]
+  },
+  "id-id-poland": {
+    "W": 860,
+    "over": [
+      {
+        "k": "mrz1",
+        "text": "P&lt;NGAANDERSON&lt;&lt;ALEXANDER&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;",
+        "width": 561,
+        "space": 765.2,
+        "fill": 73
+      },
+      {
+        "k": "mrz2",
+        "text": "A1234567890NGA9008154M2708154&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;6",
+        "width": 549,
+        "space": 765.2,
+        "fill": 72
+      }
+    ]
+  },
+  "dl-china": {
+    "W": 747,
+    "over": [
+      {
+        "k": "address",
+        "text": "NO 12 ADEMOLA ADETOKUNBO CRESCENT WUSE II",
+        "width": 601,
+        "space": 614,
+        "fill": 98
+      }
+    ]
+  }
+}

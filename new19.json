@@ -1,0 +1,72 @@
+{
+ "shoptempl.com": {
+  "total": "25232",
+  "free": 3616,
+  "gate": "other/200"
+ },
+ "extempl.cc": {
+  "total": "27006",
+  "free": null,
+  "gate": null
+ },
+ "extempl.com": {
+  "total": "27006",
+  "free": null,
+  "gate": null
+ },
+ "doctempl.cc": {
+  "total": "30140",
+  "free": 1306,
+  "gate": null
+ },
+ "doctempl.com": {
+  "total": null,
+  "free": null,
+  "gate": null
+ },
+ "faketempl.cc": {
+  "total": null,
+  "free": null,
+  "gate": null
+ },
+ "gotempl.pro": {
+  "total": "27679",
+  "free": 3095,
+  "gate": "TURNSTILE"
+ },
+ "shotempl.cc": {
+  "total": "27240",
+  "free": 3024,
+  "gate": "other/200"
+ },
+ "axtempl.pro": {
+  "total": null,
+  "free": null,
+  "gate": null
+ },
+ "axtempl.cc": {
+  "total": null,
+  "free": null,
+  "gate": null
+ },
+ "mytempl.com": {
+  "total": "26967",
+  "free": 1964,
+  "gate": "other/200"
+ },
+ "katempl.com": {
+  "total": "26968",
+  "free": 2744,
+  "gate": "other/200"
+ },
+ "datempl.com": {
+  "total": "26898",
+  "free": 3087,
+  "gate": "TURNSTILE"
+ },
+ "intempl.com": {
+  "total": "11962",
+  "free": 363,
+  "gate": "TURNSTILE"
+ }
+}

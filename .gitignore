@@ -1,0 +1,58 @@
+# ============================================
+# PSD 本体不进 Git
+# 8 GB / 552 个文件，超 GitHub 限制
+# 用 psd_manifest.json（含 sha256）+ scripts/sync_psd.py 管理
+# ============================================
+PSD/
+
+# 渲染产物与缓存
+.cache_psd/
+exports/
+out/
+samples/
+psd_preview/
+psd_thumbs/
+psd_bg/
+verify_*.png
+studio-screenshot*.png
+
+# 素材副本与字体（体积大，重新采集即可）
+mv_docs/
+mv_all/
+mv_pool/
+fonts/
+fonts_pool/
+demo/
+previews/
+nigeria_dl/
+kyc/
+dl/
+
+# 采集中间数据
+wpm_pool*/
+psd_pool*/
+zero_*/
+free_cert/
+gh_pool/
+pretempl_pool/
+alist_dl/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 临时
+*.tmp.html
+*.zip
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/

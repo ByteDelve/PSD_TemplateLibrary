@@ -1,0 +1,61 @@
+{
+  "dl-nigeria": {
+    "W": 747,
+    "fields": {
+      "passportNo": {
+        "text": "",
+        "width": 0,
+        "space": 614,
+        "fill": 0
+      },
+      "extra1": {
+        "text": "CLASS D",
+        "width": 59.9,
+        "space": 155,
+        "fill": 39
+      },
+      "dob": {
+        "text": "15-08-1990",
+        "width": 86.6,
+        "space": 393,
+        "fill": 22
+      },
+      "expiryDate": {
+        "text": "",
+        "width": 0,
+        "space": 153,
+        "fill": 0
+      },
+      "fullName": {
+        "text": "",
+        "width": 0,
+        "space": 469,
+        "fill": 0
+      },
+      "address": {
+        "text": "",
+        "width": 0,
+        "space": 468,
+        "fill": 0
+      },
+      "sex": {
+        "text": "M",
+        "width": 14.4,
+        "space": 423,
+        "fill": 3
+      },
+      "issueDate": {
+        "text": "",
+        "width": 0,
+        "space": 323,
+        "fill": 0
+      },
+      "cardSerial": {
+        "text": "",
+        "width": 0,
+        "space": 505,
+        "fill": 0
+      }
+    }
+  }
+}

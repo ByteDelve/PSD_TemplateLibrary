@@ -1,0 +1,297 @@
+{
+  "https://mytempl.cc": {
+    "sitemaps": {
+      "/sitemap.xml": {
+        "count": 40,
+        "sample": [
+          "https://mytempl.cc/product-category/bank-statement-2/",
+          "https://mytempl.cc/product-category/mortgage-statement/",
+          "https://mytempl.cc/product-category/utility-bill/"
+        ]
+      }
+    },
+    "free_ids": [
+      "101552",
+      "101553",
+      "103175",
+      "103177",
+      "103234",
+      "103236",
+      "103356",
+      "103360",
+      "55",
+      "78737",
+      "78738",
+      "78749",
+      "78750",
+      "78751",
+      "78754",
+      "78814",
+      "79151",
+      "79152",
+      "79153"
+    ],
+    "product_links": 0,
+    "shop_links": [
+      "https://mytempl.cc/?download_free_product=101552",
+      "https://mytempl.cc/?download_free_product=101553",
+      "https://mytempl.cc/?download_free_product=103175",
+      "https://mytempl.cc/?download_free_product=103177",
+      "https://mytempl.cc/?download_free_product=103234",
+      "https://mytempl.cc/?download_free_product=103236",
+      "https://mytempl.cc/?download_free_product=103356",
+      "https://mytempl.cc/?download_free_product=103360",
+      "https://mytempl.cc/?download_free_product=55",
+      "https://mytempl.cc/?download_free_product=78737",
+      "https://mytempl.cc/?download_free_product=78738",
+      "https://mytempl.cc/?download_free_product=78749"
+    ],
+    "status": 200,
+    "platform": "WooCommerce,WordPress,AList"
+  },
+  "https://katempl.cc": {
+    "sitemaps": {
+      "/sitemap.xml": {
+        "count": 37,
+        "sample": [
+          "https://katempl.cc/",
+          "https://katempl.cc/product-category/bank-statement-2/",
+          "https://katempl.cc/product-category/utility-bill/"
+        ]
+      }
+    },
+    "free_ids": [
+      "11662",
+      "11664",
+      "12456",
+      "12975",
+      "18725",
+      "18916",
+      "18918",
+      "21867",
+      "24073",
+      "24537",
+      "45164",
+      "47366",
+      "7781",
+      "9779",
+      "9781"
+    ],
+    "product_links": 0,
+    "shop_links": [
+      "https://katempl.cc/product-category/agreement/",
+      "https://katempl.cc/product-category/animal/",
+      "https://katempl.cc/product-category/bank-statement/",
+      "https://katempl.cc/product-category/booking/",
+      "https://katempl.cc/product-category/business-bank-statement/",
+      "https://katempl.cc/product-category/business-credit-card/",
+      "https://katempl.cc/product-category/business-plan/",
+      "https://katempl.cc/product-category/business-registration-certificate/",
+      "https://katempl.cc/product-category/business-utility-bill/",
+      "https://katempl.cc/product-category/car-insurance/",
+      "https://katempl.cc/product-category/car-title/",
+      "https://katempl.cc/product-category/card/"
+    ],
+    "status": 200,
+    "platform": "WooCommerce,WordPress,AList"
+  },
+  "https://www.shotempl.pro": {
+    "sitemaps": {
+      "/sitemap.xml": {
+        "count": 29,
+        "sample": [
+          "https://www.shotempl.pro/",
+          "https://www.shotempl.pro/product-category/bank-statement/",
+          "https://www.shotempl.pro/product-category/mortgage-statement/"
+        ]
+      }
+    },
+    "free_ids": [
+      "100193",
+      "58756",
+      "58759",
+      "58760",
+      "58767",
+      "58768",
+      "58769",
+      "58772",
+      "58775",
+      "58776",
+      "58777",
+      "58778",
+      "58789",
+      "58791",
+      "60762",
+      "78001",
+      "92627",
+      "93131",
+      "93133"
+    ],
+    "product_links": 0,
+    "shop_links": [
+      "https://www.shotempl.pro/?product=argentina-id-card-template-in-psd-format-fully-editable-with-all-fonts-2020-present",
+      "https://www.shotempl.pro/?product=australia-erm-power-electricity-proof-of-address-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=australia-new-south-wales-driver-license-template-in-psd-format-fully-editable",
+      "https://www.shotempl.pro/?product=australia-sydney-water-utility-bill-template-fully-editable-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=austria-verbund-austrian-power-grid-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=bangladesh-id-template-in-psd-format-fully-editable",
+      "https://www.shotempl.pro/?product=belgium-driving-license-template-in-psd-format",
+      "https://www.shotempl.pro/?product=brazil-enel-electricity-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=canada-british-columbia-fortisbc-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=canada-ontario-driving-license-template-in-psd-format-2018-present",
+      "https://www.shotempl.pro/?product=chile-id-template-in-psd-format-fully-editable-with-all-fonts",
+      "https://www.shotempl.pro/?product=china-id-template-in-psd-format-fully-editable"
+    ],
+    "status": 200,
+    "platform": "WooCommerce,WordPress,AList"
+  },
+  "https://axtempl.com": {
+    "sitemaps": {
+      "/sitemap.xml": {
+        "count": 29,
+        "sample": [
+          "https://www.shotempl.pro/",
+          "https://www.shotempl.pro/product-category/bank-statement/",
+          "https://www.shotempl.pro/product-category/mortgage-statement/"
+        ]
+      }
+    },
+    "free_ids": [
+      "100193",
+      "58756",
+      "58759",
+      "58760",
+      "58767",
+      "58768",
+      "58769",
+      "58772",
+      "58775",
+      "58776",
+      "58777",
+      "58778",
+      "58789",
+      "58791",
+      "60762",
+      "78001",
+      "92627",
+      "93131",
+      "93133"
+    ],
+    "product_links": 0,
+    "shop_links": [
+      "https://www.shotempl.pro/?product=argentina-id-card-template-in-psd-format-fully-editable-with-all-fonts-2020-present",
+      "https://www.shotempl.pro/?product=australia-erm-power-electricity-proof-of-address-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=australia-new-south-wales-driver-license-template-in-psd-format-fully-editable",
+      "https://www.shotempl.pro/?product=australia-sydney-water-utility-bill-template-fully-editable-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=austria-verbund-austrian-power-grid-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=bangladesh-id-template-in-psd-format-fully-editable",
+      "https://www.shotempl.pro/?product=belgium-driving-license-template-in-psd-format",
+      "https://www.shotempl.pro/?product=brazil-enel-electricity-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=canada-british-columbia-fortisbc-utility-bill-template-in-word-and-pdf-format",
+      "https://www.shotempl.pro/?product=canada-ontario-driving-license-template-in-psd-format-2018-present",
+      "https://www.shotempl.pro/?product=chile-id-template-in-psd-format-fully-editable-with-all-fonts",
+      "https://www.shotempl.pro/?product=china-id-template-in-psd-format-fully-editable"
+    ],
+    "status": 200,
+    "platform": "WooCommerce,WordPress,AList"
+  },
+  "https://edutempl.cc": {
+    "sitemaps": {},
+    "free_ids": [],
+    "product_links": 0,
+    "shop_links": [
+      "https://edutempl.cc/index.php?route=product/category&amp;path=100",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=101",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=102",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=103",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=104",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=105",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=106",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=107",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=108",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=109",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=110",
+      "https://edutempl.cc/index.php?route=product/category&amp;path=111"
+    ],
+    "status": 200,
+    "platform": "OpenCart"
+  },
+  "https://faketempl.com": {
+    "sitemaps": {},
+    "free_ids": [],
+    "product_links": 0,
+    "shop_links": [
+      "https://faketempl.com/index.php?route=product/category&amp;path=59",
+      "https://faketempl.com/index.php?route=product/category&amp;path=60",
+      "https://faketempl.com/index.php?route=product/category&amp;path=61",
+      "https://faketempl.com/index.php?route=product/category&amp;path=62",
+      "https://faketempl.com/index.php?route=product/category&amp;path=63",
+      "https://faketempl.com/index.php?route=product/category&amp;path=64",
+      "https://faketempl.com/index.php?route=product/category&amp;path=65",
+      "https://faketempl.com/index.php?route=product/category&amp;path=66",
+      "https://faketempl.com/index.php?route=product/category&amp;path=67",
+      "https://faketempl.com/index.php?route=product/category&amp;path=68",
+      "https://faketempl.com/index.php?route=product/category&amp;path=69",
+      "https://faketempl.com/index.php?route=product/category&amp;path=70"
+    ],
+    "status": 200,
+    "platform": "OpenCart"
+  },
+  "https://www.passportclouds.com": {
+    "sitemaps": {},
+    "free_ids": [],
+    "product_links": 0,
+    "shop_links": [
+      "https://katempl.cc/product-category/passport/",
+      "items/22.html",
+      "items/38.html",
+      "items/45.html",
+      "items/55.html",
+      "items/56.html",
+      "items/57.html",
+      "items/61.html",
+      "items/63.html",
+      "items/9.html"
+    ],
+    "status": 200,
+    "platform": "AList"
+  },
+  "https://idtempl.com": {
+    "sitemaps": {},
+    "free_ids": [],
+    "product_links": 0,
+    "shop_links": [],
+    "status": 200,
+    "platform": "AList"
+  },
+  "https://www.psdstencil.cc": {
+    "sitemaps": {
+      "/sitemap.xml": {
+        "count": 1009,
+        "sample": [
+          "https://www.psdstencil.cc/",
+          "https://www.psdstencil.cc/78.html",
+          "https://www.psdstencil.cc/101.html"
+        ]
+      }
+    },
+    "free_ids": [],
+    "product_links": 0,
+    "shop_links": [
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/biyexueweizhiyezhengshu",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/chexiangguan",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/chushengjiehunsiwangzhengming",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongsixiangguan",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongsixiangguan/ceshibaogao",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongsixiangguan/fapiaojizhangdan",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongsixiangguan/pinpaishouquanshu",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongsixiangguan/yingyezhizhaojixiangguanzhengshu",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/gongzuoyaoqinghanjizhengming",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/shouchizhao",
+      "https://www.psdstencil.cc/category/%e8%8f%9c%e5%8d%95%e4%ba%8c/xinyongka"
+    ],
+    "status": 200,
+    "platform": "RiPro,WordPress"
+  }
+}
