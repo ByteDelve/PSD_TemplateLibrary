@@ -56,3 +56,5 @@ desktop.ini
 # 编辑器
 .vscode/
 .idea/
+# 大体积数据用 gzip 存储
+psd_catalog.json
