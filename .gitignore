@@ -60,3 +60,6 @@ desktop.ini
 psd_catalog.json
 
 # 素材包与下载缓存.pkg/.pkg_old/.download/
+.download/
+.pkg/
+.pkg_old/
