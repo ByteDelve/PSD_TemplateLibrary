@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 import sys
+import time
 import zipfile
 from pathlib import Path
 
@@ -56,30 +57,67 @@ def fetch_assets():
             for a in r.json().get("assets", [])]
 
 
-def download(asset):
+CHUNK = 1024 * 1024        # 默认 1MB 一块，失败只重试该块
+MAX_RETRY = 15             # 每块最多重试次数
+TIMEOUT = 90
+
+
+def download(asset, chunk=None, retry=None):
+    """分块 Range 下载：每块独立请求，失败只重试该块
+
+    为什么分块：GitHub 的 release CDN 在部分网络下会重置长连接，
+    整包下载几乎必失败。切成小块后每块都能独立重试，慢但一定能完成。
+    """
     name, size, url = asset["name"], asset["size"], asset["url"]
+    step = chunk or CHUNK
+    tries = retry or MAX_RETRY
+
     dest = DL / name
     if dest.exists() and dest.stat().st_size == size:
         print(f"  ✓ {name:30s} 已存在", flush=True)
         return dest
     dest.parent.mkdir(parents=True, exist_ok=True)
-    part = dest.with_suffix(dest.suffix + ".part")
-    s = curl_cffi.Session(impersonate="chrome")
-    done = 0
-    with s.stream("GET", url, timeout=3600) as r:
-        total = int(r.headers.get("content-length") or size)
-        with open(part, "wb") as f:
-            for chunk in r.iter_content(1024 * 512):
-                if not chunk:
-                    continue
-                f.write(chunk)
-                done += len(chunk)
-                if total:
-                    pct = done / total * 100
-                    print(f"\r  ↓ {name:30s} {pct:5.1f}% "
-                          f"{done/1048576:.0f}/{total/1048576:.0f} MB",
-                          end="", flush=True)
+    part = DL / (name + ".part")
+
+    pos = part.stat().st_size if part.exists() else 0
+    if pos > size:
+        part.unlink()
+        pos = 0
+
+    t0 = time.time()
+    with open(part, "ab") as f:
+        while pos < size:
+            end = min(pos + step - 1, size - 1)
+            got = None
+            for _ in range(tries):
+                try:
+                    s = curl_cffi.Session(impersonate="chrome")
+                    r = s.get(url, timeout=TIMEOUT,
+                              headers={"Range": f"bytes={pos}-{end}"})
+                    if r.status_code == 206 and len(r.content) == end - pos + 1:
+                        got = r.content
+                        break
+                    if r.status_code == 200:
+                        got = r.content          # 服务端不支持 Range
+                        break
+                except Exception:
+                    time.sleep(1)
+            if got is None:
+                raise RuntimeError(f"卡在 {pos}/{size}，该块重试 {tries} 次均失败")
+
+            f.write(got)
+            pos += len(got)
+            f.flush()
+
+            el = time.time() - t0
+            sp = pos / el / 1048576 if el else 0
+            print(f"\r  ↓ {name:26s} {pos/size*100:5.1f}% "
+                  f"{pos/1048576:.0f}/{size/1048576:.0f} MB  {sp:.2f} MB/s",
+                  end="", flush=True)
+
     print(flush=True)
+    if part.stat().st_size != size:
+        raise RuntimeError(f"不完整 {part.stat().st_size}/{size}")
     part.rename(dest)
     return dest
 
@@ -97,6 +135,10 @@ def main():
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--keep", action="store_true", help="保留压缩包")
+    ap.add_argument("--chunk", type=int, default=0,
+                    help="分块大小(字节)，网络差时调小，默认 1MB")
+    ap.add_argument("--retry", type=int, default=0,
+                    help="每块重试次数，默认 15")
     args = ap.parse_args()
 
     assets = fetch_assets()
@@ -126,7 +168,8 @@ def main():
     for i, a in enumerate(assets, 1):
         print(f"\n[{i}/{len(assets)}] {a['name']}")
         try:
-            p = download(a)
+            p = download(a, chunk=args.chunk or None,
+                         retry=args.retry or None)
             n = unzip(p)
             print(f"  ✓ 解压 {n} 个文件到 PSD/", flush=True)
             if not args.keep:
