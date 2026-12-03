@@ -29,6 +29,24 @@ ROOT = Path(__file__).resolve().parent.parent
 PSD = ROOT / "PSD"
 DL = ROOT / ".download"
 
+# 分卷前缀 → 解压目标目录
+DEST = {
+    "certificates": PSD,
+    "pet-passport": PSD,
+    "badges": PSD,
+    "other": PSD,
+    "mv-docs": ROOT / "mv_docs",
+    "kyc-assets": ROOT / "kyc",
+    "fonts": ROOT / "fonts",
+}
+
+
+def dest_for(name):
+    for prefix, d in DEST.items():
+        if name.startswith(prefix):
+            return d
+    return PSD
+
 
 def api(path):
     s = curl_cffi.Session(impersonate="chrome")
@@ -143,13 +161,15 @@ def verify_zip(p, expect):
     return False, f"期望 {expect[:16]} 实得 {got[:16]}"
 
 
-def unzip(p):
+def unzip(p, target=None):
+    target = target or PSD
+    target.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(p) as z:
         names = z.namelist()
         bad = z.testzip()
         if bad:
             raise RuntimeError(f"压缩包损坏: {bad}")
-        z.extractall(PSD)
+        z.extractall(target)
     return len(names)
 
 
@@ -203,8 +223,8 @@ def main():
                 print(f"  ✗ sha256 校验失败 {info}", flush=True)
                 if not args.force:
                     raise RuntimeError("校验失败，已跳过解压")
-            n = unzip(p)
-            print(f"  ✓ 解压 {n} 个文件到 PSD/", flush=True)
+            n = unzip(p, dest_for(a["name"]))
+            print(f"  ✓ 解压 {n} 个文件到 {dest_for(a['name']).name}/", flush=True)
             if not args.keep:
                 p.unlink()
         except Exception as e:

@@ -3,7 +3,7 @@
  "tag": "psd-v1",
  "total_files": 552,
  "total_raw_bytes": 8602535635,
- "total_zip_bytes": 5708772173,
+ "total_zip_bytes": 6230713575,
  "volumes": [
   {
    "name": "badges-01.zip",
@@ -45,6 +45,27 @@
    "size": 952386816,
    "sha256": "73ec6617038e615c7a76e6c50197a83b765103184b5240bdbcc0b197eada99f9",
    "url": "https://github.com/ByteDelve/PSD_TemplateLibrary/releases/download/psd-v1/certificates-wpm-01.zip",
+   "state": "uploaded"
+  },
+  {
+   "name": "fonts-01.zip",
+   "size": 9594934,
+   "sha256": "b395f680821fd23c8c65d63fe842a06c29957c85f09c24a7d4bcab66551abda0",
+   "url": "https://github.com/ByteDelve/PSD_TemplateLibrary/releases/download/psd-v1/fonts-01.zip",
+   "state": "uploaded"
+  },
+  {
+   "name": "kyc-assets-01.zip",
+   "size": 253508856,
+   "sha256": "74bcf51af665f722e99518462f0ba017a548b138749e5238b9f8da273c2e67af",
+   "url": "https://github.com/ByteDelve/PSD_TemplateLibrary/releases/download/psd-v1/kyc-assets-01.zip",
+   "state": "uploaded"
+  },
+  {
+   "name": "mv-docs-01.zip",
+   "size": 258837612,
+   "sha256": "ecbbb4e68ad306b1e9a9ccd4fe606304fb2ad402146b29038db8d20de1d30044",
+   "url": "https://github.com/ByteDelve/PSD_TemplateLibrary/releases/download/psd-v1/mv-docs-01.zip",
    "state": "uploaded"
   },
   {

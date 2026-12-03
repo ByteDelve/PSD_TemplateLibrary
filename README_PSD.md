@@ -11,26 +11,28 @@
 
 ## 获取素材
 
-PSD 本体 8 GB，通过 **GitHub Releases** 分发（单附件上限 2 GB，且不计入仓库大小）：
+全部素材（PSD 8 GB + 文档 302 MB + 底图 243 MB）通过 **GitHub Releases** 分发，
+13 个分卷，压缩后 5.80 GB。Release 单附件上限 2 GB，且不计入仓库大小。
 
 ```bash
 python scripts/from_release.py
 ```
 
-脚本会下载 10 个分卷、自动解压到 `PSD/`、还原目录结构，最后可用 `sync_psd.py` 校验 sha256。
+脚本会下载分卷、校验 sha256、解压到对应目录：
 
-只想拿证件类：
+| 分卷前缀 | 解压到 | 内容 |
+|---|---|---|
+| `certificates-*` `pet-passport-*` `badges-*` `other-*` | `PSD/` | 552 个 PSD |
+| `mv-docs-*` | `mv_docs/` | 511 份预订确认单 + 证件 + 账单 + 字体 |
+| `kyc-assets-*` | `kyc/` | Filzra 200 套底图/layout/overlay |
+| `fonts-*` | `fonts/` | OCR-B / 仿宋 / 行楷 / Courier |
+
+只取一部分：
 
 ```bash
 python scripts/from_release.py --only certificates
+python scripts/from_release.py --list
 ```
-
-| 分卷 | 内容 |
-|---|---|
-| `certificates-*.zip` | 护照 / 驾照 / 签证 / SSN / 军人 ID / 银行卡 |
-| `pet-passport-*.zip` | 90 国宠物护照（版式参考） |
-| `badges-01.zip` | 机构工牌 |
-| `other-01.zip` | banner / 合同 / 证书 / 账单 |
 
 ---
 
