@@ -122,9 +122,33 @@ def download(asset, chunk=None, retry=None):
     return dest
 
 
+def sha256_file(p, chunk=4 * 1024 * 1024):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        while True:
+            b = f.read(chunk)
+            if not b:
+                break
+            h.update(b)
+    return h.hexdigest()
+
+
+def verify_zip(p, expect):
+    """比对 GitHub 提供的内容 digest"""
+    if not expect:
+        return True, "无 digest"
+    got = sha256_file(p)
+    if got == expect:
+        return True, got[:16]
+    return False, f"期望 {expect[:16]} 实得 {got[:16]}"
+
+
 def unzip(p):
     with zipfile.ZipFile(p) as z:
         names = z.namelist()
+        bad = z.testzip()
+        if bad:
+            raise RuntimeError(f"压缩包损坏: {bad}")
         z.extractall(PSD)
     return len(names)
 
@@ -139,6 +163,8 @@ def main():
                     help="分块大小(字节)，网络差时调小，默认 1MB")
     ap.add_argument("--retry", type=int, default=0,
                     help="每块重试次数，默认 15")
+    ap.add_argument("--force", action="store_true",
+                    help="sha256 不匹配时仍然解压")
     args = ap.parse_args()
 
     assets = fetch_assets()
@@ -170,6 +196,13 @@ def main():
         try:
             p = download(a, chunk=args.chunk or None,
                          retry=args.retry or None)
+            ok, info = verify_zip(p, a.get("sha256"))
+            if ok:
+                print(f"  ✓ sha256 {info}", flush=True)
+            else:
+                print(f"  ✗ sha256 校验失败 {info}", flush=True)
+                if not args.force:
+                    raise RuntimeError("校验失败，已跳过解压")
             n = unzip(p)
             print(f"  ✓ 解压 {n} 个文件到 PSD/", flush=True)
             if not args.keep:
