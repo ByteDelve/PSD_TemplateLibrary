@@ -162,10 +162,27 @@ def main():
     r = req(s, "GET", f"/repos/{OWNER}/{REPO}/git/commits/{head_sha}")
     base_tree = r.json()["tree"]["sha"] if r and r.status_code == 200 else None
 
+    # 找出远程有、本地没有的文件，显式删除
+    deleted = []
+    if base_tree:
+        r = req(s, "GET", f"/repos/{OWNER}/{REPO}/git/trees/{base_tree}?recursive=1")
+        if r and r.status_code == 200:
+            remote = {e["path"] for e in r.json().get("tree", [])
+                      if e["type"] == "blob"}
+            local_set = set(files)
+            deleted = sorted(remote - local_set)
+            if deleted:
+                print(f"\n远程多余 {len(deleted)} 个，将删除：")
+                for d in deleted[:10]:
+                    print("  -", d)
+
     # 建 tree
     tree = [{"path": p, "mode": "100644", "type": "blob", "sha": sh}
             for p, sh in blobs.items()]
-    print(f"\n创建 tree（{len(tree)} 项，base 保留大文件）…")
+    for d in deleted:
+        tree.append({"path": d, "mode": "100644", "type": "blob", "sha": None})
+
+    print(f"\n创建 tree（{len(blobs)} 个更新 + {len(deleted)} 个删除，base 保留大文件）…")
     payload = {"tree": tree}
     if base_tree:
         payload["base_tree"] = base_tree
